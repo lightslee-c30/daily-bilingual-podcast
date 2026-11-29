@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-29",
+  "episode_title": "今日雙語精華：迷你機場、Gmail震撼彈與Google環保爭議",
+  "episode_summary": "歡迎收聽二零二六年十一月二十九日的每日五分鐘雙語精華！本集帶你逛逛超精緻的舊金山機場迷你版，再聊聊 Gmail 「以其他地址寄件」功能將終止的震撼消息，最後探討 Google 在比利時的 AI 資料中心因環保爭議而停工的國際新聞。一起來聽聽網友們的爆笑與犀利評論！",
+  "selected_links": [
+    {
+      "title": "Tiny SFO replica",
+      "url": "https://tinysfo.com/"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "segments": [
+    {
+      "zh": "哈囉，各位聽眾，歡迎收聽二零二六年十一月二十九日的每日五分鐘雙語新聞與 Reddit 熱門精華。",
+      "en": "Hello everyone, welcome to today's November twenty-ninth, twenty-twenty-six, five-minute bilingual news and Reddit highlights."
+    },
+    {
+      "zh": "我是你們的雙語主持人，今天我們要聊三個超有意思的話題。",
+      "en": "I'm your bilingual host, and today we're diving into three super interesting topics."
+    },
+    {
+      "zh": "從一個精緻的機場模型，到 Gmail 的重大改變，還有 Google 在歐洲遇到的環保挑戰。",
+      "en": "From an intricate airport replica to a major Gmail change, and Google's environmental challenges in Europe."
+    },
+    {
+      "zh": "首先，來看看這個讓網友驚嘆的「舊金山機場迷你版」！",
+      "en": "First up, let's marvel at this incredible 'tiny San Francisco Airport replica' that has netizens buzzing!"
+    },
+    {
+      "zh": "有位開發者在 Hacker News 上秀出他用幾週時間打造的舊金山國際機場線上模型。",
+      "en": "A developer on Hacker News showcased his online model of San Francisco International Airport, built in just a few weeks."
+    },
+    {
+      "zh": "這個迷你機場不只會顯示即時飛機動態，還有真實的飛航管制和許多彩蛋喔。",
+      "en": "This tiny airport not only displays live plane movements but also features real air traffic control and tons of easter eggs."
+    },
+    {
+      "zh": "網友們都超驚訝，有人說這根本是「數位藝術品」，也有人說「我找到我以前的登機門了！」",
+      "en": "Netizens were amazed; some called it a 'digital work of art,' while others exclaimed, 'I found my old gate!'"
+    },
+    {
+      "zh": "創作者說他從小在灣區長大，對這個機場有很深厚的感情，所以想以此致敬。",
+      "en": "The creator shared that he grew up in the Bay Area, has deep affection for the airport, and wanted to pay homage."
+    },
+    {
+      "zh": "這種結合熱情與技術的作品，真的會讓大家會心一笑，充滿懷舊感。",
+      "en": "Projects that blend passion and technology truly bring smiles and evoke a sense of nostalgia in everyone."
+    },
+    {
+      "zh": "如果你也喜歡飛行或舊金山，一定要去網站上看看這個超酷的小玩意兒。",
+      "en": "If you love aviation or San Francisco, you definitely need to check out this super cool little gadget online."
+    },
+    {
+      "zh": "接下來，我們要來聊一個可能會影響很多人的消息：Gmail 的「以其他地址寄件」功能將要終止了。",
+      "en": "Next up, we have news that might affect many of you: Gmail's 'Send as' feature is coming to an end."
+    },
+    {
+      "zh": "從二零二七年一月開始，你將無法再透過 Gmail 從自訂的電子郵件網域寄信。",
+      "en": "Starting January twenty-twenty-seven, you will no longer be able to send emails from custom domains via Gmail."
+    },
+    {
+      "zh": "這個功能對許多管理多個電子郵件帳號的個人和小型企業來說，非常實用。",
+      "en": "This feature has been incredibly useful for many individuals and small businesses managing multiple email accounts."
+    },
+    {
+      "zh": "Hacker News 上網友們的反應很激烈，很多人覺得 Google 又在「收回」便利的功能。",
+      "en": "Reactions on Hacker News were intense, with many feeling Google is once again 'taking back' convenient features."
+    },
+    {
+      "zh": "有人留言說：「Google 又在搞事，是時候該換平台了。」",
+      "en": "One user commented, 'Google is at it again; it's time to switch platforms.'"
+    },
+    {
+      "zh": "也有人擔心這會增加垃圾郵件或讓寄件變得更複雜。",
+      "en": "Others worried this change might increase spam or complicate the sending process."
+    },
+    {
+      "zh": "Google 聲稱這是為了提升安全性，但許多人認為這是在推廣他們的付費服務。",
+      "en": "Google claims this is for improved security, but many believe it's a push for their paid services."
+    },
+    {
+      "zh": "如果你有在使用這個功能，可能要開始找替代方案了，像是 Cloudflare 或其他郵件服務。",
+      "en": "If you use this feature, you might need to start looking for alternatives, like Cloudflare or other mail services."
+    },
+    {
+      "zh": "這真的是科技巨頭策略改變，對一般使用者影響深遠的一個例子。",
+      "en": "This truly is an example of a tech giant's strategic shift deeply impacting everyday users."
+    },
+    {
+      "zh": "最後，我們來關注一則國際新聞：Google 在比利時的 AI 資料中心建設被緊急叫停了。",
+      "en": "Finally, let's turn to international news: Google's AI data center construction in Belgium has been abruptly halted."
+    },
+    {
+      "zh": "原因是當地政府指出該工程存在「非法施工」問題，引發了環境保護的爭議。",
+      "en": "The local government cited 'illegal construction' issues, sparking environmental protection concerns."
+    },
+    {
+      "zh": "這不僅是法律問題，更是全球對於資料中心耗能、用水、以及對生態影響的縮影。",
+      "en": "This isn't just a legal issue; it's a microcosm of global concerns about data center energy, water, and ecological impact."
+    },
+    {
+      "zh": "網友們對此意見分歧，有人質疑 Google 的環保承諾，也有人覺得這是當地社區的「鄰避效應」。",
+      "en": "Netizens had mixed opinions; some questioned Google's environmental commitments, while others saw it as local 'NIMBYism.'"
+    },
+    {
+      "zh": "隨著人工智慧的發展，資料中心的需求越來越大，但對環境的壓力也日益增加。",
+      "en": "As AI develops, the demand for data centers grows, but so does the environmental pressure."
+    },
+    {
+      "zh": "如何在科技進步和地球永續之間取得平衡，是我們這個時代的重要課題。",
+      "en": "Finding a balance between technological advancement and planetary sustainability is a crucial challenge of our time."
+    },
+    {
+      "zh": "這事件提醒我們，即使是科技巨頭，也需要遵守當地法規，並重視環保責任。",
+      "en": "This incident reminds us that even tech giants must abide by local regulations and prioritize environmental responsibility."
+    },
+    {
+      "zh": "或許這會促使更多企業在規劃大型專案時，更早納入環境評估與社區溝通。",
+      "en": "Perhaps this will encourage more companies to integrate environmental assessments and community communication earlier in large projects."
+    },
+    {
+      "zh": "今天我們聊了舊金山機場的迷你模型、Gmail 的功能變革，以及 Google 在比利時遇到的環保挑戰。",
+      "en": "Today we discussed the tiny San Francisco Airport model, Gmail's feature changes, and Google's environmental challenges in Belgium."
+    },
+    {
+      "zh": "希望這些話題讓你對今天發生的事情有更多了解與思考。",
+      "en": "We hope these topics have given you more insight and thoughts on today's events."
+    },
+    {
+      "zh": "感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！",
+      "en": "Thanks for listening, don't forget to subscribe to our channel, and we'll see you next week!"
+    }
+  ],
+  "mp3_filename": "2026-11-29.mp3",
+  "file_size": 2723328,
+  "duration_seconds": 454,
+  "pub_date_rfc2822": "Sun, 29 Nov 2026 03:42:43 +0000"
+}
