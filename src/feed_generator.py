@@ -103,8 +103,10 @@ def build_episode_html_notes(ep: Dict[str, Any]) -> str:
         for idx, seg in enumerate(segments, start=1):
             zh = html.escape(seg.get("zh", ""))
             en = html.escape(seg.get("en", ""))
+            spk_name = html.escape(seg.get("speaker_name") or seg.get("speaker") or "")
+            spk_prefix = f"[{spk_name}] " if spk_name else ""
             parts.append(
-                f"<p><strong>{idx}.</strong> {zh}<br/><em>{en}</em></p>"
+                f"<p><strong>{idx}. {spk_prefix}</strong>{zh}<br/><em>{en}</em></p>"
             )
 
     return "\n".join(parts)
@@ -274,9 +276,16 @@ def generate_web_index(
         for idx, seg in enumerate(ep.get("segments", []), start=1):
             zh = html.escape(seg.get("zh", ""))
             en = html.escape(seg.get("en", ""))
+            spk_id = html.escape(str(seg.get("speaker") or ""))
+            spk_name = html.escape(seg.get("speaker_name") or spk_id)
+            badge_html = (
+                f'<span class="spk spk-{spk_id.lower()}">{spk_name}</span> '
+                if spk_name
+                else ""
+            )
             transcript_rows.append(
                 f"""<div class="pair">
-                  <div class="zh"><span class="num">{idx}.</span> {zh}</div>
+                  <div class="zh"><span class="num">{idx}.</span> {badge_html}{zh}</div>
                   <div class="en">{en}</div>
                 </div>"""
             )
@@ -385,6 +394,19 @@ def generate_web_index(
     .zh {{ font-weight: 500; color: #f1f5f9; }}
     .en {{ color: #93c5fd; font-size: 0.96rem; margin-top: 2px; }}
     .num {{ color: var(--muted); margin-right: 4px; }}
+    .spk {{
+      display: inline-block;
+      font-size: 0.78rem;
+      padding: 1px 8px;
+      border-radius: 999px;
+      margin-right: 6px;
+      font-weight: 600;
+      background: #334155;
+      color: #e2e8f0;
+    }}
+    .spk-a {{ background: rgba(59, 130, 246, 0.25); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.5); }}
+    .spk-b {{ background: rgba(236, 72, 153, 0.25); color: #f9a8d4; border: 1px solid rgba(236, 72, 153, 0.5); }}
+    .spk-c {{ background: rgba(16, 185, 129, 0.25); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.5); }}
   </style>
 </head>
 <body>

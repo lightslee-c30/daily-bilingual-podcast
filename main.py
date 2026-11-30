@@ -54,7 +54,7 @@ def main() -> int:
     args = parser.parse_args()
 
     project_root = Path(__file__).resolve().parent
-    load_dotenv(project_root / ".env")
+    load_dotenv(project_root / ".env", override=True)
 
     config_path = project_root / args.config
     if not config_path.exists():

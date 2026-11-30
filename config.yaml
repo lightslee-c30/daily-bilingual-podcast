@@ -4,8 +4,8 @@
 
 podcast:
   title: "Reddit & News 每日五分鐘雙語精華"
-  subtitle: "每天5分鐘，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆"
-  description: "自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！"
+  subtitle: "每天5分鐘，雙主持人一搭一唱，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆"
+  description: "自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！"
   author: "Daily Bilingual Podcast"
   email: "your-email@example.com"          # 請改為你的 Email（Apple/Spotify 驗證 RSS 擁有權時會用到）
   language: "zh-TW"
@@ -19,7 +19,11 @@ podcast:
 sources:
   # 要抓取的 Reddit 熱門看板 (Subreddits)
   subreddits:
+    - name: "explainlikeimfive"
+      limit: 5
     - name: "todayilearned"
+      limit: 5
+    - name: "cleanjokes"
       limit: 5
     - name: "worldnews"
       limit: 5
@@ -40,62 +44,143 @@ sources:
 script:
   model: "gemini-2.5-flash"
   stories_per_episode: 3                   # 每集挑選幾則最有趣的主題深入介紹
-  target_sentence_pairs: 30                # 目標中英對照組數（約 28~35 組 = 5 分鐘音檔）
+  target_sentence_pairs: 28                # 目標中英對照組數（語速放慢後約 26~30 組 = 5 分鐘音檔）
+
+  # ==========================================
+  # 多主持人 / 來賓互動參數化設定 (Multi-Host & Guest Persona Config)
+  # ==========================================
+  dialogue_style: "結構化說書與相聲式互動（男主持人A「李子」為主講人，負責完整敘事、用具體數據與白話例子拆解話題；女主持人B「小蜜」不搶主講，風格頑皮、戲謔、極度精簡，專門用超短句神補刀、調侃或做利己主義的歪樓聯想）"
+
+  speakers:
+    A:
+      enabled: true
+      name: "李子 (Lee)"
+      role: "主講人 (Male Lead Narrator)"
+      ratio_percent: 78                    # 發言篇幅佔比 (%) — 男生主講佔約 75%~80%
+      voice_preset: "preset_gemini_male"   # 中文使用 Gemini 3.8 Flash TTS 男聲 Sadaltager（台灣自然說話語調）
+      persona: "博學、沉穩風趣的主講人（英文名 Lee）。負責主導整集節目的故事推進，開場喜歡連拋具體數據或驚人事實建立懸念，擅長把複雜科技或新聞總結成「兩大特點」、「三大關鍵」，並用接地氣的生活例子比喻。每當小蜜(Mia)插話吐槽完，李子接話的第一句中文開頭經常會帶著被吐槽後的真實反應，例如「咳咳…」、「哈哈，」、「呵呵，」、「呃…咳，」等輕咳或乾笑聲，但英文翻譯絕對不要把這些狀聲詞翻出來。"
+    B:
+      enabled: true
+      name: "小蜜 (Mia)"
+      role: "搭檔主持 / 活潑頑皮戲謔吐槽 (Lively, Playful & Cheeky Co-host)"
+      ratio_percent: 22                    # 發言篇幅佔比 (%) — 女生適時插話佔約 20%~25%
+      voice_preset: "preset_gemini_female" # 中文使用 Gemini 3.8 Flash TTS 女聲 Zephyr（台灣輕快頑皮語調）
+      persona: "活潑、頑皮、戲謔、古靈精怪、愛開玩笑（英文名 Mia）。說話極度精煉但情緒飽滿，非常喜歡在句首或句中加上生動的語助詞與連續標點符號（例如：「哇!!!!」、「呃....」、「咦？！」、「欸不是，」、「哼哼，」、「天啊！」）來強化活潑語氣！字數精簡（約 6～20 字，不解釋笑點）。有四大招牌反應：1. 誇張驚嘆＋歪樓利己視角（例如：「哇!!!!我也希望有章魚員工。」）；2. 傻眼猶豫語助詞＋一針見血反問（例如：「呃....就是說...只幹活不要錢最安全？」）；3. 戲謔停頓直球（例如：「欸...所以結論就是...老闆當然不會裁掉自己。」）；4. 活潑調侃主講人或苦主。"
+    C:
+      enabled: false                       # 未來若要加入第三位「特邀來賓 C」，只需改為 true 並調整 ratio_percent (例如 A:60, B:20, C:20)
+      name: "傑克博士 (Dr. Jack)"
+      role: "特邀領域專家 / 鄉民代表 (Special Guest)"
+      ratio_percent: 0
+      voice_preset: "preset_2"
+      persona: "資深科技與社會觀察家，說話帶點學術幽默與微酸的業界內幕視角，專門補充第一手職場實況或 Reddit 鄉民最辛辣的專業分析。"
+
+  # ==========================================
+  # 輸出文字稿自動清理與語助詞替換規則 (Transcript Post-Processing Cleanup)
+  # ==========================================
+  text_cleanup:
+    # 1. 僅針對「語句末端（含句尾標點前）」進行替換的規則：
+    sentence_end_replacements:
+      "耶": "噢"                           # 例如：「哇...現在連找藉口都省了耶！」➔「哇...現在連找藉口都省了噢！」
+    # 2. 針對整句任何位置出現皆替換的規則：
+    global_replacements:
+      "囉": "喽"                           # 例如：「咦？坐著不動的人...果然最貴囉？」➔「咦？坐著不動的人...果然最貴喽？」
 
 tts:
   # 語音通道模式:
-  # - "auto": 優先使用免費 Edge-TTS (依下方喜好順序)，若遇限制則自動切換至「微軟 Azure 官方免費正版 API 通道」作為最後備選
+  # - "auto": 依據各主持人綁定的 preset 自動選擇 Gemini 3.8 Flash TTS 或 Edge-TTS，若遇額度或連線限制則自動無縫備援
   # - "azure": 直接強制使用微軟 Azure 官方免費正版 API (需在 .env 設定 AZURE_SPEECH_KEY)
   engine: "auto"
+  gemini_tts_model: "gemini-3.8-flash-tts"
 
-  # 目前啟用的首選聲音方案 (依你的喜好排序: preset_4 > preset_1 > preset_5 > preset_2 > preset_6 > preset_3)
+  # 【方法 A：集合式批次送出 (Batch Gemini TTS)】
+  # 設為 true 時，會將「男主持人(李子)整集所有的中文句子」打包成 1 次 API 請求送出，
+  # 並將「女主持人(小蜜)整集所有的中文句子」打包成 1 次 API 請求送出，再透過靜音偵測自動切分回各句！
+  # 整集 28~30 句中文只需消耗 2 次 Gemini TTS 請求（原本需 28 次），完全不會撞上每分鐘 3 次 (3 RPM) 或每日 10 次的免費限制！
+  gemini_batch_mode: true
+  gemini_batch_max_chars: 2500             # 單次集合式送出字數上限 (Gemini TTS 單次最高可容納約 4,000~5,000 個中文字，一整集約 600 字綽綽有餘)
+
+  # 【關鍵設定】英文部分統一使用方案 4 的 Ava Multilingual（不隨中文主持人切換）
+  unify_english_voice: true
+  unified_en_voice: "en-US-AvaMultilingualNeural"   # 英文統一使用方案 4 的 Ava Multilingual
+  unified_en_rate: "-10%"                           # 英文語速再放慢 (-10% 清晰好跟讀)
+
+  # 單一主持人備用首選聲音方案
   active_preset: "preset_4"
 
   # 預設首選（方案 4：同一位超擬真女聲 Ava Multilingual 包辦中英）
   zh_voice: "en-US-AvaMultilingualNeural"
-  zh_rate: "+0%"
+  zh_rate: "-8%"
   en_voice: "en-US-AvaMultilingualNeural"
-  en_rate: "-4%"
+  en_rate: "-10%"
 
   # 句子之間的停頓時間 (毫秒)
-  pause_between_zh_and_en_ms: 350          # 中文講完到英文之間的停頓
-  pause_after_pair_ms: 680                 # 一組(中+英)講完到下一句之前的停頓
+  pause_between_zh_and_en_ms: 380          # 中文講完到英文之間的停頓
+  pause_after_pair_ms: 680                 # 同一位主持人連續講下一句之前的停頓
+  pause_on_speaker_change_ms: 480          # 主持人切換（A 換 B 插話）時的停頓
 
-  # 你的喜好聲音方案清單（已依你的偏好順序排列：方案4 ➔ 方案1 ➔ 方案5 ➔ 方案2 ➔ 方案6 ➔ 方案3）
+  # 聲音方案清單（已加入 Gemini 3.8 Flash TTS 台灣自然語調方案 + 原有 6 大微軟方案）
   presets:
+    preset_gemini_male:
+      name: "Gemini 3.8 Flash TTS：台灣自然沉穩男聲 (Sadaltager - 李子 Lee 專用)"
+      provider: "gemini"
+      model: "gemini-3.8-flash-tts"
+      zh_voice: "Sadaltager"
+      # 注意：請保持 zh_style_prompt 為空字串 ""！Gemini TTS 的 Sadaltager 讀取繁體中文時本身即為自然台灣口語，若加上文字提示詞會被當成台詞唸出來
+      zh_style_prompt: ""
+      zh_rate: "-8%"
+      # 若 Gemini TTS API 達免費額度上限時的同性別男聲備援：
+      zh_fallback_voices:
+        - "zh-CN-YunxiNeural"
+        - "en-US-BrianMultilingualNeural"
+      en_voice: "en-US-AvaMultilingualNeural"
+      en_rate: "-10%"
+    preset_gemini_female:
+      name: "Gemini 3.8 Flash TTS：台灣輕快頑皮女聲 (Zephyr - 小蜜 Mia 專用)"
+      provider: "gemini"
+      model: "gemini-3.8-flash-tts"
+      zh_voice: "Zephyr"
+      # 注意：請保持 zh_style_prompt 為空字串 ""！Zephyr 讀取繁體中文時本身即為自然台灣女聲
+      zh_style_prompt: ""
+      zh_rate: "-2%"
+      # 若 Gemini TTS API 達免費額度上限時的同性別女聲備援：
+      zh_fallback_voices:
+        - "en-US-AvaMultilingualNeural"
+        - "zh-TW-HsiaoChenNeural"
+      en_voice: "en-US-AvaMultilingualNeural"
+      en_rate: "-10%"
     preset_4:
       name: "方案 4：同一位超擬真女聲包辦中英 (Ava Multilingual)"
       zh_voice: "en-US-AvaMultilingualNeural"
-      zh_rate: "+0%"
+      zh_rate: "-2%"
       en_voice: "en-US-AvaMultilingualNeural"
-      en_rate: "-4%"
+      en_rate: "-10%"
     preset_1:
       name: "方案 1：台灣溫暖女聲（曉臻）＋ 美國擬真女聲（Ava）"
       zh_voice: "zh-TW-HsiaoChenNeural"
-      zh_rate: "+2%"
+      zh_rate: "-4%"
       en_voice: "en-US-AvaMultilingualNeural"
-      en_rate: "-4%"
-    preset_5:
-      name: "方案 5：同一位超擬真男聲包辦中英 (Andrew Multilingual)"
-      zh_voice: "en-US-AndrewMultilingualNeural"
-      zh_rate: "+0%"
-      en_voice: "en-US-AndrewMultilingualNeural"
-      en_rate: "-4%"
+      en_rate: "-10%"
     preset_2:
       name: "方案 2：陽光磁性男聲（雲希）＋ 美國電台男聲（Andrew）"
       zh_voice: "zh-CN-YunxiNeural"
-      zh_rate: "+0%"
-      en_voice: "en-US-AndrewMultilingualNeural"
-      en_rate: "-4%"
+      zh_rate: "-8%"
+      en_voice: "en-US-AndrewNeural"
+      en_rate: "-10%"
+    preset_5:
+      name: "方案 5：同一位超擬真男聲包辦中英 (Brian Multilingual)"
+      zh_voice: "en-US-BrianMultilingualNeural"
+      zh_rate: "-8%"
+      en_voice: "en-US-AvaMultilingualNeural"
+      en_rate: "-10%"
     preset_6:
       name: "方案 6：高情感說書女聲（曉曉）＋ 柔和美語（Jenny）"
       zh_voice: "zh-CN-XiaoxiaoNeural"
-      zh_rate: "+0%"
+      zh_rate: "-8%"
       en_voice: "en-US-JennyNeural"
-      en_rate: "-4%"
+      en_rate: "-10%"
     preset_3:
       name: "方案 3：台灣輕快女聲（曉雨）＋ 美國活力女聲（Emma）"
       zh_voice: "zh-TW-HsiaoYuNeural"
-      zh_rate: "+0%"
+      zh_rate: "-8%"
       en_voice: "en-US-EmmaMultilingualNeural"
-      en_rate: "-4%"
+      en_rate: "-10%"

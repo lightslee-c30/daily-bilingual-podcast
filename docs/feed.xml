@@ -5,11 +5,11 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Reddit &amp; News 每日五分鐘雙語精華</title>
-    <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
-    <atom:link href="https://lightslee-c30.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</description>
-    <itunes:subtitle>每天5分鐘，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆</itunes:subtitle>
-    <itunes:summary>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</itunes:summary>
+    <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
+    <atom:link href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</description>
+    <itunes:subtitle>每天5分鐘，雙主持人一搭一唱，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆</itunes:subtitle>
+    <itunes:summary>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</itunes:summary>
     <language>zh-TW</language>
     <itunes:author>Daily Bilingual Podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -18,16 +18,49 @@
       <itunes:name>Daily Bilingual Podcast</itunes:name>
       <itunes:email>lightslee@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg"/>
+    <itunes:image href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg"/>
     <image>
-      <url>https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg</url>
+      <url>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg</url>
       <title>Reddit &amp; News 每日五分鐘雙語精華</title>
-      <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
+      <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
     </image>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
     <lastBuildDate>Sun, 29 Nov 2026 03:42:43 +0000</lastBuildDate>
+    <item>
+      <title>【雙主持示範集】有些突然！AI 時代不會被取代的工作與章魚的秘密 (2026-11-30)</title>
+      <itunes:title>【雙主持示範集】有些突然！AI 時代不會被取代的工作與章魚的秘密 (2026-11-30)</itunes:title>
+      <description>本集為雙主持人（李子 Lee &amp; 小蜜 Mia）互動示範集：以「說書拆解 + 頑皮戲謔吐槽」風格，一句中文、一句英文聊 AI 裁員潮下最安全的工作與 Reddit 熱門冷知識。</description>
+      <itunes:summary>本集為雙主持人（李子 Lee &amp; 小蜜 Mia）互動示範集：以「說書拆解 + 頑皮戲謔吐槽」風格，一句中文、一句英文聊 AI 裁員潮下最安全的工作與 Reddit 熱門冷知識。</itunes:summary>
+      <content:encoded><![CDATA[<p>本集為雙主持人（李子 Lee &amp; 小蜜 Mia）互動示範集：以「說書拆解 + 頑皮戲謔吐槽」風格，一句中文、一句英文聊 AI 裁員潮下最安全的工作與 Reddit 熱門冷知識。</p>
+<h3>今日話題來源 (Sources)</h3><ul>
+<li><a href="https://www.reddit.com/r/technology/">Reddit r/technology &amp; r/todayilearned Highlights</a></li>
+</ul>
+<h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
+<p><strong>1. [李子 (Lee)] </strong>大家好，我是李子，歡迎回到我和小蜜的每日五分鐘雙語精華，今天一開頭我們先來看一組有點突然的數據。<br/><em>Hello everyone, I&#x27;m Lee, welcome back to my daily bilingual highlights with Mia; let&#x27;s start today with some rather sudden numbers.</em></p>
+<p><strong>2. [李子 (Lee)] </strong>今年才剛過幾個月，全球科技巨頭已經接連宣布了好幾波破萬人的大裁員，而且老闆們都直接承認是因為人工智慧已經接手了營運。<br/><em>Just a few months into the year, global tech giants have announced massive layoffs, openly admitting that AI is taking over operations.</em></p>
+<p><strong>3. [小蜜 (Mia)] </strong>哇...現在連找藉口都省了噢！<br/><em>Wow... now they don&#x27;t even bother making excuses!</em></p>
+<p><strong>4. [李子 (Lee)] </strong>咳咳…沒錯，而且這次裁員潮有兩個非常明顯的特點，第一是集中在科技與資訊公司，第二是裁掉的幾乎都是坐辦公室的白領和中階主管。<br/><em>Exactly, and this wave has two clear traits: first, it hits tech firms, and second, it mostly targets white-collar middle managers.</em></p>
+<p><strong>5. [李子 (Lee)] </strong>反而是倉庫裡負責搬箱子跟現場維修的員工幾乎沒怎麼裁，因為人工智慧暫時還不會自己去搬箱子。<br/><em>Meanwhile, warehouse workers moving boxes were barely touched, because AI cannot physically move boxes on its own yet.</em></p>
+<p><strong>6. [小蜜 (Mia)] </strong>咦？坐著不動的人...果然最貴喽？<br/><em>Huh? People who just sit still... are indeed the most expensive?</em></p>
+<p><strong>7. [李子 (Lee)] </strong>哈哈，說到點子上了，所以網路上大家都在討論，到底哪些工作即使到了人工智慧全面普及的時代，也永遠不會被取代。<br/><em>Spot on, and that is why everyone online is debating which jobs will never be replaced even when AI is everywhere.</em></p>
+<p><strong>8. [李子 (Lee)] </strong>其實最核心的第一類，就是跟權力與最終責任有關的工作，因為人類永遠只會把人工智慧當成工具，而不會讓工具當自己的老闆。<br/><em>The first core category involves power and ultimate responsibility, because humans will always treat AI as a tool, never as their boss.</em></p>
+<p><strong>9. [小蜜 (Mia)] </strong>欸...所以結論就是...老闆當然不會裁掉自己。<br/><em>Wait... so the conclusion is... bosses obviously won&#x27;t fire themselves.</em></p>
+<p><strong>10. [李子 (Lee)] </strong>呵呵…除了當老闆之外，如果你做的事情不是單純追求產量，而是享受創作過程本身，那人工智慧怎麼發展也淘汰不了你。<br/><em>Besides being the boss, if your work isn&#x27;t just chasing output volume but enjoying the creative process itself, AI can never eliminate you.</em></p>
+<p><strong>11. [小蜜 (Mia)] </strong>呃....就是說...只幹活不要錢最安全？<br/><em>Uh... meaning... working for free is the safest?</em></p>
+<p><strong>12. [李子 (Lee)] </strong>呃…咳咳，這總結得太狠了，我們還是趕快來看第二則讓人心情放鬆一點的今日冷知識看板熱門文章。<br/><em>That summary is way too ruthless; let&#x27;s quickly move on to a more relaxing trending post from the Today I Learned board.</em></p>
+<p><strong>13. [李子 (Lee)] </strong>海洋生物學家指出，章魚其實擁有三個心臟，而且牠們的血液因為富含銅離子，看起來是藍色的。<br/><em>Marine biologists point out that octopuses actually have three hearts, and their blood is blue because it is rich in copper.</em></p>
+<p><strong>14. [李子 (Lee)] </strong>更神奇的是，章魚有三分之二的神經元都不在腦袋裡，而是分布在八條觸手上，所以每條觸手都能獨立思考跟做決定。<br/><em>Even crazier, two-thirds of an octopus&#x27;s neurons are in its eight arms rather than its brain, so each arm can make decisions independently.</em></p>
+<p><strong>15. [小蜜 (Mia)] </strong>哇!!!!我也希望有章魚員工。<br/><em>Wow! I wish I had octopus employees too!</em></p>
+<p><strong>16. [李子 (Lee)] </strong>哈哈，你這老闆當得太稱職了，以上就是今天我和小蜜的五分鐘雙語精華，感謝大家收聽，我們明天見！<br/><em>You would make quite a boss; that wraps up today&#x27;s five-minute bilingual highlights with Mia, thanks for listening, and see you tomorrow!</em></p>]]></content:encoded>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-bilingual-podcast-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:34:23 +0000</pubDate>
+      <itunes:duration>04:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>今日雙語精華：迷你機場、Gmail震撼彈與Google環保爭議</title>
       <itunes:title>今日雙語精華：迷你機場、Gmail震撼彈與Google環保爭議</itunes:title>
@@ -342,33 +375,33 @@
 <li><a href="https://www.bbc.co.uk/news/articles/c5dj1dkwzvzwo?at_medium=RSS&amp;at_campaign=rss">Van Gogh painting sells for record $190.4m after row over its Nazi history</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 哈囉，各位聽眾朋友，午安！我是你們的雙語主持人。<br/><em>Hello everyone, good afternoon! I&#x27;m your bilingual host.</em></p>
-<p><strong>2.</strong> 今天二零二六年十一月十九日，又到了我們的每日五分鐘精華時間囉！<br/><em>Today, November nineteenth, two thousand twenty-six, it&#x27;s time for our daily five-minute highlights!</em></p>
-<p><strong>3.</strong> 今天我們要聊聊烏克蘭的地下戰事、AI 巨頭的驚人估值，還有梵谷爭議畫作的天價拍賣。<br/><em>Today, we&#x27;ll talk about Ukraine&#x27;s underground war, an AI giant&#x27;s stunning valuation, and Van Gogh&#x27;s controversial painting selling for a record price.</em></p>
-<p><strong>4.</strong> 首先，來看看烏克蘭戰場上一個很特別的發展。<br/><em>First up, let&#x27;s look at a very unique development on the Ukrainian battlefield.</em></p>
-<p><strong>5.</strong> BBC 報導說，烏克蘭軍隊現在竟然在舊的天然氣管道和蘇聯時期隧道裡打仗！<br/><em>The BBC reports that Ukrainian forces are now fighting in old gas pipelines and Soviet-era tunnels!</em></p>
-<p><strong>6.</strong> 這聽起來是不是很像科幻電影？他們說「無人機在這裡飛不起來」。<br/><em>Doesn&#x27;t that sound like a sci-fi movie? They say &#x27;the drones don&#x27;t fly here.&#x27;</em></p>
-<p><strong>7.</strong> Reddit 網友們都驚呆了，有人說：「這根本是現代版的《地心歷險記》吧，只是沒有恐龍，只有砲彈！」<br/><em>Reddit users are stunned; one commented, &#x27;This is a modern-day &#x27;Journey to the Center of the Earth,&#x27; but with shells instead of dinosaurs!&#x27;</em></p>
-<p><strong>8.</strong> 也有人開玩笑說：「難道以後戰爭都要打到地底下了嗎？感覺很像玩電動遊戲！」<br/><em>Another joked, &#x27;Are all future wars going underground? It feels just like playing a video game!&#x27;</em></p>
-<p><strong>9.</strong> 這種地下戰術確實很特別，顯示戰爭型態一直在演變。<br/><em>This underground tactic is truly unique, showing how the nature of warfare is constantly evolving.</em></p>
-<p><strong>10.</strong> 接下來，我們來看看科技界的大新聞。<br/><em>Next up, let&#x27;s turn to some big news from the tech world.</em></p>
-<p><strong>11.</strong> AI 巨頭 Anthropic 在首次公開募股前，估值竟然高達一兆五千億美元！<br/><em>AI giant Anthropic is valued at an astounding one point five trillion dollars ahead of its stock market debut!</em></p>
-<p><strong>12.</strong> 這家公司才成立短短五年，就已經成為人工智慧領域的超級巨星。<br/><em>This company, founded just five years ago, has already become a superstar in the field of artificial intelligence.</em></p>
-<p><strong>13.</strong> Reddit 上有網友驚呼：「哇，才五年就值一兆五千億美元？我的存款連零頭都不到！」<br/><em>A Reddit user exclaimed, &#x27;Wow, one point five trillion dollars in just five years? My savings aren&#x27;t even a fraction of that!&#x27;</em></p>
-<p><strong>14.</strong> 也有人開始思考：「難道以後我們的老闆都會是 AI 嗎？感覺有點怕怕的，但又好像很酷。」<br/><em>Others pondered, &#x27;Will our future bosses be AIs? It feels a bit scary, but also kind of cool.&#x27;</em></p>
-<p><strong>15.</strong> 這數字真的令人咋舌，也讓我們看到 AI 產業發展的驚人速度。<br/><em>This number is truly jaw-dropping and highlights the incredible speed of AI industry development.</em></p>
-<p><strong>16.</strong> 它也預示著未來世界可能會有更多 AI 融入我們的生活。<br/><em>It also foretells a future where AI will be even more integrated into our daily lives.</em></p>
-<p><strong>17.</strong> 最後一個故事，我們要聊聊藝術品拍賣市場的震撼彈。<br/><em>For our final story, let&#x27;s talk about a bombshell in the art auction market.</em></p>
-<p><strong>18.</strong> 梵谷的畫作《栗樹開花》以一億九千零四十萬美元的天價成交，創下紀錄。<br/><em>Van Gogh&#x27;s painting &#x27;Chestnut Trees in Blossom&#x27; sold for a record one hundred ninety point four million dollars.</em></p>
-<p><strong>19.</strong> 這幅畫的拍賣過程引起爭議，因為它曾捲入納粹歷史。<br/><em>The auction of this painting caused controversy because of its past involvement with Nazi history.</em></p>
-<p><strong>20.</strong> Reddit 網友對此反應兩極，有人說：「一張畫賣到一億九千萬美元，我連房租都快付不起了，貧富差距真是大！」<br/><em>Reddit users had mixed reactions; one said, &#x27;A painting sold for one hundred ninety million dollars, and I can barely afford rent. The wealth gap is huge!&#x27;</em></p>
-<p><strong>21.</strong> 也有人更關注其背後的歷史：「藝術品捲入納粹歷史，這背後的故事比畫本身更引人深思耶。」<br/><em>Others focused more on its history: &#x27;Artworks involved in Nazi history? The story behind it is even more thought-provoking than the painting itself.&#x27;</em></p>
-<p><strong>22.</strong> 這也讓我們思考，藝術品的價值除了美學，歷史和道德層面也同樣重要。<br/><em>This makes us ponder that beyond aesthetics, the historical and ethical dimensions of art are equally important.</em></p>
-<p><strong>23.</strong> 特別是當它牽涉到如此沉重的過往。<br/><em>Especially when it involves such a heavy past.</em></p>
-<p><strong>24.</strong> 今天的節目就到這裡告一段落，希望大家聽得開心也學到新知識。<br/><em>That concludes today&#x27;s show. I hope you enjoyed it and learned something new.</em></p>
-<p><strong>25.</strong> 別忘了訂閱我們的頻道，才不會錯過每天的雙語精華！<br/><em>Don&#x27;t forget to subscribe to our channel so you won&#x27;t miss our daily bilingual highlights!</em></p>
-<p><strong>26.</strong> 我是你們的主持人，我們明天同一時間空中再會囉！<br/><em>I&#x27;m your host, and we&#x27;ll meet again on air at the same time tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
+<p><strong>1. </strong>哈囉，各位聽眾朋友，午安！我是你們的雙語主持人。<br/><em>Hello everyone, good afternoon! I&#x27;m your bilingual host.</em></p>
+<p><strong>2. </strong>今天二零二六年十一月十九日，又到了我們的每日五分鐘精華時間囉！<br/><em>Today, November nineteenth, two thousand twenty-six, it&#x27;s time for our daily five-minute highlights!</em></p>
+<p><strong>3. </strong>今天我們要聊聊烏克蘭的地下戰事、AI 巨頭的驚人估值，還有梵谷爭議畫作的天價拍賣。<br/><em>Today, we&#x27;ll talk about Ukraine&#x27;s underground war, an AI giant&#x27;s stunning valuation, and Van Gogh&#x27;s controversial painting selling for a record price.</em></p>
+<p><strong>4. </strong>首先，來看看烏克蘭戰場上一個很特別的發展。<br/><em>First up, let&#x27;s look at a very unique development on the Ukrainian battlefield.</em></p>
+<p><strong>5. </strong>BBC 報導說，烏克蘭軍隊現在竟然在舊的天然氣管道和蘇聯時期隧道裡打仗！<br/><em>The BBC reports that Ukrainian forces are now fighting in old gas pipelines and Soviet-era tunnels!</em></p>
+<p><strong>6. </strong>這聽起來是不是很像科幻電影？他們說「無人機在這裡飛不起來」。<br/><em>Doesn&#x27;t that sound like a sci-fi movie? They say &#x27;the drones don&#x27;t fly here.&#x27;</em></p>
+<p><strong>7. </strong>Reddit 網友們都驚呆了，有人說：「這根本是現代版的《地心歷險記》吧，只是沒有恐龍，只有砲彈！」<br/><em>Reddit users are stunned; one commented, &#x27;This is a modern-day &#x27;Journey to the Center of the Earth,&#x27; but with shells instead of dinosaurs!&#x27;</em></p>
+<p><strong>8. </strong>也有人開玩笑說：「難道以後戰爭都要打到地底下了嗎？感覺很像玩電動遊戲！」<br/><em>Another joked, &#x27;Are all future wars going underground? It feels just like playing a video game!&#x27;</em></p>
+<p><strong>9. </strong>這種地下戰術確實很特別，顯示戰爭型態一直在演變。<br/><em>This underground tactic is truly unique, showing how the nature of warfare is constantly evolving.</em></p>
+<p><strong>10. </strong>接下來，我們來看看科技界的大新聞。<br/><em>Next up, let&#x27;s turn to some big news from the tech world.</em></p>
+<p><strong>11. </strong>AI 巨頭 Anthropic 在首次公開募股前，估值竟然高達一兆五千億美元！<br/><em>AI giant Anthropic is valued at an astounding one point five trillion dollars ahead of its stock market debut!</em></p>
+<p><strong>12. </strong>這家公司才成立短短五年，就已經成為人工智慧領域的超級巨星。<br/><em>This company, founded just five years ago, has already become a superstar in the field of artificial intelligence.</em></p>
+<p><strong>13. </strong>Reddit 上有網友驚呼：「哇，才五年就值一兆五千億美元？我的存款連零頭都不到！」<br/><em>A Reddit user exclaimed, &#x27;Wow, one point five trillion dollars in just five years? My savings aren&#x27;t even a fraction of that!&#x27;</em></p>
+<p><strong>14. </strong>也有人開始思考：「難道以後我們的老闆都會是 AI 嗎？感覺有點怕怕的，但又好像很酷。」<br/><em>Others pondered, &#x27;Will our future bosses be AIs? It feels a bit scary, but also kind of cool.&#x27;</em></p>
+<p><strong>15. </strong>這數字真的令人咋舌，也讓我們看到 AI 產業發展的驚人速度。<br/><em>This number is truly jaw-dropping and highlights the incredible speed of AI industry development.</em></p>
+<p><strong>16. </strong>它也預示著未來世界可能會有更多 AI 融入我們的生活。<br/><em>It also foretells a future where AI will be even more integrated into our daily lives.</em></p>
+<p><strong>17. </strong>最後一個故事，我們要聊聊藝術品拍賣市場的震撼彈。<br/><em>For our final story, let&#x27;s talk about a bombshell in the art auction market.</em></p>
+<p><strong>18. </strong>梵谷的畫作《栗樹開花》以一億九千零四十萬美元的天價成交，創下紀錄。<br/><em>Van Gogh&#x27;s painting &#x27;Chestnut Trees in Blossom&#x27; sold for a record one hundred ninety point four million dollars.</em></p>
+<p><strong>19. </strong>這幅畫的拍賣過程引起爭議，因為它曾捲入納粹歷史。<br/><em>The auction of this painting caused controversy because of its past involvement with Nazi history.</em></p>
+<p><strong>20. </strong>Reddit 網友對此反應兩極，有人說：「一張畫賣到一億九千萬美元，我連房租都快付不起了，貧富差距真是大！」<br/><em>Reddit users had mixed reactions; one said, &#x27;A painting sold for one hundred ninety million dollars, and I can barely afford rent. The wealth gap is huge!&#x27;</em></p>
+<p><strong>21. </strong>也有人更關注其背後的歷史：「藝術品捲入納粹歷史，這背後的故事比畫本身更引人深思耶。」<br/><em>Others focused more on its history: &#x27;Artworks involved in Nazi history? The story behind it is even more thought-provoking than the painting itself.&#x27;</em></p>
+<p><strong>22. </strong>這也讓我們思考，藝術品的價值除了美學，歷史和道德層面也同樣重要。<br/><em>This makes us ponder that beyond aesthetics, the historical and ethical dimensions of art are equally important.</em></p>
+<p><strong>23. </strong>特別是當它牽涉到如此沉重的過往。<br/><em>Especially when it involves such a heavy past.</em></p>
+<p><strong>24. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新知識。<br/><em>That concludes today&#x27;s show. I hope you enjoyed it and learned something new.</em></p>
+<p><strong>25. </strong>別忘了訂閱我們的頻道，才不會錯過每天的雙語精華！<br/><em>Don&#x27;t forget to subscribe to our channel so you won&#x27;t miss our daily bilingual highlights!</em></p>
+<p><strong>26. </strong>我是你們的主持人，我們明天同一時間空中再會囉！<br/><em>I&#x27;m your host, and we&#x27;ll meet again on air at the same time tomorrow!</em></p>]]></content:encoded>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:06:27 +0000</pubDate>
       <itunes:duration>06:05</itunes:duration>
@@ -387,36 +420,36 @@
 <li><a href="https://www.bbc.co.uk/news/articles/ckg5ry8m49ggo?at_medium=RSS&amp;at_campaign=rss">Philippines police ask prosecutors to charge Thomas Markle over child sex abuse material</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 哈囉，各位聽眾朋友，歡迎收聽『耳邊風雙語頻道』，我是你們的主持人。<br/><em>Hello, everyone! Welcome to the &#x27;Earbud Breeze Bilingual Channel.&#x27; I&#x27;m your host.</em></p>
-<p><strong>2.</strong> 今天是二零二六年十一月十八日，我們又為大家整理了全球最熱門的雙語話題。<br/><em>Today is November eighteenth, twenty twenty-six, and we&#x27;ve gathered the hottest bilingual topics globally for you.</em></p>
-<p><strong>3.</strong> 今天我們要聊烏克蘭的橋樑攻防、輝達的晶片霸業，與英國皇室親家的驚人醜聞。<br/><em>Today, we&#x27;ll discuss Ukraine&#x27;s bridge attacks, Nvidia&#x27;s chip dominance, and a shocking royal family scandal.</em></p>
-<p><strong>4.</strong> 首先，我們來看看俄烏戰爭的最新發展，克里米亞大橋再次成為焦點。<br/><em>First, let&#x27;s dive into the latest in the Russia-Ukraine war, with the Crimean Bridge back in the spotlight.</em></p>
-<p><strong>5.</strong> 烏克蘭總統澤倫斯基盛讚這次對克里米亞大橋的襲擊是「史無前例」的成功。<br/><em>Ukrainian President Zelensky hailed the strike on the Crimean Bridge as an &#x27;unprecedented&#x27; success.</em></p>
-<p><strong>6.</strong> 據報導，這次攻擊經過數週精心策劃，導致這座戰略性橋樑部分坍塌。<br/><em>Reports suggest the attack was weeks in the making, causing a partial collapse of the strategic bridge.</em></p>
-<p><strong>7.</strong> Reddit網友們也炸鍋了，有人說「這橋是不是有什麼魔咒啊，怎麼老是出事？」<br/><em>Reddit users exploded with comments; one said, &#x27;Does this bridge have a curse? Why is it always getting hit?&#x27;</em></p>
-<p><strong>8.</strong> 另一個網友則幽默表示：「烏克蘭工程師可能比俄羅斯建築師更了解這座橋！」<br/><em>Another user humorously remarked, &#x27;Ukrainian engineers probably know this bridge better than Russian architects!&#x27;</em></p>
-<p><strong>9.</strong> 這場戰略性攻擊，無疑再次證明了烏克蘭在反擊上的決心與能力。<br/><em>This strategic attack undoubtedly reaffirms Ukraine&#x27;s resolve and capability in its counter-offensive.</em></p>
-<p><strong>10.</strong> 接下來，我們把焦點轉向科技界，來聊聊晶片巨頭輝達的最新動態。<br/><em>Next, let&#x27;s shift our focus to the tech world and discuss the latest from chip giant Nvidia.</em></p>
-<p><strong>11.</strong> 輝達最近公布了亮眼的季度財報，但最令人驚訝的是，他們不打算讓黃仁勳回鍋。<br/><em>Nvidia recently reported impressive quarterly earnings, but surprisingly, they won&#x27;t reinstate Jensen Huang.</em></p>
-<p><strong>12.</strong> 想當年，黃仁勳的「戲劇性」離職，可是讓整個科技圈都震驚不已。<br/><em>Remember, Huang&#x27;s &#x27;dramatic&#x27; exit once sent shockwaves throughout the entire tech industry.</em></p>
-<p><strong>13.</strong> 結果公司在他離開後，AI晶片業務依然強勁，營收持續飆升。<br/><em>Yet, after his departure, the company&#x27;s AI chip business remained strong, with revenue continuing to surge.</em></p>
-<p><strong>14.</strong> Reddit上有人開玩笑說：「看來輝達的AI晶片，自己就會印鈔票！」<br/><em>On Reddit, someone joked, &#x27;It seems Nvidia&#x27;s AI chips print money all by themselves!&#x27;</em></p>
-<p><strong>15.</strong> 也有人評論道：「這證明了公司的成功不只靠一個人，而是整個團隊的努力。」<br/><em>Another commented, &#x27;This proves the company&#x27;s success isn&#x27;t just one person, but the entire team&#x27;s effort.&#x27;</em></p>
-<p><strong>16.</strong> 這也讓大家重新思考，頂尖領導者對一家公司的影響究竟有多大呢？<br/><em>This also makes us rethink how much impact a top leader truly has on a company.</em></p>
-<p><strong>17.</strong> 最後，我們要來聊一個更勁爆的話題，關於英國皇室梅根的父親湯瑪斯·馬克爾。<br/><em>Finally, we have a more explosive topic: Meghan Markle&#x27;s father, Thomas Markle.</em></p>
-<p><strong>18.</strong> 菲律賓警方已要求檢察官起訴他，指控他涉嫌持有兒童性虐待材料。<br/><em>Philippine police have asked prosecutors to charge him, alleging possession of child sex abuse material.</em></p>
-<p><strong>19.</strong> 馬克爾目前在美國被拘留，他之前一直否認所有這些指控。<br/><em>Markle is currently held in custody in the US, having previously denied all these allegations.</em></p>
-<p><strong>20.</strong> 這消息一出，Reddit社群簡直炸開了鍋，許多網友都表示非常震驚。<br/><em>As soon as this news broke, the Reddit community exploded, with many users expressing deep shock.</em></p>
-<p><strong>21.</strong> 有網友憤怒地說：「這種行為簡直令人髮指，必須嚴懲不貸！」<br/><em>One user angrily stated, &#x27;This behavior is utterly outrageous; there must be severe punishment!&#x27;</em></p>
-<p><strong>22.</strong> 也有人提到：「這跟他的皇室親家身份無關，法律面前人人平等。」<br/><em>Another remarked, &#x27;This has nothing to do with his royal connection; everyone is equal before the law.&#x27;</em></p>
-<p><strong>23.</strong> 這起事件無疑再次提醒我們，法律與道德底線是不容挑戰的。<br/><em>This incident undoubtedly reminds us again that legal and moral boundaries cannot be challenged.</em></p>
-<p><strong>24.</strong> 這也引發了公眾對名人和其親屬行為的廣泛討論。<br/><em>It also sparked widespread public discussion about the conduct of celebrities and their relatives.</em></p>
-<p><strong>25.</strong> 今天的節目內容是不是非常精彩又充滿話題性呢？<br/><em>Was today&#x27;s episode exciting and full of interesting, thought-provoking topics?</em></p>
-<p><strong>26.</strong> 從國際戰略、科技巨頭到名人醜聞，每一則都充滿了話題性。<br/><em>From international strategy, tech giants, to celebrity scandals, each topic is full of conversation.</em></p>
-<p><strong>27.</strong> 感謝收聽今天的『耳邊風雙語頻道』，希望大家喜歡今天的內容。<br/><em>Thanks for tuning into today&#x27;s &#x27;Earbud Breeze Bilingual Channel.&#x27; Hope you enjoyed today&#x27;s content.</em></p>
-<p><strong>28.</strong> 別忘了訂閱我們的頻道，並且分享給你身邊的朋友喔！<br/><em>Don&#x27;t forget to subscribe to our channel and share it with your friends!</em></p>
-<p><strong>29.</strong> 我們下週同一時間再見，祝你有美好的一天！<br/><em>We&#x27;ll see you next week at the same time. Have a wonderful day!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
+<p><strong>1. </strong>哈囉，各位聽眾朋友，歡迎收聽『耳邊風雙語頻道』，我是你們的主持人。<br/><em>Hello, everyone! Welcome to the &#x27;Earbud Breeze Bilingual Channel.&#x27; I&#x27;m your host.</em></p>
+<p><strong>2. </strong>今天是二零二六年十一月十八日，我們又為大家整理了全球最熱門的雙語話題。<br/><em>Today is November eighteenth, twenty twenty-six, and we&#x27;ve gathered the hottest bilingual topics globally for you.</em></p>
+<p><strong>3. </strong>今天我們要聊烏克蘭的橋樑攻防、輝達的晶片霸業，與英國皇室親家的驚人醜聞。<br/><em>Today, we&#x27;ll discuss Ukraine&#x27;s bridge attacks, Nvidia&#x27;s chip dominance, and a shocking royal family scandal.</em></p>
+<p><strong>4. </strong>首先，我們來看看俄烏戰爭的最新發展，克里米亞大橋再次成為焦點。<br/><em>First, let&#x27;s dive into the latest in the Russia-Ukraine war, with the Crimean Bridge back in the spotlight.</em></p>
+<p><strong>5. </strong>烏克蘭總統澤倫斯基盛讚這次對克里米亞大橋的襲擊是「史無前例」的成功。<br/><em>Ukrainian President Zelensky hailed the strike on the Crimean Bridge as an &#x27;unprecedented&#x27; success.</em></p>
+<p><strong>6. </strong>據報導，這次攻擊經過數週精心策劃，導致這座戰略性橋樑部分坍塌。<br/><em>Reports suggest the attack was weeks in the making, causing a partial collapse of the strategic bridge.</em></p>
+<p><strong>7. </strong>Reddit網友們也炸鍋了，有人說「這橋是不是有什麼魔咒啊，怎麼老是出事？」<br/><em>Reddit users exploded with comments; one said, &#x27;Does this bridge have a curse? Why is it always getting hit?&#x27;</em></p>
+<p><strong>8. </strong>另一個網友則幽默表示：「烏克蘭工程師可能比俄羅斯建築師更了解這座橋！」<br/><em>Another user humorously remarked, &#x27;Ukrainian engineers probably know this bridge better than Russian architects!&#x27;</em></p>
+<p><strong>9. </strong>這場戰略性攻擊，無疑再次證明了烏克蘭在反擊上的決心與能力。<br/><em>This strategic attack undoubtedly reaffirms Ukraine&#x27;s resolve and capability in its counter-offensive.</em></p>
+<p><strong>10. </strong>接下來，我們把焦點轉向科技界，來聊聊晶片巨頭輝達的最新動態。<br/><em>Next, let&#x27;s shift our focus to the tech world and discuss the latest from chip giant Nvidia.</em></p>
+<p><strong>11. </strong>輝達最近公布了亮眼的季度財報，但最令人驚訝的是，他們不打算讓黃仁勳回鍋。<br/><em>Nvidia recently reported impressive quarterly earnings, but surprisingly, they won&#x27;t reinstate Jensen Huang.</em></p>
+<p><strong>12. </strong>想當年，黃仁勳的「戲劇性」離職，可是讓整個科技圈都震驚不已。<br/><em>Remember, Huang&#x27;s &#x27;dramatic&#x27; exit once sent shockwaves throughout the entire tech industry.</em></p>
+<p><strong>13. </strong>結果公司在他離開後，AI晶片業務依然強勁，營收持續飆升。<br/><em>Yet, after his departure, the company&#x27;s AI chip business remained strong, with revenue continuing to surge.</em></p>
+<p><strong>14. </strong>Reddit上有人開玩笑說：「看來輝達的AI晶片，自己就會印鈔票！」<br/><em>On Reddit, someone joked, &#x27;It seems Nvidia&#x27;s AI chips print money all by themselves!&#x27;</em></p>
+<p><strong>15. </strong>也有人評論道：「這證明了公司的成功不只靠一個人，而是整個團隊的努力。」<br/><em>Another commented, &#x27;This proves the company&#x27;s success isn&#x27;t just one person, but the entire team&#x27;s effort.&#x27;</em></p>
+<p><strong>16. </strong>這也讓大家重新思考，頂尖領導者對一家公司的影響究竟有多大呢？<br/><em>This also makes us rethink how much impact a top leader truly has on a company.</em></p>
+<p><strong>17. </strong>最後，我們要來聊一個更勁爆的話題，關於英國皇室梅根的父親湯瑪斯·馬克爾。<br/><em>Finally, we have a more explosive topic: Meghan Markle&#x27;s father, Thomas Markle.</em></p>
+<p><strong>18. </strong>菲律賓警方已要求檢察官起訴他，指控他涉嫌持有兒童性虐待材料。<br/><em>Philippine police have asked prosecutors to charge him, alleging possession of child sex abuse material.</em></p>
+<p><strong>19. </strong>馬克爾目前在美國被拘留，他之前一直否認所有這些指控。<br/><em>Markle is currently held in custody in the US, having previously denied all these allegations.</em></p>
+<p><strong>20. </strong>這消息一出，Reddit社群簡直炸開了鍋，許多網友都表示非常震驚。<br/><em>As soon as this news broke, the Reddit community exploded, with many users expressing deep shock.</em></p>
+<p><strong>21. </strong>有網友憤怒地說：「這種行為簡直令人髮指，必須嚴懲不貸！」<br/><em>One user angrily stated, &#x27;This behavior is utterly outrageous; there must be severe punishment!&#x27;</em></p>
+<p><strong>22. </strong>也有人提到：「這跟他的皇室親家身份無關，法律面前人人平等。」<br/><em>Another remarked, &#x27;This has nothing to do with his royal connection; everyone is equal before the law.&#x27;</em></p>
+<p><strong>23. </strong>這起事件無疑再次提醒我們，法律與道德底線是不容挑戰的。<br/><em>This incident undoubtedly reminds us again that legal and moral boundaries cannot be challenged.</em></p>
+<p><strong>24. </strong>這也引發了公眾對名人和其親屬行為的廣泛討論。<br/><em>It also sparked widespread public discussion about the conduct of celebrities and their relatives.</em></p>
+<p><strong>25. </strong>今天的節目內容是不是非常精彩又充滿話題性呢？<br/><em>Was today&#x27;s episode exciting and full of interesting, thought-provoking topics?</em></p>
+<p><strong>26. </strong>從國際戰略、科技巨頭到名人醜聞，每一則都充滿了話題性。<br/><em>From international strategy, tech giants, to celebrity scandals, each topic is full of conversation.</em></p>
+<p><strong>27. </strong>感謝收聽今天的『耳邊風雙語頻道』，希望大家喜歡今天的內容。<br/><em>Thanks for tuning into today&#x27;s &#x27;Earbud Breeze Bilingual Channel.&#x27; Hope you enjoyed today&#x27;s content.</em></p>
+<p><strong>28. </strong>別忘了訂閱我們的頻道，並且分享給你身邊的朋友喔！<br/><em>Don&#x27;t forget to subscribe to our channel and share it with your friends!</em></p>
+<p><strong>29. </strong>我們下週同一時間再見，祝你有美好的一天！<br/><em>We&#x27;ll see you next week at the same time. Have a wonderful day!</em></p>]]></content:encoded>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 04:11:21 +0000</pubDate>
       <itunes:duration>06:46</itunes:duration>

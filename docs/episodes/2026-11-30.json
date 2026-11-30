@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-30",
+  "episode_title": "【雙主持示範集】有些突然！AI 時代不會被取代的工作與章魚的秘密 (2026-11-30)",
+  "episode_summary": "本集為雙主持人（李子 Lee & 小蜜 Mia）互動示範集：以「說書拆解 + 頑皮戲謔吐槽」風格，一句中文、一句英文聊 AI 裁員潮下最安全的工作與 Reddit 熱門冷知識。",
+  "selected_links": [
+    {
+      "title": "Reddit r/technology & r/todayilearned Highlights",
+      "url": "https://www.reddit.com/r/technology/"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的每日五分鐘雙語精華，今天一開頭我們先來看一組有點突然的數據。",
+      "en": "Hello everyone, I'm Lee, welcome back to my daily bilingual highlights with Mia; let's start today with some rather sudden numbers.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "今年才剛過幾個月，全球科技巨頭已經接連宣布了好幾波破萬人的大裁員，而且老闆們都直接承認是因為人工智慧已經接手了營運。",
+      "en": "Just a few months into the year, global tech giants have announced massive layoffs, openly admitting that AI is taking over operations.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...現在連找藉口都省了噢！",
+      "en": "Wow... now they don't even bother making excuses!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳…沒錯，而且這次裁員潮有兩個非常明顯的特點，第一是集中在科技與資訊公司，第二是裁掉的幾乎都是坐辦公室的白領和中階主管。",
+      "en": "Exactly, and this wave has two clear traits: first, it hits tech firms, and second, it mostly targets white-collar middle managers.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "反而是倉庫裡負責搬箱子跟現場維修的員工幾乎沒怎麼裁，因為人工智慧暫時還不會自己去搬箱子。",
+      "en": "Meanwhile, warehouse workers moving boxes were barely touched, because AI cannot physically move boxes on its own yet.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？坐著不動的人...果然最貴喽？",
+      "en": "Huh? People who just sit still... are indeed the most expensive?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，說到點子上了，所以網路上大家都在討論，到底哪些工作即使到了人工智慧全面普及的時代，也永遠不會被取代。",
+      "en": "Spot on, and that is why everyone online is debating which jobs will never be replaced even when AI is everywhere.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "其實最核心的第一類，就是跟權力與最終責任有關的工作，因為人類永遠只會把人工智慧當成工具，而不會讓工具當自己的老闆。",
+      "en": "The first core category involves power and ultimate responsibility, because humans will always treat AI as a tool, never as their boss.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸...所以結論就是...老闆當然不會裁掉自己。",
+      "en": "Wait... so the conclusion is... bosses obviously won't fire themselves.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵…除了當老闆之外，如果你做的事情不是單純追求產量，而是享受創作過程本身，那人工智慧怎麼發展也淘汰不了你。",
+      "en": "Besides being the boss, if your work isn't just chasing output volume but enjoying the creative process itself, AI can never eliminate you.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....就是說...只幹活不要錢最安全？",
+      "en": "Uh... meaning... working for free is the safest?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呃…咳咳，這總結得太狠了，我們還是趕快來看第二則讓人心情放鬆一點的今日冷知識看板熱門文章。",
+      "en": "That summary is way too ruthless; let's quickly move on to a more relaxing trending post from the Today I Learned board.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "海洋生物學家指出，章魚其實擁有三個心臟，而且牠們的血液因為富含銅離子，看起來是藍色的。",
+      "en": "Marine biologists point out that octopuses actually have three hearts, and their blood is blue because it is rich in copper.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "更神奇的是，章魚有三分之二的神經元都不在腦袋裡，而是分布在八條觸手上，所以每條觸手都能獨立思考跟做決定。",
+      "en": "Even crazier, two-thirds of an octopus's neurons are in its eight arms rather than its brain, so each arm can make decisions independently.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!我也希望有章魚員工。",
+      "en": "Wow! I wish I had octopus employees too!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，你這老闆當得太稱職了，以上就是今天我和小蜜的五分鐘雙語精華，感謝大家收聽，我們明天見！",
+      "en": "You would make quite a boss; that wraps up today's five-minute bilingual highlights with Mia, thanks for listening, and see you tomorrow!",
+      "speaker_name": "李子 (Lee)"
+    }
+  ],
+  "mp3_filename": "2026-11-30.mp3",
+  "file_size": 1657136,
+  "duration_seconds": 276,
+  "pub_date_rfc2822": "Mon, 30 Nov 2026 07:34:23 +0000"
+}
