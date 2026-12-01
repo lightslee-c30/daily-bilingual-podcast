@@ -1,0 +1,3089 @@
+[
+  {
+    "topic_id": "textbook_subject_analyzer_4f37f2b3",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "為什麼天空是藍的，夕陽卻是紅的？",
+    "summary": "太陽光其實包含彩虹七種顏色，穿過大氣層時，波長較短的藍光最容易被空氣分子往四面八方散射（瑞利散射），所以白天抬頭看到藍天；傍晚陽光斜射穿過更厚的大氣層，藍光早被散射光了，只剩波長長的紅橘光到達眼睛。",
+    "talking_points": [
+      "小時候背過卻說不出原理的經典題",
+      "如果地球沒有大氣層，白天抬頭會看到漆黑太空"
+    ],
+    "english_keywords": [
+      "Rayleigh scattering",
+      "wavelength",
+      "atmosphere"
+    ],
+    "priority": 95,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ef7fdaac",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "大氣壓力與吸管原理：其實飲料不是你「吸」上來的！",
+    "summary": "喝珍奶時我們以為是用嘴巴把飲料吸進嘴裡，但物理真相是吸氣讓吸管內氣壓變低，外面的大氣壓力把杯子裡的飲料「壓」進吸管！這也是為什麼如果把吸管戳破一個小洞，怎麼用力都吸不上來。",
+    "talking_points": [
+      "打破直覺：人類不是在吸珍奶，是地球大氣幫你推進嘴裡",
+      "如果在太空真空中用吸管會發生什麼事？"
+    ],
+    "english_keywords": [
+      "atmospheric pressure",
+      "suction",
+      "vacuum"
+    ],
+    "priority": 95,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f7d8130c",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "毛細現象：大樹沒有心臟，怎麼把水送到十層樓高？",
+    "summary": "國小自然課拿衛生紙沾紅墨水做過實驗，細縫越窄，水分子因附著力與內聚力爬得越高。植物正是靠木質部的超微細管加上葉片蒸散拉力，不用馬達也能把地下水送往數十公尺高的樹頂。",
+    "talking_points": [
+      "課本必考的「水往高處爬」實驗",
+      "為什麼純棉毛巾比塑膠布更能擦乾水？"
+    ],
+    "english_keywords": [
+      "capillary action",
+      "transpiration",
+      "adhesion"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_2cbb0b7d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼冰塊會浮在水面上？這竟然救了地球生命！",
+    "summary": "幾乎所有物質都是熱脹冷縮、固體比液體重，但水在攝氏 4 度時密度最大，結冰時分子排成中空六角晶體反而變輕浮起來。如果冰塊會沉底，冬天海洋從底部結凍，地球魚類早就在冰河期全滅了。",
+    "talking_points": [
+      "水是自然界最不守規矩的「奇葩物質」",
+      "為什麼汽水瓶放冷凍庫會爆開？"
+    ],
+    "english_keywords": [
+      "density",
+      "ice crystal",
+      "thermal expansion"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4124c3b9",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "槓桿原理與阿基米德：開瓶器、指甲剪和筷子的秘密",
+    "summary": "國小自然學過支點、施力點、抗力點，剪刀跟拔釘器是省力槓桿，但其實我們每天用的筷子、鑷子跟釣魚竿都是「費力槓桿」——犧牲力氣換取更精準快速的控制距離！",
+    "talking_points": [
+      "為什麼人類要故意發明「費力」的筷子？",
+      "阿基米德說給我一個支點就能舉起地球，但那根桿子要多長？"
+    ],
+    "english_keywords": [
+      "lever principle",
+      "fulcrum",
+      "mechanical advantage"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_14c8d5d2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "酸鹼中和與紫色高麗菜汁：家裡廚房就是化學實驗室",
+    "summary": "自然課一定煮過紫色高麗菜汁當天然指示劑！花青素遇到醋或檸檬（酸性）會變紅，遇到小蘇打或肥皂水（鹼性）會變藍綠。被蚊子咬塗肥皂水、胃酸過多吃胃藥，全都是酸鹼中和。",
+    "talking_points": [
+      "大家小時候做實驗把實驗室煮得像火鍋店的味道",
+      "蝴蝶花（蝶豆花）飲料加檸檬變色也是同一個原理"
+    ],
+    "english_keywords": [
+      "acid-base neutralization",
+      "pH indicator",
+      "anthocyanin"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_bfd5ed9e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "彩虹為什麼永遠是圓弧形？其實它是完整的大圓圈！",
+    "summary": "陽光射入空氣中的水滴經過折射、反射再折射，色散成紅橙黃綠藍靛紫。因為地平線擋住了下半部我們才看到拱橋形狀；如果搭飛機在高空往下看，彩虹其實是一個 360 度的光環。",
+    "talking_points": [
+      "而且你永遠走不到彩虹的盡頭，因為它會跟著你的視角移動",
+      "什麼是雙彩虹（霓）？顏色順序竟然是顛倒的"
+    ],
+    "english_keywords": [
+      "refraction",
+      "prism",
+      "double rainbow"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ee3aeb89",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "月相變化與潮汐：為什麼月亮永遠只給我們看同一張臉？",
+    "summary": "國小自然課要每天晚上畫月亮圓缺紀錄表（上弦月、滿月、下弦月）。更神奇的是月球自轉與公轉週期剛好都是約 27.3 天（潮汐鎖定），所以從恐龍時代到現在，人類在地球上永遠看不到月亮背面。",
+    "talking_points": [
+      "多少人小時候忘記觀察月亮，交作業前一天晚上瘋狂亂畫？",
+      "月亮其實每年正以 3.8 公分的速度慢慢遠離地球"
+    ],
+    "english_keywords": [
+      "lunar phase",
+      "tidal locking",
+      "orbit"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c22fe21e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "熱傳導、對流與輻射：為什麼冷氣要裝在高處、暖氣放低處？",
+    "summary": "冷空氣密度大往下沉，熱空氣密度小往上升，這就是熱對流。懂了國小這三個熱傳播方式，就能秒懂保溫瓶真空夾層為何能同時擋住傳導跟對流，內部鍍銀則用來反射熱輻射。",
+    "talking_points": [
+      "夏天開冷氣搭配循環扇吹天花板最省電的物理真相",
+      "為什麼冬天摸鐵欄杆比摸木頭感覺冷很多，其實它們溫度一樣？"
+    ],
+    "english_keywords": [
+      "convection",
+      "conduction",
+      "thermal radiation"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5c6d0d85",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "摩擦力：如果世界突然沒有摩擦力會有多災難？",
+    "summary": "課本教我們鞋底刻紋增加摩擦力、軸承上油減少摩擦力。如果摩擦力瞬間歸零，你不只一步都走不出去，連衣服的織線都會全部散開、牆上的釘子會滑出來，整個人根本抓不住手機。",
+    "talking_points": [
+      "摩擦力看似在扯後腿，其實是人類能走路與拿珍珠奶茶的大功臣",
+      "為什麼下雨天柏油路煞車距離會變長？"
+    ],
+    "english_keywords": [
+      "friction",
+      "traction",
+      "lubricant"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5e334deb",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "磁鐵為什麼摔一摔或烤一烤就沒磁力了？",
+    "summary": "磁鐵內部有無數微小的磁區整齊朝同一方向排列，強力撞擊或高溫會讓內部分子劇烈震動打亂排列，磁力就瞬間消失。地球本身更是一顆超大磁鐵，保護我們免受太陽風轟炸。",
+    "talking_points": [
+      "指北針其實是指向地球的「地磁南極」",
+      "為什麼把磁鐵折成兩半，不會得到單獨的 N 極？"
+    ],
+    "english_keywords": [
+      "magnetic field",
+      "compass",
+      "magnetic pole"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ff6ff6b4",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "電磁鐵與喇叭：原來耳機跟磁浮列車用的是同一個原理！",
+    "summary": "自然課把漆包線纏在鐵釘上接電池就能吸起迴紋針，通電產生磁場、斷電磁力消失。生活中從廢鐵場起重機、門鈴、無線充電到我們每天戴的降噪耳機震膜，核心全是這顆小線圈。",
+    "talking_points": [
+      "小時候做電磁鐵最常遇到的慘案：漆包線兩頭忘記磨掉漆皮完全不會動",
+      "改變電流方向就能瞬間讓磁極對調"
+    ],
+    "english_keywords": [
+      "electromagnet",
+      "coil",
+      "electric current"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f42201c2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "聲音的傳播：為什麼聽自己錄音的聲音總覺得超怪？",
+    "summary": "聲音靠物體震動透過介質傳播，在固體裡傳得最快、空氣最慢。平常說話時我們同時聽到空氣傳導與頭骨震動（骨傳導）的混合低音，錄音機只錄到空氣傳導，所以聽起來覺得尖銳陌生。",
+    "talking_points": [
+      "每個人第一次聽自己語音訊息都會懷疑人生的科學解答",
+      "為什麼在太空電影裡爆炸有巨響其實完全不科學？"
+    ],
+    "english_keywords": [
+      "sound wave",
+      "bone conduction",
+      "vibration"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_164481c5",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "生鏽與氧化：暖暖包竟然是靠「加速鐵粉生鏽」來發熱！",
+    "summary": "自然課把鋼絲絨泡醋放進廣口瓶觀察生鏽耗掉氧氣。其實冬天搓一搓就燙手的暖暖包，裡面裝的就是鐵粉、活性碳、食鹽跟水，一接觸空氣就劇烈氧化生鏽並釋放大量熱能！",
+    "talking_points": [
+      "原來我們冬天口袋裡握著的是一包「極速生鏽的鐵」",
+      "為什麼切開的蘋果放一下就變褐色？也是氧化作用"
+    ],
+    "english_keywords": [
+      "oxidation",
+      "rusting",
+      "hand warmer"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5640a811",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "燃燒三要素：為什麼油鍋起火絕對不能潑水？",
+    "summary": "課本教燃燒需要可燃物、助燃物（氧氣）與達到燃點。但油比水輕且沸點高，把水倒進著火的油鍋，水沉到底部瞬間汽化膨脹 1700 倍，會把滾燙燃燒的油炸得滿天飛！正確做法是蓋上鍋蓋隔絕氧氣。",
+    "talking_points": [
+      "國小學過最能救命的防災自然課",
+      "為什麼用力吹氣能吹熄蠟燭，卻能讓烤肉炭火越燒越旺？"
+    ],
+    "english_keywords": [
+      "fire triangle",
+      "combustion",
+      "grease fire"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_1dec0716",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "光的折射與海市蜃樓：為什麼插進水杯的吸管看起來斷了？",
+    "summary": "光線在不同介質中速度不同，從水斜射進空氣時速度變快而偏折，讓我們大腦誤判水底物體的位置，泳池看起來總比實際淺。沙漠或柏油路夏天看到的積水反光，也是熱空氣折射出的海市蜃樓。",
+    "talking_points": [
+      "古人抓魚要瞄準魚看起來位置更深一點的地方才叉得到",
+      "近視眼鏡跟遠視眼鏡也是靠凸凹透鏡玩折射"
+    ],
+    "english_keywords": [
+      "refraction",
+      "optical illusion",
+      "mirage"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_8dd63d97",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "板塊運動與地震：台灣其實每年都在長高而且往西北移動！",
+    "summary": "台灣位於歐亞板塊與菲律賓海板塊的強烈擠壓帶，中央山脈跟玉山每年仍在緩慢隆起，也造就台灣溫泉密集與頻繁地震。了解震度與規模的差別，就能看懂氣象署的地震報告。",
+    "talking_points": [
+      "地震「規模」只有一個數字，「震度」每個縣市不同",
+      "台灣是全世界少數能在幾小時內從海邊開上三千公尺高山的島嶼"
+    ],
+    "english_keywords": [
+      "plate tectonics",
+      "earthquake magnitude",
+      "fault line"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a4d94865",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "颱風眼與科氏力：為什麼颱風一登陸台灣就會被中央山脈「切碎」？",
+    "summary": "北半球颱風逆時針旋轉，而台灣高達三千多公尺的中央山脈就像一道天然「護國神山」防波堤，強大地形摩擦會破壞颱風眼牆結構，但同時也會在迎風面帶來驚人豪雨與背風面焚風。",
+    "talking_points": [
+      "台東人最懂的「焚風」為什麼熱到像吹風機直吹？",
+      "颱風眼裡面竟然是無風無雨、甚至看得到太陽的"
+    ],
+    "english_keywords": [
+      "typhoon eye",
+      "Coriolis effect",
+      "foehn wind"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ac1eec1b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "岩石三兄弟：火成岩、沉積岩、變質岩，太魯閣大理石是怎麼來的？",
+    "summary": "課本教岩漿冷卻變火成岩（如陽明山安山岩）、泥沙堆積變沉積岩（如野柳女王頭砂岩）、高溫高壓再重組變變質岩（如花蓮太魯閣大理石），把整個台灣景點串成一場地質巡禮。",
+    "talking_points": [
+      "野柳女王頭的脖子正在逐年變細，是風化與海蝕的活教材",
+      "花蓮大理石前身竟然是古代海底的珊瑚與貝殼石灰岩"
+    ],
+    "english_keywords": [
+      "igneous rock",
+      "sedimentary rock",
+      "metamorphic rock"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ca472f71",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "雲是怎麼飄在天上的？一朵白雲其實重達幾百頭大象！",
+    "summary": "我們以為雲像棉花一樣輕飄飄，其實一朵普通積雲含水量高達 500 噸！它之所以沒掉下來，是因為小水滴極微細，被地面上升氣流托住，直到凝結夠重才變成雨滴落下。",
+    "talking_points": [
+      "原來我們頭頂每天都飄著幾百頭大象重量的水",
+      "為什麼飛機飛過天空會留下一條白色凝結尾？"
+    ],
+    "english_keywords": [
+      "condensation",
+      "updraft",
+      "cumulus cloud"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b006f462",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "四季的成因：夏天其實地球離太陽比較「遠」！",
+    "summary": "很多人長大後還誤以為夏天是因為地球靠太陽比較近，其實完全相反！四季變化是因為地球自轉軸傾斜了 23.5 度，讓北半球在夏天受到陽光直射、白晝更長，跟距離遠近沒關係。",
+    "talking_points": [
+      "大人也超容易答錯的國小地科魔王題",
+      "南半球的澳洲人是在大太陽的沙灘上過聖誕節的"
+    ],
+    "english_keywords": [
+      "axial tilt",
+      "solstice",
+      "hemisphere"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f4c9ce89",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "古人如何計時：日晷、水鐘與單擺的等時性",
+    "summary": "在還沒有手錶與手機的年代，人類靠太陽影子（日晷）、滴水（漏刻）與燒香計時。直到伽利略在教堂盯著晃動的吊燈，發現單擺擺動週期只跟擺長有關、跟重量無關，才開啟精準機械鐘時代。",
+    "talking_points": [
+      "伽利略上教堂發呆竟然發呆出物理大發現",
+      "為什麼日晷到了陰天或晚上就瞬間罷工？"
+    ],
+    "english_keywords": [
+      "sundial",
+      "pendulum",
+      "timekeeping"
+    ],
+    "priority": 82,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_eb24813c",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "簡易滑輪與齒輪：為什麼腳踏車變速爬坡會變超輕鬆？",
+    "summary": "定滑輪只改變施力方向不省力，動滑輪可以省一半力但要拉兩倍繩長。腳踏車變速器則是利用大齒輪帶小齒輪（騎得快但費力）或小齒輪帶大齒輪（省力好爬坡）的機械智慧。",
+    "talking_points": [
+      "物理世界最公平的原則：省了力氣，就一定會費距離",
+      "為什麼升旗台頂端裝的是定滑輪而不是動滑輪？"
+    ],
+    "english_keywords": [
+      "pulley",
+      "gear ratio",
+      "mechanical advantage"
+    ],
+    "priority": 82,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_fa77e938",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "靜電與閃電：冬天脫毛衣劈啪作響，竟然跟打雷是同一回事！",
+    "summary": "乾燥冬天摩擦衣料會讓電子轉移累積靜電，碰到門把瞬間放電讓人痛叫；天上烏雲冰晶高速摩擦累積龐大靜電，放電時溫度高達攝氏三萬度、瞬間膨脹空氣就成了轟隆雷聲。",
+    "talking_points": [
+      "為什麼總是先看到閃電才聽到雷聲？可以用秒數乘以 340 公尺算距離",
+      "為什麼冬天特別容易被門把跟車門電到？"
+    ],
+    "english_keywords": [
+      "static electricity",
+      "lightning",
+      "thunder"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_033fb442",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "水溶液的導電性：純水其實不導電，導電的是裡面的礦物質！",
+    "summary": "國小自然課拿電池和小燈泡測試糖水、食鹽水與檸檬水導電。真正讓人驚訝的是，100% 純蒸餾水其實幾乎不導電，自來水會觸電是因為裡面溶解了鈉、鈣等電解質離子。",
+    "talking_points": [
+      "手濕濕的絕對不能碰插座，因為汗水裡滿滿都是鹽分電解質",
+      "為什麼運動飲料都強調「補充電解質」？"
+    ],
+    "english_keywords": [
+      "conductivity",
+      "electrolyte",
+      "distilled water"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_1f6c601c",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "太陽系八大行星：冥王星為什麼在 2006 年被「開除」了？",
+    "summary": "很多台灣大人小時候背的是「九大行星」（水金地火木土天海冥），但現代國小課本只剩八大行星！因為天文學家在古柏帶發現一堆跟冥王星差不多大的鄰居，於是幫它降級成「矮行星」。",
+    "talking_points": [
+      "世代代溝檢測題：你背過九大行星還是八大行星？",
+      "金星上的一天竟然比它繞太陽公轉的「一年」還要長"
+    ],
+    "english_keywords": [
+      "solar system",
+      "dwarf planet",
+      "Pluto"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_51efe39e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "防鏽大作戰：鐵橋塗油漆、腳踏車電鍍與不鏽鋼的秘密",
+    "summary": "鐵只要同時碰到氧氣與水就會生鏽，所以人類發明塗漆隔絕、鍍鋅保護，甚至在鐵裡混入鉻與鎳形成超薄隱形保護膜，這就是「不鏽鋼」其實不是完全不會生鏽，而是表面有自我修復盾牌。",
+    "talking_points": [
+      "如果把不鏽鋼鍋拿去裝強酸或泡高濃度鹽水太久還是會鏽喔",
+      "自由女神像原本是閃亮亮的紅銅色，氧化後才變成經典薄荷綠"
+    ],
+    "english_keywords": [
+      "stainless steel",
+      "corrosion",
+      "galvanization"
+    ],
+    "priority": 82,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_23cd96d4",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "氣體也有重量嗎？充滿氣的籃球真的比較重！",
+    "summary": "國小課本常拿天平兩端掛上充氣氣球，刺破一邊後另一邊立刻沉下去。我們每天活在空氣海洋底部，每平方公分承受約 1 公斤的空氣重量，只是人體內部壓力剛好平衡才沒被壓扁。",
+    "talking_points": [
+      "一個標準客廳裡的空氣加起來其實重達數十公斤",
+      "熱氣球靠把空氣加熱變輕才能飛上天"
+    ],
+    "english_keywords": [
+      "air mass",
+      "buoyancy",
+      "hot air balloon"
+    ],
+    "priority": 82,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_63c75bbc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "台灣黑熊與櫻花鉤吻鮭：冰河時期留在台灣的活化石！",
+    "summary": "台灣黑熊胸前有獨一無二的白色 V 字領，其實是偏愛吃果實與嫩葉的雜食性動物；而大甲溪上游的櫻花鉤吻鮭，更是數萬年前冰河期結束後，被困在台灣高山溪谷裡的「陸封型」國寶鮭魚！",
+    "talking_points": [
+      "課本常出現的台灣國寶動物，為什麼櫻花鉤吻鮭不用游回大海？",
+      "遇到台灣黑熊裝死其實超危險，千萬別相信童話"
+    ],
+    "english_keywords": [
+      "Formosan black bear",
+      "landlocked salmon",
+      "endemic species"
+    ],
+    "priority": 95,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a702de9b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "養蠶寶寶的童年回憶：為什麼蠶寶寶只吃桑葉，不能沾水？",
+    "summary": "每個台灣小學生幾乎都有過在文具店買蠶寶寶跟到處找桑葉的回憶！蠶經過卵、幼蟲、蛹、成蟲的「完全變態」，吐出的絲長達一公里；而且桑葉一定要擦乾，否則水氣容易讓蠶拉肚子生病。",
+    "talking_points": [
+      "台灣人共同童年 PTSD：半夜還要拜託爸媽去公園摘桑葉",
+      "完全變態（蝴蝶、蠶）vs 不完全變態（蟑螂、蝗蟲）差在哪？"
+    ],
+    "english_keywords": [
+      "silkworm",
+      "metamorphosis",
+      "mulberry leaf"
+    ],
+    "priority": 94,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_8608344a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "種綠豆觀察日記：原來發芽不需要陽光，也不需要泥土！",
+    "summary": "自然課在塑膠杯鋪濕衛生紙種綠豆，才發現種子發芽只需要水、空氣跟適宜溫度，完全靠子葉存的養分長大；要等長出綠葉後，陽光才用來行光合作用。而且光暗對照組還造就了市面上脆甜的豆芽菜！",
+    "talking_points": [
+      "原來我們平常吃的銀芽就是「關在黑房間裡長高找光」的綠豆",
+      "小時候忘記澆水直接變成綠豆乾的慘劇"
+    ],
+    "english_keywords": [
+      "germination",
+      "photosynthesis",
+      "mung bean sprout"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a09cd2bb",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "植物散播種子的四大奇招：靠風、靠水、靠動物，還會自己「爆炸」！",
+    "summary": "植物不能走路卻能開疆闢土：蒲公英做降落傘靠風、椰子穿救生衣靠海流漂流、鬼針草黏在人類褲管上搭便車，最狠的是鳳仙花跟非洲鳳仙，果實成熟一碰就「炸裂」把種子噴射出去！",
+    "talking_points": [
+      "去郊外爬山褲腳黏滿鬼針草（大花咸豐草），其實你正在幫它免費快遞",
+      "人類發明「魔鬼氈」的靈感正是來自會黏衣服的牛蒡果實"
+    ],
+    "english_keywords": [
+      "seed dispersal",
+      "Velcro",
+      "bionics"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b4a95f0b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "微生物、酵母菌與黴菌：麵包蓬鬆跟臭豆腐竟然全靠它們！",
+    "summary": "國小課本教食物放久發霉長菌絲，但微生物不全是壞蛋：酵母菌吃糖吐出二氧化碳讓麵包鬆軟蓬鬆，乳酸菌把牛奶變優格，甚至連台灣國民美食臭豆腐、醬油和味噌都是發酵微生物的傑作。",
+    "talking_points": [
+      "麵包上的小洞其實是酵母菌打嗝放出的二氧化碳氣泡",
+      "發霉吐司把發霉那角切掉還能吃嗎？千萬別吃，看不見的菌絲早長滿了"
+    ],
+    "english_keywords": [
+      "microorganism",
+      "fermentation",
+      "yeast"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_83772488",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "昆蟲的防身術：擬態、保護色與警戒色，誰才是大自然影帝？",
+    "summary": "竹節蟲長得跟樹枝一模一樣（擬態）、樹蛙跟樹葉同色（保護色），而毒箭蛙跟虎頭蜂故意穿得鮮豔亮眼警告天敵「我有毒別吃我」（警戒色），有些無毒蝴蝶還會偷偷模仿有毒蝴蝶的配色騙過小鳥！",
+    "talking_points": [
+      "大自然裡的「冒牌貨策略」：長得像壞人就能免於被吃",
+      "昆蟲有六隻腳，所以蜘蛛（八隻腳）其實不是昆蟲！"
+    ],
+    "english_keywords": [
+      "camouflage",
+      "mimicry",
+      "warning coloration"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_e3d75fab",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "食物鏈與食物網：為什麼外來種福壽螺跟綠鬣蜥這麼可怕？",
+    "summary": "自然生態環環相扣，原本為了養殖引進台灣的福壽螺、吳郭魚或寵物棄養的綠鬣蜥，因為在台灣缺乏原生天敵，繁殖速度失控吃光農作物與擠壓本土生物棲地，成為課本必提的生態警訊。",
+    "talking_points": [
+      "台灣農田水溝常見的粉紅色卵塊就是福壽螺的傑作",
+      "生態系裡少了狼或老鷹，草食動物太多反而會把整片森林吃光"
+    ],
+    "english_keywords": [
+      "food web",
+      "invasive species",
+      "ecosystem"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_af4dab85",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "紅樹林與水筆仔：會「胎生」的神奇植物與招潮蟹的家",
+    "summary": "淡水紅樹林的水筆仔住在又鹹又缺氧的河口爛泥裡，為了讓寶寶活下來，種子直接在媽媽樹上發芽長成筆狀胎生苗，成熟後才像標槍一樣垂直插進泥灘生根，還演化出呼吸根露出水面換氣！",
+    "talking_points": [
+      "植物界少見的「媽寶養成計畫」：在媽媽身上長大才獨立",
+      "雄招潮蟹一隻大螯一隻小螯，大螯竟然是用來揮舞求偶跟決鬥的"
+    ],
+    "english_keywords": [
+      "mangrove",
+      "viviparous plant",
+      "fiddler crab"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c72b18cb",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "動物的過冬大法：黑面琵鷺飛來台南七股與熊的冬眠",
+    "summary": "冬天一到，動物有的長出厚毛、有的存糧冬眠降低心跳體溫，而全球瀕危的黑面琵鷺每年秋天都會從朝鮮半島長途飛行上千公里，準時飛到台南七股濕地過冬，把扁扁的湯匙嘴插在水裡左右掃描抓魚。",
+    "talking_points": [
+      "黑面琵鷺的英文名字就叫 Black-faced Spoonbill（黑臉湯匙嘴）",
+      "候鳥腦袋裡竟然有感應地球磁場的「內建 GPS」"
+    ],
+    "english_keywords": [
+      "migratory bird",
+      "hibernation",
+      "black-faced spoonbill"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_183d9733",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "動物的育兒方式：胎生、卵生與海馬「爸爸生小孩」！",
+    "summary": "自然課把動物分成卵生、胎生跟卵胎生（如大肚魚、部分鯊魚）。最顛覆三觀的是海馬跟海龍，是由媽媽把卵產進爸爸肚子的育兒袋裡，由海馬爸爸負責懷孕並辛苦把上百隻小海馬生出來！",
+    "talking_points": [
+      "動物界模範神隊友：海馬爸爸親自懷孕生產",
+      "鴨嘴獸是哺乳類會餵奶，卻偏偏是下蛋的！"
+    ],
+    "english_keywords": [
+      "oviparous",
+      "viviparous",
+      "seahorse"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_847296bc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "昆蟲的複眼與蜜蜂的「八字舞」：不用說話也能報路！",
+    "summary": "蜜蜂採蜜回來後，會在漆黑的蜂巢牆面上跳「圓形舞」或「搖擺八字舞」，用搖尾巴的角度對照太陽方向、用搖擺時間長短告訴同伴花田距離幾百公尺，簡直是大自然最精密的導航語言！",
+    "talking_points": [
+      "蜜蜂跳一跳就能給出精準 Google Maps 座標",
+      "為什麼蜻蜓跟蒼蠅這麼難打？因為複眼捕捉動態的速度比人類快好幾倍"
+    ],
+    "english_keywords": [
+      "compound eye",
+      "waggle dance",
+      "pollination"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5be612f6",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "向日葵真的整天跟著太陽轉嗎？向光性與含羞草的秘密",
+    "summary": "課本教植物有向光性與向地性。其實只有還沒開花的「年輕向日葵花苞」會跟著太陽東升西落，一旦成熟開花後，它就會固定朝向東方不再轉動，因為早上陽光能幫花盤加熱吸引更多蜜蜂來授粉！",
+    "talking_points": [
+      "原來成熟後的向日葵就不追太陽了，直接躺平朝東曬暖氣",
+      "含羞草一碰就合起來不是害羞，是細胞瞬間失水降低膨壓防蟲咬"
+    ],
+    "english_keywords": [
+      "phototropism",
+      "sunflower",
+      "turgor pressure"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_170c198a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "光合作用與呼吸作用：晚上在房間放一堆盆栽真的會缺氧嗎？",
+    "summary": "植物白天行光合作用吸收二氧化碳放出氧氣，晚上只行呼吸作用。很多人擔心晚上在臥室放植物會搶氧氣，但其實一盆盆栽整晚消耗的氧氣連一個人類呼吸的百分之一都不到，反而是旁邊打呼的室友比較耗氧！",
+    "talking_points": [
+      "破解長輩群組流傳已久的「臥室放植物會窒息」迷思",
+      "仙人掌等沙漠植物為了省水，竟然是晚上才打開氣孔吸收二氧化碳"
+    ],
+    "english_keywords": [
+      "photosynthesis",
+      "respiration",
+      "stomata"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_1f28d542",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼螢火蟲屁股會發光，卻完全不會燙傷自己？",
+    "summary": "人類傳統燈泡發光時九成能量都浪費成熱能，摸一下就燙傷；但螢火蟲腹部的螢光素與酵素反應幾乎是 100% 轉化為冷光（生物發光），效率完勝人類科技，而且閃爍頻率其實是在對異性打摩斯密碼求偶！",
+    "talking_points": [
+      "夏夜滿山螢火蟲看似浪漫，其實整片山頭都在瘋狂「大喊找對象」",
+      "台灣每年四、五月是賞螢旺季，手電筒記得一定要包紅色玻璃紙"
+    ],
+    "english_keywords": [
+      "bioluminescence",
+      "firefly",
+      "cold light"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c17d5856",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "土壤裡的小小建築師：蚯蚓為什麼下雨天常爬到柏油路上？",
+    "summary": "自然課說蚯蚓會鬆土增加土壤透氣與肥沃度，是農夫的好幫手。下雨天常在人行道看到大批蚯蚓，一方面是土裡積水氧氣不足，另一個科學假說是雨滴敲打地面的震動聽起來很像天敵鼴鼠挖洞，嚇得牠們趕快逃出地面！",
+    "talking_points": [
+      "蚯蚓沒有眼睛也沒有肺，是靠濕潤的皮膚直接呼吸",
+      "把蚯蚓切兩半並不會變成兩條，通常只會活下有心臟的那一半或兩半都死"
+    ],
+    "english_keywords": [
+      "earthworm",
+      "soil aeration",
+      "respiration"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ac4b800e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "台灣石虎與一般虎斑貓怎麼分？耳後白斑與額頭兩條白線！",
+    "summary": "石虎是台灣僅存的原生貓科動物，目前數量不到六百隻，主要棲息在苗栗、台中、南投淺山。分辨牠跟家貓最快的口訣是：額頭兩條白色縱紋、耳朵背面有明顯白斑，且常因淺山道路開發面臨路殺威脅。",
+    "talking_points": [
+      "淺山生態保育的關鍵指標物種",
+      "為什麼設置「生態廊道」與減速慢行能救回石虎？"
+    ],
+    "english_keywords": [
+      "leopard cat",
+      "wildlife corridor",
+      "endangered species"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ad9435c7",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "動物的睡眠奇觀：海豚竟然「左右腦輪流睡覺」！",
+    "summary": "哺乳類動物要呼吸空氣，如果在海裡完全昏睡就會溺水。海豚與鯨魚演化出「單半球睡眠」，睡覺時左腦關機右眼閉上、右腦保持清醒左眼睜開盯著鯊魚並定時浮出水面換氣，過幾小時再換邊睡！",
+    "talking_points": [
+      "上班族最羨慕的超能力：開會時左腦睡覺、右腦點頭做筆記",
+      "長頸鹿一天竟然只需要睡 30 分鐘到 2 小時"
+    ],
+    "english_keywords": [
+      "unihemispheric sleep",
+      "dolphin",
+      "mammal"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_154b1b1a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "大航海時代的台灣：17 世紀熱蘭遮城與「福爾摩沙」的由來",
+    "summary": "四百年前台灣突然躍上世界舞台中心！葡萄牙水手驚呼 Ilha Formosa（美麗之島），荷蘭東印度公司在台南安平蓋起熱蘭遮城，西班牙人則佔領北部雞籠與淡水，當時台灣出口最多的竟然是鹿皮跟蔗糖！",
+    "talking_points": [
+      "原來 17 世紀的台南安平就已經是國際級自由貿易轉運港",
+      "當時台灣滿山遍野都是梅花鹿，一年出口十萬張鹿皮到日本做武士盔甲內襯"
+    ],
+    "english_keywords": [
+      "Age of Discovery",
+      "Formosa",
+      "Fort Zeelandia"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_3a93e4c6",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "鄭成功與荷蘭人的九個月圍城戰：赤崁樓原本叫普羅民遮城",
+    "summary": "1661 年鄭成功趁著鹿耳門漲潮率艦隊登陸台灣，圍困荷蘭東印度公司總督揆一長達九個月，最終簽訂史上第一份台灣國際和平條約讓荷蘭人帶著財物體面撤離，開啟台灣明鄭時期與漢人開墾潮。",
+    "talking_points": [
+      "今天去台南吃美食逛的赤崁樓與安平古堡，背後全是 17 世紀跨國大戰遺跡",
+      "當時荷蘭總督揆一其實寫了長篇回憶錄《被遺誤的台灣》幫自己喊冤"
+    ],
+    "english_keywords": [
+      "Koxinga",
+      "siege",
+      "treaty"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_04c7fba2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "清代台灣「一府二鹿三艋舺」：為什麼港口繁榮最後都轉移了？",
+    "summary": "國小社會必背口訣「一府（台南）二鹿（鹿港）三艋舺（萬華）」，見證台灣由南向北的開發與兩岸貿易黃金時代。後來因河川泥沙淤積港口變淺，加上火車鐵路改道，商貿重心才逐步轉移到現代大都會。",
+    "talking_points": [
+      "古早台灣人去艋舺做生意有多熱鬧，電影與歷史課本都提過",
+      "地理泥沙淤積竟然能直接改寫一座城市的命運"
+    ],
+    "english_keywords": [
+      "port city",
+      "siltation",
+      "trade hub"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a7f71c75",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "台灣第一條鐵路與劉銘傳：原來 1891 年基隆到台北就有火車了！",
+    "summary": "清代台灣首任巡撫劉銘傳推動現代化，不只架設電報線、裝設路燈，還在 1887 年開始興建台灣第一條鐵路（基隆到新竹），雖然當時火車爬坡慢到乘客甚至可以跳下來幫忙推車，卻是台灣交通史的大躍進。",
+    "talking_points": [
+      "小時候社會課最愛聽的歷史趣聞：早期火車上坡太慢、車廂沒冷氣像大烤箱",
+      "當時清廷甚至曾用「騰雲號」蒸汽火車奔馳在台北街頭"
+    ],
+    "english_keywords": [
+      "railway",
+      "modernization",
+      "steam locomotive"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_86bc5353",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "台灣三寶「茶、糖、樟腦」：19 世紀台灣竟然是全球樟腦霸主！",
+    "summary": "清末台灣開港通商後，大稻埕的烏龍茶（Formosa Oolong）紅遍歐美，南部蔗糖外銷日本，而最誇張的是山林裡的「樟腦」——因為它是早期製造塑膠（賽璐珞）電影膠捲跟無煙火藥的必備原料，台灣一度供應全球七成以上！",
+    "talking_points": [
+      "原來好萊塢早期黑白電影膠捲裡，竟然藏著台灣山林的樟腦！",
+      "大稻埕迪化街當年的茶商富豪有多奢華？"
+    ],
+    "english_keywords": [
+      "camphor",
+      "oolong tea",
+      "export economy"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_104a2072",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "八田與一與嘉南大圳：把「看天田」變成台灣最大穀倉的水利奇蹟",
+    "summary": "一百年前嘉南平原因為降雨不均，夏天淹大水、冬天乾到裂開，農民只能靠天吃飯。日本技師八田與一耗時十年打造烏山頭水庫與一萬六千公里水圳，搭配「三年輪作制」，讓嘉南平原搖身一變成為全台最富饒的稻米產區。",
+    "talking_points": [
+      "烏山頭水庫從空中看像一株珊瑚，所以又叫「珊瑚潭」",
+      "什麼是「三年輪作制」？水稻、甘蔗、雜糧輪流供水超聰明"
+    ],
+    "english_keywords": [
+      "irrigation",
+      "reservoir",
+      "crop rotation"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_92b3fd14",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣地名大解密：打狗、雞籠、艋舺、打貓跟「嗊哩」怎麼來的？",
+    "summary": "高雄舊稱「打狗」來自平埔族語 Takau（竹林之意）、萬華「艋舺」來自凱達格蘭族語獨木舟 Bangka、嘉義民雄舊名「打貓」，從台灣各地的趣味舊地名，可以一口氣讀懂原住民、漢人與日治改名史！",
+    "talking_points": [
+      "日治時期 1920 年大改名：打狗變高雄、打貓變民雄、阿猴變屏東",
+      "你知道「板橋」以前叫「枋橋」、「淡水」跟「滬尾」的關係嗎？"
+    ],
+    "english_keywords": [
+      "place name",
+      "indigenous language",
+      "etymology"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_2786df96",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣五大地形與北回歸線：一條隱形線劃出兩個氣候帶！",
+    "summary": "北緯 23.5 度的北回歸線剛好橫跨嘉義水上、花蓮瑞穗與澎湖虎井嶼，把台灣切出北邊亞熱帶與南邊熱帶氣候，夏至正午太陽直射時甚至會出現「立竿不見影」的奇景。",
+    "talking_points": [
+      "全台灣有三座北回歸線地標，嘉義水上、花蓮瑞穗跟豐濱",
+      "為什麼同一天台北在穿羽絨衣下雨，高雄卻在穿短袖吃冰？"
+    ],
+    "english_keywords": [
+      "Tropic of Cancer",
+      "subtropical",
+      "latitude"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_e4649953",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "台灣原住民族的智慧：蘭嶼拼板舟、石板屋與布農族八部合音",
+    "summary": "台灣是南島語族的重要起源地之一，十六個官方認定原住民族發展出驚人的生活智慧：排灣與魯凱族用頁岩蓋出冬暖夏涼的石板屋、達悟族不用一根鐵釘造出乘風破浪的拼板舟，布農族的祈禱小米豐收歌更震驚國際音樂界。",
+    "talking_points": [
+      "南島語族橫跨太平洋與印度洋，從台灣一路延伸到紐西蘭與馬達加斯加",
+      "拼板舟上的船眼紋（太陽之眼）代表避邪與指引航道"
+    ],
+    "english_keywords": [
+      "Austronesian",
+      "plank boat",
+      "polyphonic singing"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f70f5a2f",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣傳統三合院建築：「左青龍、右白虎」與防震智慧",
+    "summary": "國小社會介紹三合院正身、護龍與稻埕，不僅講究長幼有序的倫理空間（大房住左護龍、二房住右護龍），屋頂燕尾與馬背代表家族身分，木結構的「榫卯」工法不靠釘子就能吸收地震搖晃。",
+    "talking_points": [
+      "老祖先的稻埕（三合院前空地）根本是古早多功能廣場：曬穀、辦桌、小孩玩鬼抓人",
+      "「左大右小」是以坐在正廳裡面往外看的方向來算的喔"
+    ],
+    "english_keywords": [
+      "courtyard house",
+      "mortise and tenon",
+      "architecture"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_762fc93d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "濁水溪為什麼總是灰灰濁濁的？台灣最長河流的秘密",
+    "summary": "全長 186.6 公里的濁水溪是台灣最長河流，流經地質鬆軟的頁岩與板岩區，夾帶大量黑色細泥沙，看似混濁卻富含礦物質，沖積出超肥沃的彰化平原與西螺米、溪州芭樂等頂級農產！",
+    "talking_points": [
+      "原來「混濁」不是髒，而是滿滿的天然礦物質肥料",
+      "濁水溪也是台灣人常拿來區分「南台灣與中北部」的地理界線"
+    ],
+    "english_keywords": [
+      "alluvial plain",
+      "sediment",
+      "longest river"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f13c8d2e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "澎湖玄武岩與「雙心石滬」：古人不用漁網的潮汐捕魚陷阱",
+    "summary": "澎湖群島由遠古海底火山岩漿冷卻形成壯觀的六角柱狀玄武岩，而七美島浪漫爆紅的「雙心石滬」，其實是早期漁民用玄武岩與珊瑚礁徒手堆疊出的智慧捕魚陷阱，漲潮讓魚游進來、退潮就把魚困在石牆內。",
+    "talking_points": [
+      "看似超浪漫的打卡景點，背後其實是魚兒的「心碎陷阱」",
+      "澎湖的「菜宅」石牆是為了幫青菜擋住超強東北季風"
+    ],
+    "english_keywords": [
+      "basalt column",
+      "stone tidal weir",
+      "intertidal zone"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_0f6e5df8",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "二十四節氣與農民曆：為什麼清明節永遠在國曆 4 月 4 或 5 日？",
+    "summary": "很多人以為二十四節氣是跟著農曆走，其實它完全是依照太陽繞黃道的位置（陽曆）訂出來的！所以清明、冬至、夏至在國曆上的日期幾乎固定，而古人靠它精準掌握播種、防颱與進補時機。",
+    "talking_points": [
+      "原來農民曆其實是「陰陽合曆」，節氣看太陽、初一十五看月亮",
+      "為什麼台灣人冬至吃湯圓、立冬要吃薑母鴨補冬？"
+    ],
+    "english_keywords": [
+      "solar terms",
+      "lunisolar calendar",
+      "winter solstice"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_836665d7",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "台灣的「護國神山」不只台積電：1970 年代十大建設如何改變台灣？",
+    "summary": "國小高年級社會介紹十大建設：中山高速公路、桃園機場、鐵路電氣化、台中港、中鋼與核電廠，加上後來的新竹科學園區，讓原本以農業和代工雨傘玩具為主的台灣，一舉躍升為亞洲四小龍與全球半導體心臟。",
+    "talking_points": [
+      "在沒有中山高速公路之前，台北開車到高雄竟然要花將近十個小時！",
+      "從「客廳即工廠」的家庭代工時代走到全球晶片重鎮"
+    ],
+    "english_keywords": [
+      "infrastructure",
+      "semiconductor",
+      "economic miracle"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f82b8797",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "金門菜刀與高粱酒：把歷史砲彈變身世界名刀的奇蹟",
+    "summary": "1958 年八二三砲戰期間，短短 44 天內數十萬發砲彈落在面積不大的金門島上。戰後金門打鐵師傅就地取材，把極為堅韌的砲彈鋼殼鍛造成鋒利耐用的「金門菜刀」，成為把戰爭創傷化為工藝傳奇的象徵。",
+    "talking_points": [
+      "一顆砲彈殼竟然可以打造成約 40 到 60 把菜刀",
+      "金門為什麼風特別大、到處都是「風獅爺」？"
+    ],
+    "english_keywords": [
+      "forging",
+      "Wind Lion God",
+      "historical craft"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_aaf720e0",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "阿里山森林小火車的「之字形」爬坡與碰壁故事",
+    "summary": "百年前為了運送神木檜木興建的阿里山鐵路，面對超陡峭山坡，火車頭拉不動怎麼辦？工程師設計出著名的「Z 字形折返線」（火車前進、倒退再前進）與螺旋狀獨立山盤旋上山，名列世界高山鐵路奇蹟。",
+    "talking_points": [
+      "這就是成語般流傳的「阿里山火車碰壁」真正由來",
+      "阿里山神木多半是台灣紅檜與扁柏，能活上千年不怕蟲蛀"
+    ],
+    "english_keywords": [
+      "switchback railway",
+      "cypress",
+      "mountain railroad"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_6b33a173",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣為什麼是「水果王國」？從海拔零公尺到三千公尺的氣候魔法",
+    "summary": "台灣雖然面積小，卻因為高山林立涵蓋熱帶、亞熱帶到溫帶氣候，平地種芒果鳳梨釋迦、山坡種茶葉、梨山和武陵農場還能種出脆甜水蜜桃與蘋果，再加上農改場超強育種技術，一年四季水果吃不完。",
+    "talking_points": [
+      "台灣蓮霧、釋迦跟金鑽鳳梨的甜度常讓外國觀光客吃到懷疑人生",
+      "你知道「釋迦」名字是因為外表長得像釋迦牟尼佛的頭嗎？"
+    ],
+    "english_keywords": [
+      "altitude",
+      "agricultural breeding",
+      "tropical fruit"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_e139ee30",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "公民課必學的「機會成本」：選擇珍奶就放棄了雞排！",
+    "summary": "國小高年級社會開始教基本理財與經濟學：零用錢跟時間都有限，當你決定把 100 元拿去買電影票而放棄吃大餐時，那個「沒選到的最佳替代方案」就是你的機會成本！大人每天做人生決定其實都在算這題。",
+    "talking_points": [
+      "原來「想要」跟「需要」的差別，小學生比衝動購物的大人還懂",
+      "下班追劇的機會成本是什麼？可能是隔天早上的睡眠"
+    ],
+    "english_keywords": [
+      "opportunity cost",
+      "wants vs needs",
+      "trade-off"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_85944aac",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "為什麼垃圾車會放《給愛麗絲》和《少女的祈禱》？台灣獨有的回收奇蹟",
+    "summary": "外國人來台灣最震撼的文化衝擊之一，就是傍晚大家聽到貝多芬古典樂就提著垃圾衝出家門！從 1990 年代「垃圾不落地」與強制分類政策推行以來，台灣資源回收率飆升至世界前段班。",
+    "talking_points": [
+      "只有台灣人聽到《給愛麗絲》不會想到鋼琴演奏，而是想到「快倒垃圾！」",
+      "垃圾費隨袋徵收如何讓台北垃圾量直接砍半？"
+    ],
+    "english_keywords": [
+      "recycling",
+      "Fur Elise",
+      "waste sorting"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4776c22d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "古代絲路與海上貿易：為什麼「瓷器」英文就叫 China？",
+    "summary": "社會課介紹東西方文化交流：陸上有駱駝商隊走絲綢之路，海上有季風帆船運送絲綢、茶葉與青花瓷，歐洲貴族把中國瓷器當成比黃金還珍貴的奢侈品，連同胡椒、香料一起改寫了世界史。",
+    "talking_points": [
+      "古代一袋黑胡椒在歐洲竟然貴到可以拿來付房租跟當嫁妝",
+      "番茄、馬鈴薯跟辣椒原本全都來自美洲，大航海時代才傳到亞洲"
+    ],
+    "english_keywords": [
+      "Silk Road",
+      "porcelain",
+      "spice trade"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_02b6760c",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣傳統市場與夜市文化：為什麼夜市幾乎都長在「廟口」旁邊？",
+    "summary": "從基隆廟口、饒河街松山慈祐宮到台中逢甲與台南花園夜市，早年寺廟是台灣鄉鎮的信仰與聚會中心，香客進香看完野台戲肚子餓，小販自然聚集在廟埕前叫賣，演變成今天揚名國際的台灣夜市文化。",
+    "talking_points": [
+      "廟宇不只是拜拜的地方，更是古早台灣人的百貨公司加電影院",
+      "蚵仔煎、珍珠奶茶跟鹽酥雞的英文該怎麼跟外國朋友介紹？"
+    ],
+    "english_keywords": [
+      "night market",
+      "temple fair",
+      "street food"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b9477a07",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "地圖比例尺與等高線：為什麼平面地圖上的格陵蘭看起來跟非洲一樣大？",
+    "summary": "社會課學過看比例尺與等高線（線越密代表坡越陡）。但把圓球地球攤平在課本上一定會變形，最常用的麥卡托投影法把高緯度放大到極致，讓格陵蘭看起來跟非洲差不多大，其實非洲面積是格陵蘭的 14 倍！",
+    "talking_points": [
+      "原來我們從小看的世界地圖都在「視覺詐欺」",
+      "爬山前看懂等高線，就能提前避開走到腿軟的絕望陡坡"
+    ],
+    "english_keywords": [
+      "map scale",
+      "contour line",
+      "Mercator projection"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_096fe22f",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "民主與班會投票：為什麼少數服從多數，卻還要「尊重少數」？",
+    "summary": "台灣小學生從三年級就開始開班會、學主席與司儀流程、學習「附議」與「多數決」。公民課強調真正成熟的民主不是多數暴力，而是多數決的同時也要保障少數人的基本權利與發聲空間。",
+    "talking_points": [
+      "回味國小班會最經典的台詞：「主席、各位同學，我提議明天不要考數學！」",
+      "為什麼不能用投票決定把班上某個同學趕出去？"
+    ],
+    "english_keywords": [
+      "democracy",
+      "majority rule",
+      "minority rights"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_1d3b325d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "成語大翻案：「臥薪嘗膽」其實越王勾踐根本沒睡過柴薪？",
+    "summary": "我們從小背勾踐為了復仇每天睡木柴、舔苦膽，但翻開最早的《史記》，裡面只有寫到「嘗膽」，「臥薪」其實是過了一千多年後宋代蘇軾等文人添油加醋加進去的文學想像！",
+    "talking_points": [
+      "原來古人也會為了讓故事更有畫面感而幫歷史「加戲」",
+      "成語不只是拿來考試填空，背後其實充滿職場逆襲心法"
+    ],
+    "english_keywords": [
+      "idiom",
+      "perseverance",
+      "historical myth"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c667b498",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "漢字演變與象形字：從甲骨文看古人怎麼「畫」出日、月、魚、休！",
+    "summary": "漢字是世界上少數流傳三千多年不中斷的表意文字，最早刻在龜甲獸骨上的甲骨文根本像可愛的簡筆畫：一個人靠在樹木旁邊就是「休」（休息），兩個人一前一後走就是「從」（跟從）。",
+    "talking_points": [
+      "「明」是太陽加月亮，「好」是女加子，外國人學中文字覺得像在解謎",
+      "你知道甲骨文最早被發現，竟然是被當成中藥材「龍骨」拿來磨粉吃嗎？"
+    ],
+    "english_keywords": [
+      "oracle bone script",
+      "pictograph",
+      "Chinese character"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ffae0b6e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "課本裡的《小王子》與經典寓言：狐狸說「真正重要的東西，用眼睛是看不見的」",
+    "summary": "許多台灣國小國語課本與閱讀書單都收錄過《小王子》或伊索寓言。小時候只覺得是在講玫瑰跟狐狸，長大出社會重讀才發現裡面滿滿都是對大人只看數字、忘記初心的犀利諷刺！",
+    "talking_points": [
+      "大人看到帽子，小孩看到吞了大象的蟒蛇",
+      "「馴服」的英文 tame 在書裡其實代表建立獨一無二的羈絆"
+    ],
+    "english_keywords": [
+      "The Little Prince",
+      "fable",
+      "essential"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_05224d07",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "唐詩裡的隱藏職場學：李白是超級大 E 人，杜甫則是憂鬱寫實派！",
+    "summary": "國小背過《靜夜思》、《春曉》、《登鸛雀樓》和《絕句》。其實唐代詩人個性反差超大：詩仙李白愛喝酒交友、寫詩浮誇到「白髮三千丈」；詩聖杜甫卻像戰地記者，記錄時代苦難與柴米油鹽。",
+    "talking_points": [
+      "李白其實是唐朝最強「旅遊網紅」，走到哪寫到哪還免付飯錢",
+      "《靜夜思》的「床前明月光」，學者考證「床」其實可能是院子裡的「井欄」或胡床！"
+    ],
+    "english_keywords": [
+      "Tang poetry",
+      "Li Bai",
+      "hyperbole"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_849d4e02",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "「買櫝還珠」與「朝三暮四」：戰國寓言早就預言了現代過度包裝與行銷話術！",
+    "summary": "國語課學過楚國人賣珍珠把木盒裝飾太華麗，鄭國買家只買盒子把珍珠退回（買櫝還珠）；還有養猴老人把早上三顆晚上四顆栗子改成早上四顆晚上三顆，猴子就開心了（朝三暮四），根本是兩千年前的行銷心理學！",
+    "talking_points": [
+      "現代中秋月餅禮盒越做越像珠寶盒，根本就是活生生的買櫝還珠",
+      "「朝三暮四」最早不是形容花心，而是形容用話術唬弄人！"
+    ],
+    "english_keywords": [
+      "framing effect",
+      "overpackaging",
+      "ancient fable"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_690a864f",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "標點符號的威力：一句「下雨天留客天留我不留」怎麼斷出四種意思？",
+    "summary": "古代文章沒有標點符號，全靠讀者自己斷句。傳說客人借住，主人寫下「下雨天留客天留我不留」想趕人，客人只加幾個逗號問號就變成「下雨天，留客天，留我不？留！」，瞬間厚臉皮住下來！",
+    "talking_points": [
+      "傳訊息不加標點符號有多容易造成誤會與冷戰？",
+      "英文也有經典標點梗：Let's eat, Grandma! vs Let's eat Grandma!"
+    ],
+    "english_keywords": [
+      "punctuation",
+      "ambiguity",
+      "phrasing"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_2f1d4572",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「空城計」與《三國演義》：諸葛亮真的在城樓上彈琴嚇退司馬懿嗎？",
+    "summary": "國小高年級國語課本常選錄《草船借箭》或《空城計》，把諸葛亮描寫得神機妙算。但正史裡草船借箭的主角其實是孫權，空城計也是小說家羅貫中的精彩二創，不過這套心理博弈至今仍是經典談判學！",
+    "talking_points": [
+      "「草船借箭」其實是免費拿敵人資源的最高境界",
+      "司馬懿不是傻瓜，他看穿了卻不抓諸葛亮，背後藏著職場生存學：沒有敵人自己就要被老闆裁了！"
+    ],
+    "english_keywords": [
+      "psychological warfare",
+      "bluff",
+      "Three Kingdoms"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c66cce59",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "破音字大魔王：為什麼「牛仔褲」唸「仔」不唸「子」，還有「蛤蜊」怎麼唸？",
+    "summary": "台灣國小國語考試最讓人崩潰的就是多音字與一字多義，像是「下載（ㄗㄞˋ）」、「主角（ㄐㄩㄝˊ）」、「友誼（ㄧˋ）」、「蛤蜊（ㄍㄜˊ ㄌㄧˊ）」，其實語言會隨著生活習慣演變，字典也會與時俱進。",
+    "talking_points": [
+      "測測看身邊的大人：「血壓」、「液體」、「骰子」教育部標準音唸得對嗎？",
+      "英文其實也有超多拼法一樣卻唸法不同的破音字，例如 read 跟 lead"
+    ],
+    "english_keywords": [
+      "homograph",
+      "pronunciation",
+      "linguistics"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_9f110ae8",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "《背影》與朱自清的橘子：小時候背到想睡，長大看卻眼眶泛淚",
+    "summary": "國語課本經典散文《背影》，爸爸胖胖的身軀費力爬過月台柵欄去買橘子，叮囑「你就在此地不要走動」。小時候只記得網路上拿「買橘子」開玩笑，長大後才讀懂那份笨拙卻深沉的台灣式父愛。",
+    "talking_points": [
+      "為什麼這句「我去買幾個橘子」變成華語圈最經典的文字梗？",
+      "台灣人表達愛意常常不說我愛你，而是說「幫你切好水果了」"
+    ],
+    "english_keywords": [
+      "prose",
+      "tangerine",
+      "nostalgia"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ac7aa4fc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "成語「畫蛇添足」與「守株待兔」：職場上做太多跟太懶都不行！",
+    "summary": "楚國比賽誰先畫完蛇就能喝酒，第一名太得意多畫了腳反而把酒輸掉；宋國農夫撿到一隻撞樹的兔子，從此不耕田天天等兔子自己撞上來。這兩個國小成語放在現代簡報跟投資裡照樣一針見血。",
+    "talking_points": [
+      "做簡報塞太多炫砲動畫反而扣分，就是現代版畫蛇添足",
+      "靠運氣賺到一次股票就以為自己是股神，就是現代版守株待兔"
+    ],
+    "english_keywords": [
+      "overdoing it",
+      "lucky break",
+      "proverb"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_7a2f5015",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "「塞翁失馬，焉知非福」：兩千年前的超強反脆弱思維！",
+    "summary": "老先生的馬跑了，鄰居來安慰他說不定是好事；後來馬帶回一匹胡馬，兒子騎馬摔斷腿，大家又覺得倒楣，結果打仗徵兵兒子卻因為跛腳逃過一劫。人生起起伏伏，當下的壞事拉長時間看往往是轉機。",
+    "talking_points": [
+      "英文裡最貼切的對應諺語就是 A blessing in disguise（偽裝的祝福）",
+      "把這個心態用在日常生活裡，焦慮瞬間少一半"
+    ],
+    "english_keywords": [
+      "blessing in disguise",
+      "silver lining",
+      "perspective"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_525a84c9",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "《西遊記》與孫悟空：為什麼唐僧團隊其實是最完美的創業組合？",
+    "summary": "國小閱讀課最愛的《西遊記》三打白骨精、火焰山借芭蕉扇。從現代角度看，這支取經團隊剛好是黃金配置：唐僧有願景、孫悟空是頂尖技術王牌、豬八戒負責調節氣氛、沙悟淨穩定後勤，少一個都走不到西天。",
+    "talking_points": [
+      "以前討厭唐僧太囉嗦，長大才發現沒有唐僧，悟空根本不會去取經",
+      "為什麼神通廣大的孫悟空以前大鬧天宮打遍天下，取經路上卻常被妖怪打趴？"
+    ],
+    "english_keywords": [
+      "Journey to the West",
+      "teamwork",
+      "classic novel"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_d5d9d444",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "台灣獨特的「注音符號 ㄅㄆㄇ」：全世界只有台灣在用的秘密密碼！",
+    "summary": "每個台灣小孩進小學前十週都在學 37 個注音符號，它是由國學大師章太炎根據古代漢字偏旁簡化發明的。對外國人來說注音像外星密碼，對台灣人來說卻是拼出各種在地語氣詞（如 ㄏㄏ、哭哭、ㄉ）的神器！",
+    "talking_points": [
+      "台灣人出國聊天用注音打字，根本是自帶最高等級加密通訊",
+      "「ㄅ」來自「包」、「ㄇ」來自「冪」，每個注音原本都是真實古漢字"
+    ],
+    "english_keywords": [
+      "Bopomofo",
+      "phonetic symbols",
+      "pronunciation"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_8c6ea171",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「愚公移山」與「精衛填海」：堅持到底，還是其實搬家比較快？",
+    "summary": "國小國語課把愚公移山當成毅力的典範，但現在用現代邏輯重看，智叟吐槽「你都九十歲了還挖山幹嘛」其實好像超有道理！這正適合雙主持人辯論：堅持夢想 vs 懂得轉換賽道的智慧。",
+    "talking_points": [
+      "小蜜一定會吐槽：直接搬家不是只要一天，為什麼要叫子孫挖一百年？",
+      "英文裡也有「移山」的說法：move mountains（創造奇蹟）"
+    ],
+    "english_keywords": [
+      "move mountains",
+      "persistence",
+      "sunk cost"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b9e05f2c",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "圓周率 π（3.14159...）：為什麼 3 月 14 日是全球「圓周率日」？",
+    "summary": "國小六年級算圓面積跟圓周長必背 3.14，它其實是一個永遠算不完、也永不重複的無理數！目前人類用超級電腦已經算到超過 100 兆位數，但其實 NASA 計算太陽系航行軌道，只用到小數點後 15 位就夠精準了。",
+    "talking_points": [
+      "3 月 14 日剛好也是物理大師愛因斯坦的生日，大家還會一起吃派（Pie）慶祝",
+      "算完圓周長最怕題目要求算「複合圖形陰影面積」，根本國小惡夢"
+    ],
+    "english_keywords": [
+      "Pi",
+      "irrational number",
+      "circumference"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ef40bdb5",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小中年級",
+    "title": "為什麼人孔蓋幾乎都是「圓形」而不是正方形？",
+    "summary": "國小幾何課學過圓的每條直徑都一樣長！如果下水道人孔蓋做成正方形，只要把蓋子斜著沿對角線轉一下，蓋子就會掉進洞裡砸傷底下的維修工人；做成圓形則不管怎麼轉都絕對不會掉下去，還能用滾的搬運。",
+    "talking_points": [
+      "這題甚至曾經是微軟跟 Google 面試工程師的經典考題，其實原理就在國小幾何裡",
+      "另外一種也不會掉下去的神奇形狀叫「勒洛三角形」"
+    ],
+    "english_keywords": [
+      "manhole cover",
+      "diameter",
+      "geometry"
+    ],
+    "priority": 94,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_3dd2660a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "蜂窩為什麼全是「正六邊形」？蜜蜂竟然是隱藏數學大師！",
+    "summary": "國小學平面圖形密鋪時會發現，只有正三角形、正方形跟正六邊形能無縫拼滿平面；而在相同面積下，正六邊形的周長最短，這代表蜜蜂只要消耗最少的蜂蠟，就能蓋出空間最大、結構最堅固的儲蜜房間！",
+    "talking_points": [
+      "人類在航太複合材料跟高鐵車體夾層，也全部抄襲了蜜蜂的「蜂巢結構」",
+      "如果蓋成圓形，圓跟圓之間會浪費一堆空隙"
+    ],
+    "english_keywords": [
+      "hexagon",
+      "honeycomb structure",
+      "efficiency"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b7f54c96",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "「雞兔同籠」大魔王：為什麼古人要把雞跟兔子關在同一個籠子裡？",
+    "summary": "每個台灣小學生都被「籠子裡共有 35 個頭、94 隻腳，請問雞兔各有幾隻」折磨過！這題其實出自一千五百年前的《孫子算經》，用「叫所有動物抬起兩隻腳」的想像法，不用代數方程式十秒就能心算出來！",
+    "talking_points": [
+      "讓全部動物起立舉起兩隻腳，剩下站在地上的腳除以二就是兔子數量！",
+      "小時候總忍不住想吐槽：你既然都數了 94 隻腳，幹嘛不直接看幾隻雞就好？"
+    ],
+    "english_keywords": [
+      "math puzzle",
+      "logic",
+      "equation"
+    ],
+    "priority": 94,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4650434a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "九九乘法表：為什麼亞洲小孩心算這麼快，歐美小孩還要按計算機？",
+    "summary": "中文數字每個音節都只有一個字，「七八五十六」唸起來像順口溜不到一秒就背完；但英文發音是 seven times eight equals fifty-six，音節長達三倍，記憶工作負荷完全不同！原來中文母語自帶數學外掛。",
+    "talking_points": [
+      "這就是為什麼外國人看到台灣店員不用計算機直接心算找錢會目瞪口呆",
+      "古早中國戰國時代的竹簡上就已經寫著九九乘法表了"
+    ],
+    "english_keywords": [
+      "multiplication table",
+      "mental math",
+      "syllable"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_fb72c0f2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "質數與密碼學：看起來最沒用的「質數」，竟然保護著你的銀行存款！",
+    "summary": "國小學質數（只能被 1 和自己整除的數：2、3、5、7、11...）時，大家都想問學這個能幹嘛？其實你每天刷卡網購、登入網路銀行的 RSA 加密技術，核心就是把兩個超大質數相乘，要反推回去連超級電腦都要算上千年！",
+    "talking_points": [
+      "蟬甚至會演化出「13 年蟬」跟「17 年蟬」的質數週期，只為了避開天敵繁殖週期！",
+      "1 不是質數，2 是唯一一個偶數質數"
+    ],
+    "english_keywords": [
+      "prime number",
+      "encryption",
+      "cybersecurity"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_bb18b7f9",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "基準量與比較量：商場「打八折再打九折」跟「直接打七折」哪個划算？",
+    "summary": "國小六年級百分率應用題直接關係到長大後的荷包！打八折（0.8）再打九折（0.9）等於 0.72（七二折），比直接打七折貴；更經典的陷阱是「先漲價 20% 再降價 20%」，最後其實反而變便宜了 4%！",
+    "talking_points": [
+      "逛百貨週年慶或網購雙十一最實用的國小數學防呆術",
+      "英文講打八折是 20% off，千萬別說成 80% off 會讓老闆哭出來"
+    ],
+    "english_keywords": [
+      "percentage",
+      "discount",
+      "markup"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_abcc995c",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "三角形的穩定性：為什麼鐵塔、橋樑跟腳踏車車架全是三角形？",
+    "summary": "拿吸管拼正方形一壓就會歪成平行四邊形，但拼成三角形只要三邊長度固定，形狀就完全無法變形！所以巴黎艾菲爾鐵塔、高雄斜張橋跟露營帳篷支架，全都靠三角形撐起整座結構的安全。",
+    "talking_points": [
+      "國小拿冰棒棍做承重橋比賽的必勝秘訣就是瘋狂塞三角形",
+      "這叫做桁架結構（truss），既省材料又超耐震"
+    ],
+    "english_keywords": [
+      "triangle stability",
+      "truss bridge",
+      "structural engineering"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_26585fe5",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "平均數的陷阱：我跟比爾蓋茲走進咖啡廳，店裡每個人平均身價千億！",
+    "summary": "國小學算全班平均分數，但如果班上有一個人考 0 分或突然進來一位世界首富，平均數就會被極端值拉爆失真！這也是為什麼新聞報導薪資時，看「中位數」比看「平均數」更能反映真實生活。",
+    "talking_points": [
+      "大家看主計處公布「平均薪資」總覺得自己拖後腿，其實就是極端值拉高的結果",
+      "學會區分平均數（mean）與中位數（median），看新聞不再被帶風向"
+    ],
+    "english_keywords": [
+      "average",
+      "median",
+      "outlier"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_702f3e10",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小中年級",
+    "title": "公制與英制單位：為什麼美國不用公分公斤？NASA 還為此摔掉一億美金探測器！",
+    "summary": "台灣小學生學的是超直覺的十進位公制（公分、公尺、公克、公斤），但美國堅持用英吋、英尺、磅與華氏溫度。1999 年 NASA 火星氣候探測者號就因為兩組工程師搞混公制與英制單位，直接撞毀在火星大氣層！",
+    "talking_points": [
+      "去美國點飲料看到盎司（oz）、看天氣寫 80 度 F 瞬間腦袋當機",
+      "全世界只有美國、賴比瑞亞跟緬甸還沒全面改用公制"
+    ],
+    "english_keywords": [
+      "metric system",
+      "imperial units",
+      "unit conversion"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c078e614",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "黃金比例與費氏數列：向日葵種子、鳳梨鱗片跟貝殼都藏著同一串數字！",
+    "summary": "1、1、2、3、5、8、13、21...每個數字是前兩個相加，這串費氏數列竟然神奇出現在花瓣數量、松果螺旋與鸚鵡螺殼上，相鄰兩數的比值還會越來越接近 1.618 黃金比例，讓大腦一看就覺得超和諧。",
+    "talking_points": [
+      "連我們每天拿的信用卡長寬比都悄悄設計成接近黃金比例",
+      "大自然原來是一個超強迫症的數學藝術家"
+    ],
+    "english_keywords": [
+      "Fibonacci sequence",
+      "golden ratio",
+      "spiral"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_9e1ccfd2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "速率、距離與時間：如果上山時速 30、下山時速 60，平均時速不是 45！",
+    "summary": "國小高年級最經典的直覺陷阱題！因為上山開得慢、花的時間是下山的兩倍，所以用「總距離除以總時間」算出來，全程平均時速竟然只有 40 公里，而不是直覺的 (30+60)/2 = 45！",
+    "talking_points": [
+      "十個大人有九個會秒答 45 然後直接掉進國小數學陷阱",
+      "這在數學上叫調和平均數，提醒我們時間權重不能忽略"
+    ],
+    "english_keywords": [
+      "average speed",
+      "distance",
+      "counterintuitive"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_428463a2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼打哈欠會「傳染」？連狗狗看到主人都會跟著打哈欠！",
+    "summary": "健康課談睡眠與疲勞。打哈欠除了幫助大腦降溫與伸展臉部肌肉，科學研究更發現會被傳染打哈欠跟大腦的「鏡像神經元」與同理心有關——你越親近的人打哈欠，你就越容易跟著張大嘴巴！",
+    "talking_points": [
+      "說不定聽眾現在光聽到「打哈欠」三個字，嘴巴就開始癢了",
+      "黑猩猩跟家裡的寵物狗也會被人類傳染打哈欠"
+    ],
+    "english_keywords": [
+      "contagious yawning",
+      "mirror neuron",
+      "empathy"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_8c1a7609",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "人體消化道大冒險：從嘴巴到小腸，其實我們肚子裡藏著一條六公尺長的高速公路！",
+    "summary": "健康課教細嚼慢嚥，因為唾液裡的澱粉酶在嘴巴就開始把米飯分解成甜味；食物進胃裡接受強酸洗禮後，進入佈滿絨毛、展開面積像網球場一樣大的小腸吸收養分，全程需要 24 到 48 小時。",
+    "talking_points": [
+      "為什麼白飯越嚼越甜？就是唾液澱粉酶把澱粉變成麥芽糖的證明",
+      "胃酸酸度跟電池酸差不多強，全靠胃黏膜才沒把自己消化掉"
+    ],
+    "english_keywords": [
+      "digestive system",
+      "enzyme",
+      "small intestine"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_6e87efb1",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "乳牙與恆齒：為什麼鯊魚牙齒掉光還能長，人類卻只有一次換牙機會？",
+    "summary": "小時候換牙把上排牙齒丟床底、下排牙齒丟屋頂是台灣經典習俗。人類的琺瑯質是人體最堅硬的組織（比骨頭還硬），但一旦被細菌產生的酸蛀壞就無法再生，所以餐後刷牙與使用牙線超關鍵。",
+    "talking_points": [
+      "鯊魚一生可以長出超過三萬顆牙齒，掉了幾天就補新的一排",
+      "為什麼睡前沒刷牙比白天沒刷牙更容易蛀牙？因為睡覺時口水變少"
+    ],
+    "english_keywords": [
+      "enamel",
+      "baby teeth",
+      "dental hygiene"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_0954f2ba",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "大腦與記憶力：為什麼「睡一覺」竟然能讓背單字跟解題變厲害？",
+    "summary": "健康課強調小學生要睡滿九小時，不只是為了長高（生長激素主要在深層睡眠分泌），睡眠時大腦海馬迴還會像檔案整理員一樣，把白天學到的短期記憶打包存進長期記憶區，順便幫大腦清洗代謝廢物！",
+    "talking_points": [
+      "熬夜臨時抱佛腳最虧的地方：少了睡眠存檔，隔天考完瞬間全忘光",
+      "大腦只佔體重 2%，卻消耗了人體 20% 的能量"
+    ],
+    "english_keywords": [
+      "deep sleep",
+      "memory consolidation",
+      "hippocampus"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_779410d7",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "免疫系統與發燒：其實發燒不是病，而是身體啟動「高溫殺菌模式」！",
+    "summary": "當病毒或細菌入侵，白血球大軍立刻出動，大腦下視丘會故意把體溫設定點調高，一方面減緩病毒複製速度、一方面讓免疫細胞戰力倍增。所以輕微發燒時感到發冷發抖，其實是身體正在努力產熱備戰。",
+    "talking_points": [
+      "疫苗就像是發給免疫系統的「通緝犯照片」，讓白血球先練兵",
+      "人體最強大的第一道防線其實是我們每天摸得到的皮膚"
+    ],
+    "english_keywords": [
+      "immune system",
+      "fever",
+      "white blood cell"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5691b3b9",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼切洋蔥會流淚？其實是洋蔥的「防身催淚瓦斯」！",
+    "summary": "洋蔥為了防止地底下的蟲鼠啃食，細胞裡藏著含硫化合物跟酵素，刀子一切開兩者混合，瞬間揮發出刺激眼睛的氣體，大腦只好狂分泌淚水把它沖掉。把洋蔥先冰過或在水下切就能大幅減少催淚威力！",
+    "talking_points": [
+      "辣椒會辣也是植物為了防止哺乳動物吃掉種子演化出的防禦機制，結果人類偏偏越吃越爽",
+      "鳥類吃辣椒竟然完全感覺不到辣！"
+    ],
+    "english_keywords": [
+      "tear gas",
+      "sulfur compound",
+      "defense mechanism"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4bafcb26",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼眼睛眨不停？人類一天竟然眨眼超過一萬五千次！",
+    "summary": "健康課教用眼 30 分鐘休息 10 分鐘。每次眨眼就像汽車雨刷幫角膜塗上一層薄薄的淚膜防乾澀，但我們盯著手機或電腦螢幕時，眨眼次數會不知不覺掉到原本的三分之一，這就是乾眼症跟近視加深的主因。",
+    "talking_points": [
+      "為什麼近視一定要多看遠方綠樹或戶外陽光？因為戶外自然光會刺激視網膜分泌多巴胺抑制眼軸拉長",
+      "眨眼瞬間大腦會自動幫你把黑畫面「剪接掉」，所以我們不會覺得眼前一直閃黑"
+    ],
+    "english_keywords": [
+      "blinking",
+      "nearsightedness",
+      "eye strain"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5cd526b7",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "味覺地圖其實是假的？舌頭哪裡都嚐得到酸甜苦辣，而且「辣」根本不是味覺！",
+    "summary": "很多大人國小課本都看過「舌尖嚐甜、舌根嚐苦」的味覺地圖，但現代科學已經證實整個舌頭到處都能感應五種基本味道（酸、甜、苦、鹹、鮮）！更有趣的是，「辣」其實是舌頭上的「痛覺與熱覺」反應。",
+    "talking_points": [
+      "吃麻辣鍋覺得過癮，其實是大腦感受到痛覺後分泌腦內啡在幫你止痛！",
+      "感冒鼻塞吃東西沒味道，因為高達八成的「風味」其實是靠嗅覺聞出來的"
+    ],
+    "english_keywords": [
+      "taste buds",
+      "umami",
+      "pain receptor"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_39418801",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼手泡水太久會「皺巴巴」？科學家發現這竟然是人體防滑胎紋！",
+    "summary": "泡澡或游泳太久，手指跟腳趾皮膚會起皺，以前以為只是皮膚吸水膨脹，但後來發現如果手指神經受損竟然就不會起皺！原來這是自律神經刻意啟動的演化功能，像雨天輪胎排水紋一樣，讓你在水裡抓東西更不易滑手！",
+    "talking_points": [
+      "身體內建的「雨胎模式」，泡水幾分鐘自動切換",
+      "為什麼只有手掌跟腳底會起皺，肚子跟手臂卻不會？"
+    ],
+    "english_keywords": [
+      "wrinkled fingers",
+      "evolution",
+      "grip"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_253de5ba",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼耳朵搭飛機或上高山會嗡嗡作響？耳咽管的小秘密",
+    "summary": "高山或飛機起降時外部氣壓快速變化，中耳內的氣壓來不及調整，把耳膜壓得緊繃就會悶痛。吞口水、嚼口香糖或打哈欠能打開連接喉嚨與中耳的「耳咽管」，瞬間平衡內外氣壓，跟大氣壓力單元完美呼應！",
+    "talking_points": [
+      "這就是為什麼搭高鐵過隧道或搭飛機起飛時吞一口口水就突然通暢",
+      "耳朵除了聽聲音，裡面的半規管還負責掌控全身平衡感，這也是暈車的元兇"
+    ],
+    "english_keywords": [
+      "Eustachian tube",
+      "ear popping",
+      "balance"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_d671dd3e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "血型與紅血球：為什麼 O 型血被稱為萬能捐血者，而紅血球竟然沒有細胞核？",
+    "summary": "一滴血裡有數百萬顆像甜甜圈形狀的紅血球負責運送氧氣，為了多裝一點血紅素，成熟紅血球甚至把自己的細胞核丟掉！而認識 ABO 血型與正確急救止血，是健康課最實用的生活常識。",
+    "talking_points": [
+      "紅血球壽命約 120 天，每過四個月你身體裡的血液就會大換血一次",
+      "為什麼受傷流血一會兒就能自己止血？全靠血小板像蜘蛛網一樣補破洞"
+    ],
+    "english_keywords": [
+      "red blood cell",
+      "platelet",
+      "blood type"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_174d5919",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼打嗝停不下來？橫膈膜突然抽筋的科學真相",
+    "summary": "吃太快、喝氣泡飲料或突然大笑時，胸腔與腹腔之間負責呼吸的「橫膈膜」受到刺激不自主痙攣，空氣急促衝入聲帶突然關閉，就發出「嗝」的聲音！屏住呼吸增加血液二氧化碳濃度，有時就能幫神經重新開機。",
+    "talking_points": [
+      "小時候流傳「嚇你一跳」或「喝七口水」治打嗝，背後其實都是為了轉移迷走神經注意力",
+      "世界紀錄連續打嗝最久的人竟然打了 68 年！"
+    ],
+    "english_keywords": [
+      "hiccup",
+      "diaphragm",
+      "spasm"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_fa7df511",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "為什麼微波爐能把便當熱到發燙，陶瓷碗卻還是冷的？",
+    "summary": "微波爐發射特定頻率的電磁波，專門讓食物裡的「水分子」每秒震動幾十億次互相摩擦生熱。所以含水量高的飯菜瞬間滾燙，乾燥的陶瓷盤卻沒反應；但也千萬別放金屬餐具或錫箔紙，否則會反射電磁波起火花！",
+    "talking_points": [
+      "為什麼整顆帶殼雞蛋放微波爐會直接變成蛋炸彈？",
+      "原來微波爐一開始是一位工程師口袋裡的巧克力被雷達融化意外發明的"
+    ],
+    "english_keywords": [
+      "microwave",
+      "water molecule",
+      "electromagnetic wave"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_0990cbfa",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "肥皂為什麼能把油膩膩的碗洗乾淨？「雙面間諜」界面活性劑！",
+    "summary": "油跟水天生互不相溶，光用清水根本沖不掉油污。但肥皂分子長得像雙頭精靈，一頭親水、一頭親油，親油端把油污團團包圍，親水端拉著清水一沖，就把油垢輕鬆帶走，順便還能破壞病毒的脂肪外殼！",
+    "talking_points": [
+      "這就是為什麼用肥皂洗手 20 秒比狂噴清水有效一百倍",
+      "洗碗精、洗髮精跟洗衣精背後都是這位「雙面間諜」在工作"
+    ],
+    "english_keywords": [
+      "surfactant",
+      "soap molecule",
+      "emulsification"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_840edf82",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼爆米花受熱會「砰」一聲開花，普通玉米卻只會烤焦？",
+    "summary": "爆米花用的特殊玉米外殼極度堅硬密封，內部含有一點水分與澱粉。加熱到攝氏 180 度時內部水分變成高壓水蒸氣，終於撐破硬殼瞬間把澱粉吹成蓬鬆泡泡，體積直接暴增 30 倍！",
+    "talking_points": [
+      "每一顆爆米花其實都是一顆迷你高壓鍋炸彈",
+      "電影院爆米花成本超低卻賣超貴，順便呼應社會科的商業利潤"
+    ],
+    "english_keywords": [
+      "popcorn",
+      "steam pressure",
+      "starch"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5ce8bbd6",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "溫室效應與碳足跡：地球其實需要一點溫室效應，只是現在蓋了太多條棉被！",
+    "summary": "很多人以為溫室效應是 100% 壞事，其實如果沒有大氣裡的二氧化碳和水氣幫地球保溫，地表平均溫度會是零下 18 度的大冰球！現在的問題是人類燒太多化石燃料，等於夏天還逼地球蓋了十條羽絨被。",
+    "talking_points": [
+      "從關掉待命電器到少吃一次紅肉，碳足跡原來跟日常生活息息相關",
+      "為什麼金星比離太陽更近的水星還要熱？就是失控的超級溫室效應"
+    ],
+    "english_keywords": [
+      "greenhouse effect",
+      "carbon footprint",
+      "global warming"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_2a383aa1",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼鳥兒站在高壓電線上不會被電死？",
+    "summary": "電流就像懶惰的水流，永遠只會從電壓高的地方流向電壓低的地方。小鳥兩隻腳都站在同一條電線上，兩腳之間幾乎沒有電壓差，電流懶得繞道走進小鳥身體；但如果牠翅膀不小心同時碰到另一條線就慘了！",
+    "talking_points": [
+      "國小電學單元裡最讓小孩好奇的街頭奇景",
+      "這叫「等電位」原理，維修高壓電的直升機技師也是靠這招保命"
+    ],
+    "english_keywords": [
+      "voltage",
+      "electric circuit",
+      "high-voltage line"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_73c023ec",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "太陽能、風力與水力發電：台灣冬天「風很大」竟然成了綠電寶藏！",
+    "summary": "國小高年級探討再生能源，台灣海峽因為特殊的「狹管效應」，冬天東北季風強勁穩定，被國際評為全球最頂級的離岸風電場域之一；加上日月潭抽蓄水力發電廠，晚上用多餘電力抽水、白天放水發電像一顆巨型水電池！",
+    "talking_points": [
+      "日月潭不只漂亮搭船吃茶葉蛋，晚上還會偷偷把水抽回潭裡儲能喔",
+      "再生能源最頭痛的挑戰是「沒太陽沒風的時候怎麼存電」"
+    ],
+    "english_keywords": [
+      "renewable energy",
+      "offshore wind",
+      "pumped-storage hydro"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_cdc16891",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "超神奇的非牛頓流體：國小園遊會的「太白粉加水上輕功」！",
+    "summary": "把太白粉跟水以 2:1 拌勻，慢慢把手伸進去像液體一樣滑順，但如果用力猛捶它或快速跑過去，它瞬間就會變成像水泥一樣堅硬的固體！這種遇強則強、遇弱則弱的物質叫非牛頓流體，甚至被拿來研發軟性防彈衣。",
+    "talking_points": [
+      "跟現實中某些人一樣「吃軟不吃硬」的神奇物理現象",
+      "番茄醬則是相反的類型：越用力搖越稀才倒得出來"
+    ],
+    "english_keywords": [
+      "non-Newtonian fluid",
+      "cornstarch",
+      "viscosity"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_e691b342",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼海水是鹹的，河水卻是淡的？",
+    "summary": "雨水流過陸地岩石與土壤時，會把裡面的微量鹽分跟礦物質溶解帶進河流，最後全部匯聚進大海。太陽每天蒸發海水變成雲雨，但鹽分蒸發不掉只能留在海裡，經過幾十億年累積，大海就變成了巨型鹽湯！",
+    "talking_points": [
+      "死海因為蒸發太快鹽度超高，不會游泳的人躺下去也能邊漂邊看報紙",
+      "河流其實也含有一點點鹽，只是濃度太低舌頭嚐不出來"
+    ],
+    "english_keywords": [
+      "salinity",
+      "water cycle",
+      "evaporation"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_198e2946",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "恐龍真的全部滅絕了嗎？其實你昨天吃的炸雞就是恐龍的後代！",
+    "summary": "課本說六千六百萬年前小行星撞擊地球導致恐龍大滅絕，但古生物學家發現，體型嬌小、長滿羽毛的獸腳類恐龍其實存活了下來並演化成現代鳥類！所以窗外飛過的麻雀跟夜市鹹酥雞，在分類上全都是活生生的恐龍家族。",
+    "talking_points": [
+      "原來恐龍從來沒離開過，只是縮小長出翅膀站在電線桿上",
+      "霸王龍的親戚其實比較接近老母雞，而不是蜥蜴或鱷魚！"
+    ],
+    "english_keywords": [
+      "dinosaur",
+      "evolution",
+      "fossil"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_40cf9a90",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼天上的星星會一閃一閃亮晶晶，行星卻不太會眨眼？",
+    "summary": "恆星距離地球極其遙遠，在眼中只是一個微小光點，光線穿過地球流動、冷熱不均的大氣層時不斷偏折晃動，看起來就像在眨眼；而金星、木星離地球近得多，光點面積較大不易被氣流干擾，所以看起來穩穩發亮。",
+    "talking_points": [
+      "如果在月球或太空中看星星，因為沒有大氣層，星星其實完全不會眨眼喔",
+      "我們晚上看到的星光，其實是幾十甚至幾萬年前出發的「歷史直播」"
+    ],
+    "english_keywords": [
+      "twinkling",
+      "turbulence",
+      "starlight"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_693a4614",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "指南針與候鳥、鯨魚：如果地球南北磁極突然反轉會怎樣？",
+    "summary": "地質紀錄顯示，地球過去幾百萬年其實發生過數百次「南北磁極大翻轉」！但別擔心，翻轉過程是花上幾千年慢慢完成的，不會明天醒來突然天翻地覆，只是未來的指南針可能要改名叫指北針或重新標示南北。",
+    "talking_points": [
+      "科學家是靠分析海底火山岩冷卻時鎖住的磁性方向發現這個秘密的",
+      "指南針在北極點附近會瘋狂打轉失靈"
+    ],
+    "english_keywords": [
+      "geomagnetic reversal",
+      "magnetic north",
+      "geology"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4323698b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "毛毛蟲變成蝴蝶：在蛹裡面竟然先「融化成一鍋湯」再重組！",
+    "summary": "很多人以為毛毛蟲在蛹裡只是長出翅膀，其實牠在蛹裡會先分泌酵素把自己大半身體分解成富含養分的液體湯，再由少數稱為「成蟲盤」的細胞當作藍圖，重新拼裝出複眼、吸管口器與美麗翅膀！",
+    "talking_points": [
+      "更驚人的是科學實驗發現，毛毛蟲時期學過的氣味記憶，變成蝴蝶後竟然還記得！",
+      "這大概是大自然最徹底的「打掉重練」"
+    ],
+    "english_keywords": [
+      "chrysalis",
+      "imaginal disc",
+      "transformation"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ceb6162b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼駱駝的駝峰裡裝的不是水，而是滿滿的「脂肪」？",
+    "summary": "許多人小時候誤以為駱駝駝峰像兩個大水壺，其實裡面全都是高能量脂肪！如果把脂肪鋪滿全身會太熱中暑，集中背在駝峰上既能當隔熱傘擋太陽，沒東西吃時分解脂肪還能產生能量跟代謝水。",
+    "talking_points": [
+      "駱駝一口氣可以在 10 分鐘內喝下 100 公升水，但水是存放在血液跟胃裡的",
+      "駱駝甚至有三層眼皮加超長雙排睫毛來防沙塵暴"
+    ],
+    "english_keywords": [
+      "camel hump",
+      "fat storage",
+      "desert adaptation"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_52028c6a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "為什麼樹葉到了秋天會從綠色變成楓紅跟金黃？",
+    "summary": "夏天葉子充滿綠色葉綠素來行光合作用，蓋住了原本就藏在葉子裡的黃色胡蘿蔔素；入秋變冷日照變短，樹木準備落葉過冬回收葉綠素，黃色就露了出來，有些楓樹還會合成紅色花青素當防曬衣！",
+    "talking_points": [
+      "所以黃葉不是「變黃」，而是綠色顏料退場後露出本來的底色",
+      "為什麼台灣要到奧萬大或武陵農場高山才看得到大面積楓紅？因為需要夠大的日夜溫差"
+    ],
+    "english_keywords": [
+      "chlorophyll",
+      "autumn foliage",
+      "pigment"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b83e99c4",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼貓咪從高處掉下來幾乎都能四腳落地？翻正反射的物理奇蹟！",
+    "summary": "貓咪的脊椎極度柔軟且沒有硬鎖骨限制，內耳平衡系統在墜落瞬間就會偵測上下方向，先縮起前腳轉動上半身、再伸展後腳轉動下半身，在空中靠角動量守恆完成 180 度轉體穩穩緩衝落地。",
+    "talking_points": [
+      "千萬別在家拿貓咪做實驗喔！高度太低來不及轉身或太高衝擊力太大一樣會受傷",
+      "科學家甚至研究貓咪翻正動作來設計太空人微重力轉身技巧"
+    ],
+    "english_keywords": [
+      "righting reflex",
+      "angular momentum",
+      "flexible spine"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c57dcaca",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "金屬為什麼敲起來有清脆聲響、而且能拉成超細電線？",
+    "summary": "國小學金屬特性：導電、導熱、有光澤跟延展性。其中延展性最強的冠軍是「黃金」，僅僅 1 公克黃金就能打成一平方公尺的超薄金箔，或拉成三公里長的金絲，這也是高階手機晶片裡必用黃金接線的原因！",
+    "talking_points": [
+      "原來我們每天滑的智慧型手機裡，真的藏著微量真黃金！",
+      "銅導電好又便宜，銀導電最強但太貴又容易氧化變黑"
+    ],
+    "english_keywords": [
+      "malleability",
+      "ductility",
+      "gold leaf"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a5a547f4",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣為什麼到處都是便利商店？全球密度前二名的超商奇蹟！",
+    "summary": "台灣有超過一萬三千家便利商店，平均每兩千人就有一家。從買咖啡、繳稅、領網購包裹、列印文件到買高鐵票全包辦，背後其實結合了台灣高度都市化、精密冷鏈物流與強大的數位資訊整合系統。",
+    "talking_points": [
+      "外國人來台灣最羨慕的技能：半夜三點穿拖鞋走兩分鐘就能吃到熱騰騰關東煮加領包裹",
+      "超商店員簡直是台灣最全能的十項全能職業"
+    ],
+    "english_keywords": [
+      "convenience store",
+      "cold chain logistics",
+      "urbanization"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_23d91bfc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "從「以物易物」到行動支付：貨幣演變史與為什麼貝殼曾經是錢？",
+    "summary": "社會課講解交易演變：一開始拿米換魚太不方便，後來人們改用稀少耐保存的貝殼（這就是「財、貨、買、賣、貴、貧」全都是貝字旁的原因！），接著演進到銅錢、交子紙幣、信用卡跟現在的手機感應支付。",
+    "talking_points": [
+      "看中文字的「貝」字部首，直接證實三千年前祖先真的用貝殼逛街買東西",
+      "全世界最早的紙幣是宋朝四川商人發明的「交子」"
+    ],
+    "english_keywords": [
+      "barter system",
+      "cowrie shell",
+      "digital payment"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_6f5933b3",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣的「老街」為什麼都有長長的「亭仔腳（騎樓）」？",
+    "summary": "逛大溪、三峽或迪化街老街，會發現建築一樓都刻意退縮留出遮風避雨的長廊（騎樓），這不只是商業空間，更是為了適應台灣夏天毒辣太陽與動不動就下起午後雷陣雨的亞熱帶氣候建築智慧！",
+    "talking_points": [
+      "走在台灣騎樓就像開了免費室內通道，下雨忘了帶傘照樣能走完一整條街",
+      "三峽老街巴洛克牌樓上還刻著當年商號賣的是布行還是染坊"
+    ],
+    "english_keywords": [
+      "arcade walkway",
+      "historic street",
+      "climate adaptation"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_70741f2f",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "台灣郵筒為什麼有紅綠兩色，還有一對被颱風吹歪爆紅的「歪腰郵筒」？",
+    "summary": "綠色郵筒投平信、紅色郵筒投限時專送與航空郵件，現在雖然大家都用 Line 傳訊息，郵政系統仍是國家重要基礎設施。而 2015 年蘇迪勒颱風把台北龍江路兩座郵筒招牌砸歪，反而變成超療癒的觀光地標！",
+    "talking_points": [
+      "你還記得上一次親手貼郵票寄手寫信是什麼時候嗎？",
+      "綠島海底竟然還有一座全世界最深的「豆丁海馬海底郵筒」真的可以寄明信片！"
+    ],
+    "english_keywords": [
+      "mailbox",
+      "postal service",
+      "landmark"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ed6c8a94",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣媽祖遶境與「三月瘋媽祖」：被聯合國列為非物質文化遺產的嘉年華",
+    "summary": "早期先民冒險橫渡黑水溝（台灣海峽）來台開墾，海上女神媽祖成為最重要的心靈寄託。如今大甲媽與白沙屯媽祖進香吸引數十萬人徒步九天八夜，沿途居民免費發送結緣點心飲水，展現台灣最濃的人情味。",
+    "talking_points": [
+      "白沙屯媽祖最神秘的特色是「沒有固定路線」，全靠粉紅超跑神轎現場決定轉彎",
+      "台灣人的熱情在遶境路上完全爆發：走一趟沒瘦反而可能變胖"
+    ],
+    "english_keywords": [
+      "pilgrimage",
+      "Mazu",
+      "cultural heritage"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_3fb94a35",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "為什麼世界各國有的靠右開、有的靠左開？其實跟古代騎士拿劍有關！",
+    "summary": "台灣、美國與歐洲大陸靠右行駛，但日本、英國、澳洲卻靠左行駛。最早中世紀騎士習慣右手拔劍，靠左騎馬才方便迎敵保護自己；後來法國拿破崙與美國大型貨車改為靠右行駛，才讓全世界一分為二。",
+    "talking_points": [
+      "台灣人去日本沖繩或北海道自駕遊最常發生的糗事：打方向燈結果雨刷瘋狂開起來！",
+      "全球大約有三分之二人口靠右開、三分之一靠左開"
+    ],
+    "english_keywords": [
+      "left-hand traffic",
+      "right-hand traffic",
+      "driving culture"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_8623805f",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "時區與國際換日線：為什麼我們跨年煙火比紐約早 13 個小時看？",
+    "summary": "地球每 24 小時自轉 360 度，每 15 度經度就差 1 小時，全球劃分為 24 個時區。而太平洋上的國際換日線則是「今天與明天」的分界線，搭飛機從台北飛往美國，甚至會出現起飛時間比降落時間晚的「時光倒流」奇景！",
+    "talking_points": [
+      "早上十點從桃園起飛，飛了十二小時降落洛杉磯竟然還是同一天早上七點！",
+      "印度跟尼泊爾竟然還有差 30 分鐘甚至 45 分鐘的特別時區"
+    ],
+    "english_keywords": [
+      "time zone",
+      "International Date Line",
+      "jet lag"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c2e5ca37",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "「草木皆兵」與「風聲鶴唳」：一場歷史戰役竟然一口氣創造了四個成語！",
+    "summary": "東晉淝水之戰以少勝多，前秦符堅率號稱百萬大軍南下，戰前驕傲說「投鞭斷流」，戰敗逃亡時看到山上草木以為全是敵兵（草木皆兵），連聽到風聲跟白鶴叫聲都嚇破膽（風聲鶴唳），成為心理崩潰的經典寫照。",
+    "talking_points": [
+      "一個超大型歷史翻車現場，直接幫全體小學生貢獻了四題成語必考題",
+      "「東山再起」的主角謝安也是同一場戰役的淡定指揮官，邊下棋邊贏戰爭"
+    ],
+    "english_keywords": [
+      "paranoia",
+      "underdog victory",
+      "historical idiom"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c80a1200",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「對牛彈琴」其實不是在罵牛笨，而是音樂家沒選對受眾！",
+    "summary": "戰國時代名琴師公明儀對著正在吃草的牛彈奏超高難度雅樂，牛完全不理他；但他改用琴聲模仿蚊蠅嗡嗡聲與小牛叫聲後，老牛立刻豎起耳朵停下來聽！原來這成語教的是「溝通要講對方聽得懂的語言」。",
+    "talking_points": [
+      "現代簡報學最核心的一課：不要對老闆講一堆程式術語，要講他聽得懂的效益",
+      "英文裡類似說法是 Cast pearls before swine（對豬丟珍珠）"
+    ],
+    "english_keywords": [
+      "know your audience",
+      "communication",
+      "proverb"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5740a5d2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "為什麼稱呼別人叫「東西」，卻不叫「南北」？",
+    "summary": "我們常說「買東西」、「拿東西」，國語課趣味字詞探源指出，唐代長安城設有「東市」與「西市」兩大商業市場，逛街採購就要去東市跟西市，久而久之「買東西」就變成了所有物品的代稱！",
+    "talking_points": [
+      "還有另一個五行說法：東方屬木、西方屬金能放進竹籃裡，南方火北方水裝不進籃子",
+      "語言裡藏著一千年前古人的逛街路線"
+    ],
+    "english_keywords": [
+      "etymology",
+      "Tang Dynasty",
+      "marketplace"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_03d27469",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "《伊索寓言》北風與太陽：為什麼溫柔說服往往比強硬逼迫更有效？",
+    "summary": "北風拚命狂吹想把旅人的外套吹掉，旅人反而越裹越緊；太陽只是溫暖照耀，旅人就心甘情願自己脫下外套。這則國小聽過無數次的寓言，其實就是現代行為經濟學「推力理論（Nudge）」的始祖！",
+    "talking_points": [
+      "逼小孩寫功課或逼同事加班像北風，給對誘因讓對方主動想做才是太陽",
+      "英文諺語 You catch more flies with honey than with vinegar（蜂蜜比醋更能吸引蒼蠅）"
+    ],
+    "english_keywords": [
+      "persuasion",
+      "nudge theory",
+      "Aesop's Fables"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_06a0ba2e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小中年級",
+    "title": "為什麼時間是「60 進位」、一星期是「7 天」，而不是好算的 10 進位？",
+    "summary": "古巴比倫人超愛 60 進位，因為 60 可以被 1、2、3、4、5、6、10、12、15、20、30 整除，切披薩或分時間超級方便！至於一星期 7 天，則源於古代觀察到的太陽、月亮加上金木水火土五大行星。",
+    "talking_points": [
+      "難怪小朋友學時間加減法常算錯，因為滿 60 就要進位不是滿 100！",
+      "圓一圈 360 度也是古巴比倫 60 進位留給全人類的遺產"
+    ],
+    "english_keywords": [
+      "base-60",
+      "Babylonian",
+      "time calculation"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_388eb55e",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "莫比烏斯環：把紙條扭半圈黏起來，竟然變成只有「一面」的魔法圈！",
+    "summary": "拿一張長紙條扭轉 180 度黏起來，讓螞蟻沿著表面一直走，不用翻越邊緣竟然能走遍紙條的正面跟背面！更瘋狂的是拿剪刀沿正中央剪一圈，它不會變成兩個圈，而是變成一個兩倍長的大圈圈！",
+    "talking_points": [
+      "資源回收標誌的三個箭頭其實就是一條莫比烏斯環",
+      "輸送帶做成莫比烏斯環可以兩面均勻磨損，壽命直接延長一倍！"
+    ],
+    "english_keywords": [
+      "Mobius strip",
+      "topology",
+      "one-sided surface"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_74ad6235",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "機率與「生日悖論」：一個班級只要 23 個人，就超過一半機率有人同月同日生！",
+    "summary": "一年有 365 天，直覺上會以為一個班要有 180 人才容易撞生日，但其實每個人都要跟其他 22 人配對比較，總共產生 253 組配對！所以台灣一個 28 人的國小班級，出現「同月同日生」同學的機率高達 65%！",
+    "talking_points": [
+      "回想看看你以前國小或國中的班上，是不是真的常常有兩個同學同一天生日？",
+      "這就是數學機率最迷人、最反直覺的地方"
+    ],
+    "english_keywords": [
+      "birthday paradox",
+      "probability",
+      "combination"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_080c7474",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小中年級",
+    "title": "「0」的發明史：為什麼人類花了幾千年才敢承認「沒有」也是一個數字？",
+    "summary": "古羅馬數字 I、V、X、L、C 裡面完全沒有 0，算起乘法來簡直是地獄！直到古印度數學家發明了「0」與十進位位置記數法，透過阿拉伯傳遍世界，才讓人類算術與現代電腦二進位（0 和 1）成為可能。",
+    "talking_points": [
+      "我們現在稱呼的「阿拉伯數字」，其實真正的原產地是印度喔",
+      "數學界絕對不能踩的禁忌：永遠不能除以 0！"
+    ],
+    "english_keywords": [
+      "zero",
+      "place value",
+      "Roman numerals"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_98ca1d25",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "為什麼運動完隔天會「鐵腿」？其實不是乳酸害你的！",
+    "summary": "很多人從小被教「運動痠痛是乳酸堆積」，但最新運動科學早就翻案：乳酸在運動完一小時內就會被身體代謝完畢！隔天讓你下樓梯腳軟的其實是「延遲性肌肉痠痛（DOMS）」——肌纖維微細撕裂後正在發炎修復長壯！",
+    "talking_points": [
+      "所以鐵腿其實是肌肉在偷偷幫你升級成更強版本",
+      "適度拉筋與補充蛋白質睡眠，比狂揉腿更有助修復"
+    ],
+    "english_keywords": [
+      "muscle soreness",
+      "lactic acid myth",
+      "muscle recovery"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_644f5e8a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼蚊子總是特別愛叮你，卻不叮旁邊的人？",
+    "summary": "自然與健康課教防蚊防登革熱。科學發現蚊子根本看不清你的血型，牠們是靠遠距離偵測你呼出的「二氧化碳」、較高的體溫以及皮膚上的汗味細菌來鎖定目標！所以容易流汗、剛運動完或穿深色衣服的人最容易中招。",
+    "talking_points": [
+      "破解「O 型血比較甜所以愛被叮」的半真半假都市傳說，其實呼出二氧化碳多跟體溫高影響更大",
+      "台灣防登革熱口訣「巡、倒、清、刷」，因為一瓶蓋積水就能養出一堆孑孓"
+    ],
+    "english_keywords": [
+      "mosquito",
+      "carbon dioxide",
+      "dengue fever"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_80590f78",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "左撇子只佔全球 10%：為什麼大多數人類都是右撇子？",
+    "summary": "全球約九成人口慣用右手，與大腦左半球同時掌管語言及右側身體精細動作有關。但在棒球投手、網球和擊劍等對抗運動裡，左撇子因為球路少見讓對手不習慣，反而常常擁有意想不到的「左撇子優勢」！",
+    "talking_points": [
+      "小時候被長輩硬逼改用右手拿筷子寫字的台灣共同記憶",
+      "連剪刀、書桌跟滑鼠幾乎都是為右撇子設計的，左撇子其實每天都在練適應力"
+    ],
+    "english_keywords": [
+      "left-handed",
+      "brain hemisphere",
+      "advantage"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a9c85bdd",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "為什麼人在太空站會「長高 5 公分」，回來地球又縮回去？",
+    "summary": "地球重力每天都在輕輕壓縮我們脊椎之間的軟骨椎間盤，所以其實你「每天早上起床都會比晚上睡前高大約 1 到 2 公分」！太空人在無重力環境下脊椎完全放鬆拉開，甚至會暫時長高 3 到 5 公分。",
+    "talking_points": [
+      "量身高體檢一定要搶早上第一場量，直接多賺一公分！",
+      "但在太空待太久骨質跟肌肉會快速流失，太空人每天必須綁著繩子在跑步機跑兩小時"
+    ],
+    "english_keywords": [
+      "microgravity",
+      "spine",
+      "astronaut"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_20107bbb",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "為什麼煮沸的開水放涼後不能拿來養魚？溶氧量的秘密",
+    "summary": "課本教氣體在水中的溶解度會隨溫度升高而降低。水燒開到 100 度時，原本溶在裡面的氧氣幾乎全部跑光光，就算放涼了短時間內也沒有足夠氧氣，把金魚放進去會直接缺氧窒息！這也是夏天魚池要開打氣水車的原因。",
+    "talking_points": [
+      "同樣道理：冰冰的可樂氣泡最足，放到溫熱的汽水氣體全跑光變得超難喝",
+      "養魚前要先把自來水靜置曝氣一天，順便讓消毒用的氯氣揮發"
+    ],
+    "english_keywords": [
+      "dissolved oxygen",
+      "solubility",
+      "aquarium"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_fae669d4",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼氣球吹氣放手會像火箭一樣亂飛？作用力與反作用力！",
+    "summary": "牛頓第三運動定律聽起來超深奧，但其實國小玩氣球火箭就學過：空氣從氣球尾巴向後噴出（作用力），就會給氣球一個大小相等、方向相反的推力往前衝（反作用力）。火箭在沒有空氣的太空中能飛行，靠的正是這招！",
+    "talking_points": [
+      "這就是為什麼溜冰場上你用力推牆壁，反而是你自己往後滑出去",
+      "烏賊跟章魚在海裡高速噴水逃命也是同一個推進原理"
+    ],
+    "english_keywords": [
+      "action and reaction",
+      "Newton's third law",
+      "rocket propulsion"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c6d65710",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "地球的水其實已經循環使用了 40 億年：你剛剛喝的水，恐龍可能也喝過！",
+    "summary": "地球上的總水量幾乎固定不變，透過蒸發、凝結成雲、降雨、流入河川與海洋的水循環不斷重複利用。換算下來，你今天手裡這杯白開水裡的水分子，在幾億年前真的很有可能經過暴龍的肚子或古代海洋！",
+    "talking_points": [
+      "聽完這冷知識，感覺手上的開水突然充滿了史前風味",
+      "雖然地球七成是水，但能喝的淡水不到 3%，大部分還結成冰川了"
+    ],
+    "english_keywords": [
+      "water cycle",
+      "freshwater",
+      "conservation"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.532319+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b0e4257b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "為什麼古人蓋城牆喜歡用「糯米」當水泥？糯米灰漿的超強黑科技！",
+    "summary": "台南安平古堡與中國古代城牆歷經數百年地震不倒，考古化驗竟然在磚縫裡驗出「糯米」！原來把煮爛的糯米湯混入熟石灰，裡面的支鏈澱粉會讓碳酸鈣結晶變得極度緻密防水，強度甚至不輸現代水泥。",
+    "talking_points": [
+      "老祖先真的是把吃貨精神發揮到土木工程界",
+      "傳說安平古堡的「三合土」是用糖水、糯米汁加上牡蠣殼灰攪拌出來的！"
+    ],
+    "english_keywords": [
+      "sticky rice mortar",
+      "ancient engineering",
+      "fortress"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.532319+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_97e71755",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "台灣「藍白拖」與「茄芷袋」：阿公阿嬤的日常用品怎麼紅成國際潮牌？",
+    "summary": "從早期農村裝菜的紅藍綠條紋尼龍網袋「茄芷袋（又稱台客LV）」，到 1950 年代為了讓國軍與民眾耐穿好洗設計的「藍白拖」，這些充滿生活韌性的台灣古早日用品，如今反而成為外國觀光客搶著收藏的文創經典。",
+    "talking_points": [
+      "茄芷袋原本是用台南後壁的藺草手工編織的，後來才改用防水耐重的塑膠網布",
+      "藍白拖的止滑與耐用程度，在台灣家庭裡更是兼具穿戴與「打蟑螂神器」雙重功能"
+    ],
+    "english_keywords": [
+      "retro fashion",
+      "cultural icon",
+      "craftsmanship"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.532319+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_dfc716fc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "為什麼長大後覺得「一年過得比小時候快好多」？大腦的時間錯覺！",
+    "summary": "小時候覺得一個暑假漫長得像一輩子，長大後一眨眼一年就過完了！神經科學家解釋，因為小時候每天都在接觸新事物，大腦記錄了大量新鮮細節；長大後生活變成固定重複的上班模式，大腦自動「壓縮快轉」省略重複記憶！",
+    "talking_points": [
+      "讓人生感覺變長的科學秘訣：每週刻意去一條沒走過的路、學一個新技能或換家餐廳吃飯",
+      "小蜜可以吐槽：原來每天開會都在幫我們把人生快轉！"
+    ],
+    "english_keywords": [
+      "time perception",
+      "novelty",
+      "brain memory"
+    ],
+    "priority": 94,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.532319+00:00"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "topic_id": "textbook_subject_analyzer_6a830954",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "為什麼飛機那麼重卻能飛上天？白努利定律與機翼的魔法",
+    "summary": "數百噸重的客機衝上跑道起飛，靠的是機翼上彎下平的特殊剖面加上迎角，讓流過機翼上方的空氣流速較快、壓力較低，下方空氣壓力較高，產生龐大向上的「升力」把整台飛機托上雲端。",
+    "talking_points": [
+      "拿一張白紙放在嘴唇下方往前吹氣，紙竟然會往上飄起來，在家就能秒做實驗！",
+      "棒球投手投出拐彎的「曲球」也是同一個流體力學原理"
+    ],
+    "english_keywords": [
+      "Bernoulli's principle",
+      "lift force",
+      "aerodynamics"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-01",
+    "episode_title": "今日雙語精華：AI的無形之手、飛機升空的秘密與意想不到的和平守護者",
+    "moved_at_utc": "2026-12-01T06:46:35.688672+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
+  }
+]

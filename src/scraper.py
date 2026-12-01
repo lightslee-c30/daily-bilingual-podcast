@@ -1,259 +1,135 @@
-import html
+import importlib
 import logging
-import re
-import time
-from typing import Any, Dict, List
-import feedparser
-import requests
+from pathlib import Path
+from typing import Any, Dict, List, Type
+from src.collectors import COLLECTOR_REGISTRY, BaseCollector
+from src.collectors.prepared_subject_collector import move_topics_to_used
 
 logger = logging.getLogger(__name__)
 
-HEADERS = {
-    "User-Agent": "windows:daily-bilingual-podcast:v1.0.0 (by /u/daily_bilingual_pod)"
-}
 
+def resolve_collector_class(collector_type: str) -> Type[BaseCollector]:
+    """
+    依 config.yaml 中的 `type` 載入對應的資料蒐集外掛：
+    1. 優先從內建 COLLECTOR_REGISTRY 尋找 (reddit_rss / google_news / prepared_subject)
+    2. 若填入 Python 模組路徑 (例如 "src.collectors.my_custom:MyCollector")，支援動態載入自訂外掛！
+    """
+    if collector_type in COLLECTOR_REGISTRY:
+        return COLLECTOR_REGISTRY[collector_type]
 
-def clean_html(raw_html: str) -> str:
-    """移除 HTML 標籤並還原實體字元。"""
-    if not raw_html:
-        return ""
-    text = re.sub(r"<[^>]+>", " ", raw_html)
-    text = html.unescape(text)
-    return re.sub(r"\s+", " ", text).strip()
+    if ":" in collector_type:
+        mod_path, cls_name = collector_type.split(":", 1)
+        module = importlib.import_module(mod_path.strip())
+        cls = getattr(module, cls_name.strip())
+        if not issubclass(cls, BaseCollector):
+            raise TypeError(f"{collector_type} 必須繼承 BaseCollector")
+        return cls
 
-
-def fetch_top_comments(permalink_or_url: str, max_comments: int = 3) -> List[str]:
-    """抓取 Reddit 文章底下的高讚熱門留言，支援 JSON 與 RSS 雙通道。"""
-    if permalink_or_url.startswith("http"):
-        base_post_url = permalink_or_url.rstrip("/")
-    else:
-        base_post_url = f"https://www.reddit.com{permalink_or_url}".rstrip("/")
-
-    if not _REDDIT_JSON_BLOCKED:
-        url = f"{base_post_url}.json?limit=10&sort=top"
-        try:
-            resp = requests.get(url, headers=HEADERS, timeout=10)
-            if resp.status_code == 200:
-                data = resp.json()
-                if isinstance(data, list) and len(data) >= 2:
-                    children = data[1].get("data", {}).get("children", [])
-                    comments: List[str] = []
-                    for child in children:
-                        if child.get("kind") != "t1":
-                            continue
-                        c_data = child.get("data", {})
-                        body = c_data.get("body", "").strip()
-                        author = c_data.get("author", "")
-                        if (
-                            not body
-                            or body in ("[deleted]", "[removed]")
-                            or author == "AutoModerator"
-                            or c_data.get("stickied", False)
-                        ):
-                            continue
-                        if len(body) > 350:
-                            body = body[:350] + "..."
-                        comments.append(body)
-                        if len(comments) >= max_comments:
-                            break
-                    if comments:
-                        return comments
-        except Exception as e:
-            logger.debug(f"無法透過 JSON 抓取留言 ({base_post_url}): {e}")
-
-    # RSS 留言通道備援 (.rss 第一筆是主文，第二筆開始是熱門留言)
-    rss_url = f"{base_post_url}/.rss?limit={max_comments + 3}"
-    try:
-        resp = requests.get(rss_url, headers=HEADERS, timeout=10)
-        if resp.status_code != 200:
-            return []
-        feed = feedparser.parse(resp.text)
-        comments = []
-        for entry in feed.entries[1:]:
-            author = entry.get("author", "")
-            if "AutoModerator" in author:
-                continue
-            body = clean_html(entry.get("summary", "") or entry.get("content", [{}])[0].get("value", ""))
-            if not body or body in ("[deleted]", "[removed]"):
-                continue
-            if len(body) > 350:
-                body = body[:350] + "..."
-            comments.append(body)
-            if len(comments) >= max_comments:
-                break
-        return comments
-    except Exception as e:
-        logger.debug(f"無法透過 RSS 抓取留言 ({base_post_url}): {e}")
-        return []
-
-
-_REDDIT_JSON_BLOCKED = False
-
-
-def fetch_subreddit_json(subreddit: str, limit: int = 5) -> List[Dict[str, Any]]:
-    """透過 Reddit JSON API 抓取熱門文章，若失敗則回傳空陣列以便切換至 RSS 備援。"""
-    global _REDDIT_JSON_BLOCKED
-    if _REDDIT_JSON_BLOCKED:
-        return []
-    url = f"https://www.reddit.com/r/{subreddit}/top.json?t=day&limit={limit + 5}"
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=10)
-        if resp.status_code != 200:
-            logger.info(
-                f"Reddit JSON API 回傳 {resp.status_code}，自動切換為 Reddit RSS 通道抓取 r/{subreddit}..."
-            )
-            if resp.status_code in (403, 429):
-                _REDDIT_JSON_BLOCKED = True
-            return []
-        data = resp.json()
-        children = data.get("data", {}).get("children", [])
-        posts: List[Dict[str, Any]] = []
-        for child in children:
-            post = child.get("data", {})
-            if post.get("stickied") or post.get("over_18"):
-                continue
-            title = post.get("title", "").strip()
-            if not title:
-                continue
-            selftext = post.get("selftext", "").strip()
-            if len(selftext) > 600:
-                selftext = selftext[:600] + "..."
-            permalink = post.get("permalink", "")
-            score = post.get("score", 0)
-            num_comments = post.get("num_comments", 0)
-
-            posts.append(
-                {
-                    "source": f"Reddit r/{subreddit}",
-                    "title": title,
-                    "summary": selftext,
-                    "url": f"https://www.reddit.com{permalink}" if permalink else post.get("url", ""),
-                    "permalink": permalink,
-                    "score": score,
-                    "num_comments": num_comments,
-                    "top_comments": [],
-                }
-            )
-            if len(posts) >= limit:
-                break
-        return posts
-    except Exception as e:
-        logger.warning(f"抓取 Reddit JSON r/{subreddit} 發生錯誤: {e}")
-        return []
-
-
-def fetch_subreddit_rss(subreddit: str, limit: int = 5) -> List[Dict[str, Any]]:
-    """當 Reddit JSON 被阻擋時，透過 Reddit RSS 抓取每日熱門文章。"""
-    rss_url = f"https://www.reddit.com/r/{subreddit}/top/.rss?t=day&limit={limit}"
-    try:
-        resp = requests.get(rss_url, headers=HEADERS, timeout=12)
-        if resp.status_code != 200:
-            return []
-        feed = feedparser.parse(resp.text)
-        posts: List[Dict[str, Any]] = []
-        for idx, entry in enumerate(feed.entries[:limit]):
-            title = entry.get("title", "").strip()
-            if not title:
-                continue
-            summary = clean_html(entry.get("summary", ""))
-            if len(summary) > 500:
-                summary = summary[:500] + "..."
-            link = entry.get("link", "")
-            posts.append(
-                {
-                    "source": f"Reddit r/{subreddit}",
-                    "title": title,
-                    "summary": summary,
-                    "url": link,
-                    "permalink": link,
-                    "score": 1000 - idx * 50,
-                    "num_comments": 200 - idx * 10,
-                    "top_comments": [],
-                }
-            )
-        return posts
-    except Exception as e:
-        logger.warning(f"抓取 Reddit RSS r/{subreddit} 發生錯誤: {e}")
-        return []
-
-
-def fetch_rss_feed(name: str, url: str, limit: int = 5) -> List[Dict[str, Any]]:
-    """抓取一般新聞或 Hacker News RSS。"""
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=12)
-        if resp.status_code != 200:
-            return []
-        feed = feedparser.parse(resp.text)
-        items: List[Dict[str, Any]] = []
-        for entry in feed.entries[:limit]:
-            title = entry.get("title", "").strip()
-            if not title:
-                continue
-            summary = clean_html(entry.get("summary", "") or entry.get("description", ""))
-            if len(summary) > 500:
-                summary = summary[:500] + "..."
-            items.append(
-                {
-                    "source": name,
-                    "title": title,
-                    "summary": summary,
-                    "url": entry.get("link", ""),
-                    "permalink": "",
-                    "score": 500,
-                    "num_comments": 50,
-                    "top_comments": [],
-                }
-            )
-        return items
-    except Exception as e:
-        logger.warning(f"抓取 RSS {name} ({url}) 失敗: {e}")
-        return []
+    raise ValueError(
+        f"不支援的 collector 類型: '{collector_type}'。"
+        f"可用內建類型: {list(COLLECTOR_REGISTRY.keys())}，或使用 'module.path:ClassName' 動態掛載。"
+    )
 
 
 def collect_daily_topics(config: Dict[str, Any]) -> List[Dict[str, Any]]:
-    """整合設定檔中的所有 Reddit 看板與新聞 RSS，並針對最高討論度的文章抓取熱門留言。"""
+    """
+    【總調度中心】依 config.yaml 的 `sources.collectors` 依序呼叫所有啟用中的資料蒐集外掛。
+    亦完整向下相容舊版僅設定 `sources.subreddits` / `sources.rss_feeds` 的設定檔。
+    """
     sources_cfg = config.get("sources", {})
-    subreddits = sources_cfg.get("subreddits", [])
-    rss_feeds = sources_cfg.get("rss_feeds", [])
+    collectors_cfg = sources_cfg.get("collectors")
 
-    all_posts: List[Dict[str, Any]] = []
+    # 向下相容舊版設定檔格式
+    if not collectors_cfg:
+        collectors_cfg = [
+            {
+                "name": "Reddit 與國際科技新聞",
+                "type": "reddit_rss",
+                "enabled": True,
+                "pick_quota": int(config.get("script", {}).get("stories_per_episode", 3)),
+                "max_candidates": 15,
+                "subreddits": sources_cfg.get("subreddits", []),
+                "rss_feeds": sources_cfg.get("rss_feeds", []),
+            }
+        ]
 
-    for sub in subreddits:
-        sub_name = sub.get("name")
-        limit = int(sub.get("limit", 5))
-        if not sub_name:
+    all_topics: List[Dict[str, Any]] = []
+    for c_cfg in collectors_cfg:
+        if not isinstance(c_cfg, dict) or not c_cfg.get("enabled", True):
             continue
-        logger.info(f"正在抓取 Reddit r/{sub_name} 熱門討論...")
-        posts = fetch_subreddit_json(sub_name, limit=limit)
-        if not posts:
-            posts = fetch_subreddit_rss(sub_name, limit=limit)
-        all_posts.extend(posts)
-        time.sleep(0.8)
+        c_type = str(c_cfg.get("type", "")).strip()
+        c_name = c_cfg.get("name", c_type)
+        if not c_type:
+            continue
+        try:
+            collector_cls = resolve_collector_class(c_type)
+            collector = collector_cls(collector_cfg=c_cfg, global_config=config)
+            items = collector.collect()
+            all_topics.extend(items)
+        except Exception as e:
+            logger.error(f"執行資料蒐集外掛 [{c_name}] ({c_type}) 時發生錯誤: {e}")
 
-    # 依熱度 (score + 留言數權重) 排序，針對前 6 篇有 permalink 的 Reddit 文章抓取熱門留言
-    all_posts.sort(
-        key=lambda x: x.get("score", 0) + x.get("num_comments", 0) * 3,
-        reverse=True,
+    logger.info(f"所有已啟用的資料蒐集外掛執行完畢，合計彙整 {len(all_topics)} 則候選題材。")
+    return all_topics
+
+
+def finalize_used_prepared_topics(
+    candidate_topics: List[Dict[str, Any]],
+    script_data: Dict[str, Any],
+    config: Dict[str, Any],
+    episode_date: str,
+) -> int:
+    """
+    在單集製作完成後，比對 Gemini 本集實際選用了哪些「預選題庫 (prepared_subject)」題目，
+    並只將實際已製作完成的題目從預選檔移動至 `data/used_topics.json`。
+    """
+    prepared_candidates = [
+        t for t in candidate_topics if t.get("collector_type") == "prepared_subject"
+    ]
+    if not prepared_candidates:
+        return 0
+
+    used_ids_from_llm = {
+        str(tid).strip() for tid in (script_data.get("used_topic_ids") or []) if tid
+    }
+
+    # 組合整集標題、摘要與前幾句中文作為輔助比對文字（避免萬一 LLM 漏填 used_topic_ids）
+    episode_title = script_data.get("episode_title", "")
+    episode_summary = script_data.get("episode_summary", "")
+    all_zh_text = " ".join(seg.get("zh", "") for seg in script_data.get("segments", []))
+    combined_content = f"{episode_title} {episode_summary} {all_zh_text}"
+
+    matched_topics: List[Dict[str, Any]] = []
+    for cand in prepared_candidates:
+        tid = str(cand.get("topic_id") or "").strip()
+        title = str(cand.get("title") or "").strip()
+        if tid and tid in used_ids_from_llm:
+            matched_topics.append(cand)
+            continue
+
+        # 備援文字匹配：若標題核心關鍵詞（去掉問號冒號取前 6 字）出現在本集講稿中
+        core_prefix = title.split("：")[0].split("？")[0].strip()
+        if len(core_prefix) >= 4 and core_prefix[:6] in combined_content:
+            matched_topics.append(cand)
+
+    if not matched_topics:
+        logger.info("本集未選用預選題庫中的題目，維持原預選題庫不變。")
+        return 0
+
+    project_root = Path(__file__).resolve().parent.parent
+    used_file_str = "data/used_topics.json"
+    for c_cfg in config.get("sources", {}).get("collectors", []) or []:
+        if c_cfg.get("type") == "prepared_subject" and c_cfg.get("used_topics_file"):
+            used_file_str = c_cfg["used_topics_file"]
+            break
+
+    used_file = Path(used_file_str)
+    if not used_file.is_absolute():
+        used_file = project_root / used_file
+
+    return move_topics_to_used(
+        used_topics=matched_topics,
+        used_topics_file=used_file,
+        episode_date=episode_date,
+        episode_title=episode_title,
     )
-
-    comment_fetched = 0
-    if not _REDDIT_JSON_BLOCKED:
-        for post in all_posts:
-            permalink = post.get("permalink")
-            if permalink and comment_fetched < 6:
-                post["top_comments"] = fetch_top_comments(permalink, max_comments=3)
-                comment_fetched += 1
-                time.sleep(0.5)
-
-    # 同時抓取設定的 RSS 新聞做為補充或備援
-    for rss in rss_feeds:
-        name = rss.get("name", "News RSS")
-        url = rss.get("url", "")
-        if not url:
-            continue
-        logger.info(f"正在抓取新聞來源: {name}...")
-        items = fetch_rss_feed(name, url, limit=5)
-        all_posts.extend(items)
-
-    logger.info(f"共蒐集到 {len(all_posts)} 則熱門文章與新聞。")
-    return all_posts

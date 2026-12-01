@@ -4,12 +4,12 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Reddit &amp; News 每日五分鐘雙語精華</title>
-    <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
-    <atom:link href="https://lightslee-c30.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</description>
-    <itunes:subtitle>每天5分鐘，雙主持人一搭一唱，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆</itunes:subtitle>
-    <itunes:summary>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</itunes:summary>
+    <title>Reddit &amp; News 每日雙語知識精華</title>
+    <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
+    <atom:link href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>透過模組化多來源採集器自動蒐集 Reddit 熱門討論、Google News 台灣趣味話題與台灣國小教科書深度知識庫，由男主講人李子 (Lee) 結構化說書搭配女搭檔小蜜 (Mia) 活潑頑皮吐槽，以「一句中文、一句英文」帶你輕鬆長知識兼練英文聽力！</description>
+    <itunes:subtitle>雙主持人李子 &amp; 小蜜一搭一唱，每個主題深入聊滿 2 分鐘，一句中文、一句英文聽全球趣聞、台灣熱議與國小課本神回顧</itunes:subtitle>
+    <itunes:summary>透過模組化多來源採集器自動蒐集 Reddit 熱門討論、Google News 台灣趣味話題與台灣國小教科書深度知識庫，由男主講人李子 (Lee) 結構化說書搭配女搭檔小蜜 (Mia) 活潑頑皮吐槽，以「一句中文、一句英文」帶你輕鬆長知識兼練英文聽力！</itunes:summary>
     <language>zh-TW</language>
     <itunes:author>Daily Bilingual Podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -18,58 +18,64 @@
       <itunes:name>Daily Bilingual Podcast</itunes:name>
       <itunes:email>lightslee@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg"/>
+    <itunes:image href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg"/>
     <image>
-      <url>https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg</url>
-      <title>Reddit &amp; News 每日五分鐘雙語精華</title>
-      <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
+      <url>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg</url>
+      <title>Reddit &amp; News 每日雙語知識精華</title>
+      <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
     </image>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
-    <lastBuildDate>Tue, 01 Dec 2026 05:17:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:46:35 +0000</lastBuildDate>
     <item>
-      <title>今日雙語精華：NVIDIA 5090、實體媒體回歸與群眾智慧AI</title>
-      <itunes:title>今日雙語精華：NVIDIA 5090、實體媒體回歸與群眾智慧AI</itunes:title>
-      <description>本集收錄：1. NVIDIA 5090 晶片電晶體數量超越歷史，一窺科技飛速進展。2. 百思買重啟實體媒體銷售，懷舊潮與市場新商機。3. 群眾協作式AI「CrowdGPT」，探索人工智慧的未來進化。</description>
-      <itunes:summary>本集收錄：1. NVIDIA 5090 晶片電晶體數量超越歷史，一窺科技飛速進展。2. 百思買重啟實體媒體銷售，懷舊潮與市場新商機。3. 群眾協作式AI「CrowdGPT」，探索人工智慧的未來進化。</itunes:summary>
-      <content:encoded><![CDATA[<p>本集收錄：1. NVIDIA 5090 晶片電晶體數量超越歷史，一窺科技飛速進展。2. 百思買重啟實體媒體銷售，懷舊潮與市場新商機。3. 群眾協作式AI「CrowdGPT」，探索人工智慧的未來進化。</p>
+      <title>今日雙語精華：AI的無形之手、飛機升空的秘密與意想不到的和平守護者</title>
+      <itunes:title>今日雙語精華：AI的無形之手、飛機升空的秘密與意想不到的和平守護者</itunes:title>
+      <description>本集收錄：1. 為什麼連牙膏、衛生紙的價格都受AI交易驅動？深入解析AI如何滲入各行業，成為無形市場推手。2. 超乎想像！以色列退役將軍竟在西岸保護巴勒斯坦人採收橄欖，這份「反常」的和平行動背後有什麼深層意義？3. 重溫國小課本！數百噸重的飛機如何違反重力飛上天？白努利定律與機翼的魔法大解密。讓李子與小蜜帶你深度探索這些有趣又知識滿載的話題！</description>
+      <itunes:summary>本集收錄：1. 為什麼連牙膏、衛生紙的價格都受AI交易驅動？深入解析AI如何滲入各行業，成為無形市場推手。2. 超乎想像！以色列退役將軍竟在西岸保護巴勒斯坦人採收橄欖，這份「反常」的和平行動背後有什麼深層意義？3. 重溫國小課本！數百噸重的飛機如何違反重力飛上天？白努利定律與機翼的魔法大解密。讓李子與小蜜帶你深度探索這些有趣又知識滿載的話題！</itunes:summary>
+      <content:encoded><![CDATA[<p>本集收錄：1. 為什麼連牙膏、衛生紙的價格都受AI交易驅動？深入解析AI如何滲入各行業，成為無形市場推手。2. 超乎想像！以色列退役將軍竟在西岸保護巴勒斯坦人採收橄欖，這份「反常」的和平行動背後有什麼深層意義？3. 重溫國小課本！數百噸重的飛機如何違反重力飛上天？白努利定律與機翼的魔法大解密。讓李子與小蜜帶你深度探索這些有趣又知識滿載的話題！</p>
 <h3>今日話題來源 (Sources)</h3><ul>
-<li><a href="https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/">Best Buy will officially sell physical media in stores again</a></li>
-<li><a href="https://www.crowdgpt.net/">CrowdGPT – A Collaboratively Trained AI</a></li>
-<li><a href="https://piyh.github.io/transistor-history-vs-flagship-devices/">A 5090 has more transistors than existed on the planet in 1972</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMiswJBVV95cUxOdXk5OW43Tld4dGdMNllWQTdxMHI5bGppc1ZrZDBVbGd6N09OcVItVHhubVp5RHZ1Vkt4anp5eUo4dHhTekE1NWRBMFROSnl1RWpZeUkwNU9lT2NmdWFwbHJCcEdVdnhXRTN4RnNiX3hhWUtWNFJWYWlBUnR6RWttNTZDU1RwOE1UVklBd1ZENDBobXR4S18xVVF2aTdYT0NHZXUxNUo5a1VmdnprOXMxb2FxUzBhM3YxajB4XzV5N0tSYmN1eEwzcW5MNGxxWHc1Z3NaX1hvOVM1czFzeWktQ2FWU1YyTFhHd3hsMDA3TWFsUFdLaUR2aG9DSm5JaHdmSkdDeUFmYVppSkR6anJWMFducVI3VXJ4Zk94Q2xjQjJicjJ5WEhEN2M0TUg4Y19MaV9N?oc=5">金融熱議》AI真的已滲入各行業！黃金、債券、牙膏、衛生紙，全受AI交易驅動</a></li>
+<li><a href="https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&amp;at_campaign=rss">The retired Israeli generals protecting Palestinians from West Bank settler attacks</a></li>
+<li>為什麼飛機那麼重卻能飛上天？白努利定律與機翼的魔法</li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1. [李子 (Lee)] </strong>大家好，歡迎回到每日五分鐘雙語精華，今天第一則新聞的數據絕對會讓你大吃一驚。<br/><em>Hello everyone, welcome back to our daily bilingual highlights. Today&#x27;s first news piece has a number that will absolutely astound you.</em></p>
-<p><strong>2. [小蜜 (Mia)] </strong>哇!!!! 你每次這麼說，不是有人發財就是有人倒楣啦！<br/><em>Wow! Whenever you say that, someone&#x27;s either getting rich or getting unlucky!</em></p>
-<p><strong>3. [李子 (Lee)] </strong>哈哈，這次是關於科技飛速發展的好消息，你知道嗎？最新 NVIDIA 5090 顯示卡的電晶體數量，已經超越了 1972 年地球上所有電晶體的總和。<br/><em>This time, it&#x27;s great news about rapid technological advancement. Did you know the latest NVIDIA 5090 graphics card has more transistors than all transistors on Earth combined in 1972?</em></p>
-<p><strong>4. [李子 (Lee)] </strong>這簡直是難以想像的成長速度，在短短五十多年間，我們就從幾千個電晶體進化到單一晶片上數千億個。<br/><em>This is an almost unimaginable growth rate. In just over fifty years, we&#x27;ve evolved from a few thousand transistors to hundreds of billions on a single chip.</em></p>
-<p><strong>5. [李子 (Lee)] </strong>想像一下，這不只是數字上的增加，而是代表著運算能力的幾何級數提升，讓 AI、模擬和複雜科學研究的進程大大加速。<br/><em>Imagine, this isn&#x27;t just a numerical increase; it represents a geometric leap in computational power, significantly accelerating AI, simulations, and complex scientific research.</em></p>
-<p><strong>6. [小蜜 (Mia)] </strong>咦？！坐著不動的晶片...果然最貴喽？<br/><em>Huh? A chip that just sits still... is indeed the most expensive, right?</em></p>
-<p><strong>7. [李子 (Lee)] </strong>咳咳，這總結得太狠了。不過，這背後確實是著名的「摩爾定律」在推動，它預測積體電路上可容納的電晶體數量，大約每兩年就會翻一倍。<br/><em>That&#x27;s a brutal summary. However, it is indeed driven by the famous &quot;Moore&#x27;s Law,&quot; which predicts that the number of transistors on an integrated circuit doubles approximately every two years.</em></p>
-<p><strong>8. [李子 (Lee)] </strong>這種指數級的成長，就像你每天的薪水都翻倍一樣，很快就會達到一個天文數字，徹底改變我們的生活與工作方式。<br/><em>This exponential growth, like your salary doubling every day, quickly reaches astronomical figures, completely transforming how we live and work.</em></p>
-<p><strong>9. [李子 (Lee)] </strong>不過，科技的進步有時也會帶來一些意想不到的「復古」趨勢，就像第二則新聞要講的。<br/><em>However, technological progress sometimes brings unexpected &quot;retro&quot; trends, as we&#x27;ll discuss in our second piece of news.</em></p>
-<p><strong>10. [李子 (Lee)] </strong>電子產品零售巨頭百思買，最近宣佈將重新在實體店面銷售實體電影和音樂光碟，這在串流媒體稱霸的時代，是不是有點反常識？<br/><em>Electronics retail giant Best Buy recently announced it will resume selling physical movie and music discs in stores. In an era dominated by streaming, doesn&#x27;t this seem counterintuitive?</em></p>
-<p><strong>11. [李子 (Lee)] </strong>其實這反應了幾個有趣的現象：首先，收藏家對實體媒體的熱情從未消退；其次，在數位內容版權變動頻繁的時代，實體擁有權提供了一種「安心感」。<br/><em>This actually reflects a few interesting phenomena: first, collectors&#x27; passion for physical media has never faded; second, in an era of frequent digital content rights changes, physical ownership offers a sense of security.</em></p>
-<p><strong>12. [李子 (Lee)] </strong>很多人喜歡實體專輯的封面設計、歌詞本，甚至黑膠唱片的音質。這種收藏的樂趣和儀式感，是純粹的數位串流很難取代的。<br/><em>Many people appreciate the cover art, lyric booklets of physical albums, and even the sound quality of vinyl records. This joy of collecting and sense of ritual are hard for pure digital streaming to replace.</em></p>
-<p><strong>13. [小蜜 (Mia)] </strong>吼...現在連找藉口都省了噢！不就是想多賺我的錢嗎！<br/><em>Ugh... now they don&#x27;t even bother making excuses! Isn&#x27;t it just to get more of my money?!</em></p>
-<p><strong>14. [李子 (Lee)] </strong>呵呵，小蜜你這總結得太直接了。但這也讓百思買看到了新的商機，瞄準那些追求高品質影音體驗和收藏價值的特定客群。<br/><em>Mia, your summary is quite blunt. But this also shows Best Buy new business opportunities, targeting specific customers who seek high-quality audio-visual experiences and collection value.</em></p>
-<p><strong>15. [李子 (Lee)] </strong>從曾經的淘汰者，實體媒體現在被賦予了新的意義，成為一種對抗數位時代短暫性的「永恆」象徵。<br/><em>From once being phased out, physical media is now imbued with new meaning, becoming a symbol of &quot;permanence&quot; against the transience of the digital age.</em></p>
-<p><strong>16. [李子 (Lee)] </strong>從過去的物理世界，我們再回到現在最熱門的「數位協作」話題，尤其是人工智慧領域。<br/><em>From the physical world of the past, let&#x27;s return to the hottest topic of &quot;digital collaboration&quot; today, especially in the field of artificial intelligence.</em></p>
-<p><strong>17. [李子 (Lee)] </strong>第三則新聞要介紹一個名為「CrowdGPT」的新專案，它是一個由群眾協作訓練出來的 AI。<br/><em>Our third news item introduces a new project called &quot;CrowdGPT,&quot; which is an AI trained through crowd collaboration.</em></p>
-<p><strong>18. [李子 (Lee)] </strong>CrowdGPT 的核心概念就是利用這種「群眾智慧」來加速 AI 的發展，讓 AI 不再只掌握在少數科技巨頭手中。<br/><em>CrowdGPT&#x27;s core concept is to leverage this &quot;wisdom of the crowd&quot; to accelerate AI development, ensuring AI is no longer solely controlled by a few tech giants.</em></p>
-<p><strong>19. [李子 (Lee)] </strong>想像一下，如果全球數百萬人都能貢獻自己的知識和經驗來訓練一個 AI 模型，那這個 AI 會有多聰明？它將會更全面、更符合大眾需求。<br/><em>Imagine how smart an AI model would be if millions of people worldwide could contribute their knowledge and experience to train it. It would be more comprehensive and better meet public needs.</em></p>
-<p><strong>20. [小蜜 (Mia)] </strong>呃....就是說...讓大家免費幫 AI 打工喽？<br/><em>Uh... meaning... letting everyone work for free for AI?</em></p>
-<p><strong>21. [李子 (Lee)] </strong>呵呵，小蜜你這總結得太直接了。不過，它確實提出了一種新的可能性，讓更多人參與到 AI 的創造和監督中。<br/><em>Mia, your summary is quite blunt. However, it does present a new possibility, allowing more people to participate in the creation and oversight of AI.</em></p>
-<p><strong>22. [李子 (Lee)] </strong>這種模式雖然面臨資料品質、協作管理等挑戰，但其開放性和民主化的潛力，對 AI 的未來發展意義重大。<br/><em>While this model faces challenges like data quality and collaboration management, its potential for openness and democratization is highly significant for the future development of AI.</em></p>
-<p><strong>23. [小蜜 (Mia)] </strong>哼哼，所以結論就是...大家只為錢幫 AI 打工喽？<br/><em>Hmph, so the conclusion is... people only work for AI for money, right?</em></p>
-<p><strong>24. [李子 (Lee)] </strong>呃…咳咳，這倒是個有趣的「利己主義」觀察。但 CrowdGPT 更強調的是集體智慧的力量，以及打破少數壟斷的願景。<br/><em>That&#x27;s an interesting &quot;self-serving&quot; observation. But CrowdGPT emphasizes the power of collective intelligence and the vision of breaking minority monopolies.</em></p>
-<p><strong>25. [李子 (Lee)] </strong>從晶片效能的飛躍、實體媒體的復興，到群眾協作 AI 的崛起，今天的世界真是充滿了各種有趣的反差和創新。<br/><em>From the leap in chip performance and the resurgence of physical media to the rise of crowd-sourced AI, today&#x27;s world is truly full of interesting contrasts and innovations.</em></p>
-<p><strong>26. [李子 (Lee)] </strong>謝謝大家收聽今天的每日雙語精華，我們明天同一時間再見！<br/><em>Thank you for tuning into today&#x27;s daily bilingual highlights. We&#x27;ll see you tomorrow at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-01.mp3" length="3250648" type="audio/mpeg"/>
+<p><strong>1. [李子 (Lee)] </strong>大家好，我是李子，歡迎回到我和小蜜的每日雙語知識精華，今天我們有三個超精彩的主題要深入聊。<br/><em>Hello everyone, I&#x27;m Lee, welcome back to my daily bilingual podcast with Mia; today we have three fascinating topics to dive deep into.</em></p>
+<p><strong>2. [小蜜 (Mia)] </strong>哇...聽起來今天又有好多八卦跟冷知識噢！<br/><em>Wow... sounds like we have plenty of juicy stories and fun facts today!</em></p>
+<p><strong>3. [李子 (Lee)] </strong>沒錯，首先來看看你可能沒想過的事：AI已經不只影響科技巨頭，連黃金、債券，甚至你每天用的牙膏和衛生紙價格，背後都受到AI交易驅動！<br/><em>Exactly, first, let&#x27;s look at something you might not have considered: AI is no longer just affecting tech giants; even the prices of gold, bonds, and the toothpaste and toilet paper you use daily are driven by AI trading!</em></p>
+<p><strong>4. [李子 (Lee)] </strong>這可不是科幻情節，而是2026年金融市場的真實日常，AI的觸角已經深入到我們生活的每個角落。<br/><em>This isn&#x27;t science fiction; it&#x27;s the real daily life of financial markets in 2026, where AI&#x27;s reach has extended into every corner of our lives.</em></p>
+<p><strong>5. [李子 (Lee)] </strong>這背後有兩大關鍵。第一個是「演算法交易」：AI能以人類無法比擬的速度，分析海量數據，從新聞、社群媒體到經濟指標，預測市場走勢並執行交易。<br/><em>There are two key factors behind this. The first is &#x27;algorithmic trading&#x27;: AI can analyze vast amounts of data, from news and social media to economic indicators, at speeds humans can&#x27;t match, predicting market trends and executing trades.</em></p>
+<p><strong>6. [李子 (Lee)] </strong>第二個關鍵是「供應鏈優化與需求預測」：AI精準預測消費行為，影響著日常商品的生產量和定價，就像一隻無形卻超級聰明的手，悄悄左右著你的荷包。<br/><em>The second key is &#x27;supply chain optimization and demand forecasting&#x27;: AI accurately predicts consumer behavior, influencing the production volume and pricing of everyday goods, acting like an invisible yet super-intelligent hand subtly affecting your wallet.</em></p>
+<p><strong>7. [小蜜 (Mia)] </strong>哇...所以以後連上廁所都要AI批准嗎？天啊！<br/><em>Wow... so even going to the bathroom will need AI approval now? Oh my god!</em></p>
+<p><strong>8. [李子 (Lee)] </strong>呵呵，倒沒那麼誇張，但你買的每一捲衛生紙，背後都可能有AI的影子在決定它的價格和供應鏈。<br/><em>Hehe, it&#x27;s not that exaggerated, but every roll of toilet paper you buy might have AI&#x27;s shadow behind it, determining its price and supply chain.</em></p>
+<p><strong>9. [小蜜 (Mia)] </strong>欸...那AI會自己炒股嗎？老闆是不是應該先裁掉AI啊？<br/><em>Wait... can AI trade stocks itself? Shouldn&#x27;t bosses fire AI first?</em></p>
+<p><strong>10. [李子 (Lee)] </strong>呃…咳咳，這總結得太狠了，但AI確實是個雙面刃，它提高效率但也帶來新的挑戰，例如「演算法透明度」就日益重要。<br/><em>Uh... cough, that&#x27;s a harsh summary, but AI is indeed a double-edged sword; it boosts efficiency but also brings new challenges, such as &#x27;algorithmic transparency&#x27; becoming increasingly important.</em></p>
+<p><strong>11. [李子 (Lee)] </strong>這也讓我們意識到，在「AI驅動經濟」時代，理解這些無形的力量，是我們每個人的必修課。<br/><em>This also makes us realize that in the era of an &#x27;AI-driven economy&#x27;, understanding these invisible forces is a mandatory lesson for all of us.</em></p>
+<p><strong>12. [李子 (Lee)] </strong>接著這個新聞更讓人驚訝：一群以色列退役將軍竟然在西岸保護巴勒斯坦人免受屯墾者襲擊，特別是在橄欖收穫期間。<br/><em>Next, this news is even more surprising: a group of retired Israeli generals are actually protecting Palestinians from settler attacks in the West Bank, especially during the olive harvest.</em></p>
+<p><strong>13. [李子 (Lee)] </strong>這聽起來非常反常，因為他們過去曾是軍事對手，現在卻成了意想不到的和平守護者，這是怎麼回事？<br/><em>This sounds very counterintuitive, as they were once military adversaries, but now they&#x27;ve become unexpected guardians of peace. What&#x27;s going on?</em></p>
+<p><strong>14. [李子 (Lee)] </strong>這份不尋常的結盟，背後有兩個關鍵因素。首先是「道德信念與共同人性」，這些將軍在戰場上見證過衝突的殘酷，深知無辜平民所受的苦難。<br/><em>Behind this unusual alliance are two key factors. First is &#x27;moral conviction and shared humanity&#x27;; these generals have witnessed the brutality of conflict on the battlefield and deeply understand the suffering of innocent civilians.</em></p>
+<p><strong>15. [李子 (Lee)] </strong>他們認為，維護人權和正義，是超越政治和國界的普世價值，不能坐視暴力行為。<br/><em>They believe that upholding human rights and justice are universal values transcending politics and borders, and they cannot stand by idly while violence occurs.</em></p>
+<p><strong>16. [李子 (Lee)] </strong>第二個是「長遠安全觀」：他們從軍事戰略角度理解，屯墾者暴力行為不僅無法帶來安全，反而會加劇地區不穩定，製造更多仇恨。<br/><em>Second is a &#x27;long-term security perspective&#x27;: from a military strategy viewpoint, they understand that settler violence not only fails to bring security but exacerbates regional instability, generating more hatred.</em></p>
+<p><strong>17. [李子 (Lee)] </strong>因此，保護巴勒斯坦人，其實也是在為以色列爭取長期的和平與穩定。<br/><em>Therefore, protecting Palestinians is also, in essence, working towards long-term peace and stability for Israel.</em></p>
+<p><strong>18. [小蜜 (Mia)] </strong>哇!!!! 以為是敵人，結果變保鑣？這反差好大噢！<br/><em>Wow! Thought they were enemies, turns out they&#x27;re bodyguards? What a huge contrast!</em></p>
+<p><strong>19. [李子 (Lee)] </strong>咳咳，沒錯，這份勇氣和轉變，展現了即使在最複雜的衝突中，人性中的「道德指南」依然能引導人們做出正確的選擇。<br/><em>Ahem, exactly, this courage and transformation demonstrate that even in the most complex conflicts, the &#x27;moral compass&#x27; within humanity can still guide people to make the right choices.</em></p>
+<p><strong>20. [小蜜 (Mia)] </strong>呃....那他們以前不就白打了嗎？<br/><em>Uh... so all their previous fighting was for nothing?</em></p>
+<p><strong>21. [李子 (Lee)] </strong>哈哈，這不是白打，而是更深層次的體悟，他們透過親身經歷，理解到真正的安全來自於公正與和平，而非一味對抗。<br/><em>Haha, it&#x27;s not for nothing, but a deeper realization; through their personal experiences, they&#x27;ve understood that true security comes from justice and peace, not endless confrontation.</em></p>
+<p><strong>22. [李子 (Lee)] </strong>他們的行動證明了，即使是最「非傳統的盟友」，也能為和平帶來希望。<br/><em>Their actions prove that even the most &#x27;unconventional allies&#x27; can bring hope for peace.</em></p>
+<p><strong>23. [李子 (Lee)] </strong>最後，讓我們重溫一下國小課本，一個看似簡單卻充滿智慧的問題：為什麼數百噸重的飛機，卻能輕盈地飛上天？<br/><em>Finally, let&#x27;s revisit an elementary school textbook, a seemingly simple yet insightful question: why can hundreds of tons of aircraft soar into the sky so effortlessly?</em></p>
+<p><strong>24. [李子 (Lee)] </strong>這背後可不是魔法，而是精妙的物理原理在運作。<br/><em>It&#x27;s not magic, but sophisticated physics principles at work.</em></p>
+<p><strong>25. [李子 (Lee)] </strong>關鍵有兩點。首先是「機翼的特殊形狀」，也就是所謂的「翼型」：機翼上方是彎曲的，下方則相對平坦。<br/><em>There are two key points. First is the &#x27;special shape of the wing&#x27;, also known as an &#x27;airfoil&#x27;: the top surface of the wing is curved, while the bottom is relatively flat.</em></p>
+<p><strong>26. [李子 (Lee)] </strong>第二，也是最核心的原理，就是「白努利定律」：當空氣流過這個特殊形狀的機翼時，流過上方的空氣速度會比下方快，導致上方壓力較低、下方壓力較高。<br/><em>Second, and the most crucial principle, is &#x27;Bernoulli&#x27;s principle&#x27;: when air flows over this specially shaped wing, the air above moves faster than below, resulting in lower pressure above and higher pressure below.</em></p>
+<p><strong>27. [李子 (Lee)] </strong>這個上下壓力差，就產生了巨大的向上力量，我們稱之為「升力」，把整架飛機穩穩地托上天空。<br/><em>This pressure difference between top and bottom creates a huge upward force, which we call &#x27;lift&#x27;, steadily carrying the entire aircraft into the sky.</em></p>
+<p><strong>28. [小蜜 (Mia)] </strong>哇!!!! 聽起來好複雜，我只知道飛機餐很難吃。<br/><em>Wow! Sounds so complicated, I just know airplane food is bad.</em></p>
+<p><strong>29. [李子 (Lee)] </strong>哈哈，的確，但這個原理其實很生活化，你回家拿張白紙放在嘴唇下方往前吹氣，紙竟然會往上飄起來，在家就能秒做實驗！<br/><em>Haha, indeed, but this principle is actually very relatable; try blowing on a piece of white paper held below your lips, and the paper will float upwards—you can do this experiment at home instantly!</em></p>
+<p><strong>30. [小蜜 (Mia)] </strong>咦？所以說...我吹氣就可以飛起來嗎？那我減肥幹嘛？<br/><em>Huh? So... I can fly by blowing air? Why bother losing weight then?</em></p>
+<p><strong>31. [李子 (Lee)] </strong>咳咳，呃…你的體重可能需要很多很多的紙跟風速，不過棒球投手投出拐彎的「曲球」，也是同樣的「流體力學」原理喔！<br/><em>Ahem, uh... your weight might require a lot of paper and wind speed, but a baseball pitcher throwing a &#x27;curveball&#x27; also relies on the same &#x27;fluid dynamics&#x27; principle!</em></p>
+<p><strong>32. [李子 (Lee)] </strong>這就是「空氣動力學」的魔法，讓飛機的「升力」克服重力，帶我們遨遊天際。<br/><em>This is the magic of &#x27;aerodynamics&#x27;, allowing the aircraft&#x27;s &#x27;lift force&#x27; to overcome gravity and take us soaring through the skies.</em></p>]]></content:encoded>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-12-01.mp3" length="3893728" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 05:17:02 +0000</pubDate>
-      <itunes:duration>09:02</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 06:46:35 +0000</pubDate>
+      <itunes:duration>10:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -99,7 +105,7 @@
 <p><strong>14. [李子 (Lee)] </strong>更神奇的是，章魚有三分之二的神經元都不在腦袋裡，而是分布在八條觸手上，所以每條觸手都能獨立思考跟做決定。<br/><em>Even crazier, two-thirds of an octopus&#x27;s neurons are in its eight arms rather than its brain, so each arm can make decisions independently.</em></p>
 <p><strong>15. [小蜜 (Mia)] </strong>哇!!!!我也希望有章魚員工。<br/><em>Wow! I wish I had octopus employees too!</em></p>
 <p><strong>16. [李子 (Lee)] </strong>哈哈，你這老闆當得太稱職了，以上就是今天我和小蜜的五分鐘雙語精華，感謝大家收聽，我們明天見！<br/><em>You would make quite a boss; that wraps up today&#x27;s five-minute bilingual highlights with Mia, thanks for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 07:34:23 +0000</pubDate>
       <itunes:duration>04:36</itunes:duration>
@@ -148,7 +154,7 @@
 <p><strong>28. </strong>今天我們聊了舊金山機場的迷你模型、Gmail 的功能變革，以及 Google 在比利時遇到的環保挑戰。<br/><em>Today we discussed the tiny San Francisco Airport model, Gmail&#x27;s feature changes, and Google&#x27;s environmental challenges in Belgium.</em></p>
 <p><strong>29. </strong>希望這些話題讓你對今天發生的事情有更多了解與思考。<br/><em>We hope these topics have given you more insight and thoughts on today&#x27;s events.</em></p>
 <p><strong>30. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 03:42:43 +0000</pubDate>
       <itunes:duration>07:34</itunes:duration>
@@ -199,7 +205,7 @@
 <p><strong>30. </strong>我們希望這種對媒體的打壓能早日停止，讓不同的聲音都能被聽見。<br/><em>We hope this suppression of media ends soon, allowing diverse voices to be heard.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual highlights.</em></p>
 <p><strong>32. </strong>感謝收聽，別忘了訂閱我們的頻道，我們下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 04:44:09 +0000</pubDate>
       <itunes:duration>07:53</itunes:duration>
@@ -250,7 +256,7 @@
 <p><strong>30. </strong>期待後續發展，看這場政治大戲如何收場。<br/><em>We look forward to further developments, to see how this political drama concludes.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual daily digest.</em></p>
 <p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們下次節目再見囉！<br/><em>Thank you for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll catch you next time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 04:52:13 +0000</pubDate>
       <itunes:duration>07:02</itunes:duration>
@@ -299,7 +305,7 @@
 <p><strong>28. </strong>從科技巨頭的政治糾葛，到移民的艱辛旅程，再到離譜的政治綽號。<br/><em>From tech giants&#x27; political entanglements to immigrants&#x27; tough journeys, and absurd political nicknames.</em></p>
 <p><strong>29. </strong>希望這些精彩的故事，讓你的世界觀又多了一點點不一樣的色彩。<br/><em>I hope these exciting stories have added a little different color to your worldview.</em></p>
 <p><strong>30. </strong>別忘了訂閱我們的頻道，下週同一時間，我們空中再見！<br/><em>Don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 05:24:27 +0000</pubDate>
       <itunes:duration>06:45</itunes:duration>
@@ -350,7 +356,7 @@
 <p><strong>30. </strong>願和平早日降臨，也願所有受苦的人們都能得到安寧。<br/><em>May peace come soon, and may all who suffer find solace.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that concludes today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
 <p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們明天同一時間空中再會囉！<br/><em>Thank you for listening, remember to subscribe to our channel, and we&#x27;ll meet again tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 03:41:35 +0000</pubDate>
       <itunes:duration>07:44</itunes:duration>
@@ -401,7 +407,7 @@
 <p><strong>30. </strong>只能說，期待歸期待，但現實總是殘酷的，希望這次能有個好結果。<br/><em>All we can say is, hope is one thing, but reality is often harsh; let&#x27;s hope for a good outcome this time.</em></p>
 <p><strong>31. </strong>好的，今天的《每日五分鐘雙語精華》到這邊告一段落，感謝收聽。<br/><em>Alright, that brings us to the end of today&#x27;s &quot;Five-Minute Bilingual Bites.&quot; Thanks for tuning in!</em></p>
 <p><strong>32. </strong>別忘了訂閱頻道，下週同一時間，我們再用最有趣的方式，帶你掌握全球脈動！<br/><em>Don&#x27;t forget to subscribe to our channel! Next week, same time, we&#x27;ll bring you global updates in the most entertaining way!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 04:02:17 +0000</pubDate>
       <itunes:duration>08:14</itunes:duration>
@@ -446,7 +452,7 @@
 <p><strong>24. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新知識。<br/><em>That concludes today&#x27;s show. I hope you enjoyed it and learned something new.</em></p>
 <p><strong>25. </strong>別忘了訂閱我們的頻道，才不會錯過每天的雙語精華！<br/><em>Don&#x27;t forget to subscribe to our channel so you won&#x27;t miss our daily bilingual highlights!</em></p>
 <p><strong>26. </strong>我是你們的主持人，我們明天同一時間空中再會囉！<br/><em>I&#x27;m your host, and we&#x27;ll meet again on air at the same time tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:06:27 +0000</pubDate>
       <itunes:duration>06:05</itunes:duration>
@@ -494,7 +500,7 @@
 <p><strong>27. </strong>感謝收聽今天的『耳邊風雙語頻道』，希望大家喜歡今天的內容。<br/><em>Thanks for tuning into today&#x27;s &#x27;Earbud Breeze Bilingual Channel.&#x27; Hope you enjoyed today&#x27;s content.</em></p>
 <p><strong>28. </strong>別忘了訂閱我們的頻道，並且分享給你身邊的朋友喔！<br/><em>Don&#x27;t forget to subscribe to our channel and share it with your friends!</em></p>
 <p><strong>29. </strong>我們下週同一時間再見，祝你有美好的一天！<br/><em>We&#x27;ll see you next week at the same time. Have a wonderful day!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 04:11:21 +0000</pubDate>
       <itunes:duration>06:46</itunes:duration>
@@ -519,7 +525,7 @@
 <p><strong>6. </strong>接著在科技看板上，大家正熱烈討論人工智慧語音技術的最新進展。<br/><em>Next on the technology board, people are actively discussing the latest breakthroughs in artificial intelligence voice synthesis.</em></p>
 <p><strong>7. </strong>現在我們只需要簡單的腳本，就能每天自動把全球趣聞轉換成雙語廣播節目。<br/><em>Now with just a simple script, we can automatically turn global stories into a daily bilingual podcast.</em></p>
 <p><strong>8. </strong>以上就是今天的示範內容，感謝你的收聽，我們明天見！<br/><em>That wraps up today&#x27;s demo episode, thank you for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 01:35:16 +0000</pubDate>
       <itunes:duration>01:50</itunes:duration>
@@ -567,7 +573,7 @@
 <p><strong>27. </strong>保護好自己的數位資產，才不會落入詐騙集團的陷阱喔。<br/><em>Protect your digital assets to avoid falling into scammers&#x27; traps.</em></p>
 <p><strong>28. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新東西。<br/><em>That&#x27;s all for today&#x27;s episode; I hope you enjoyed it and learned something new.</em></p>
 <p><strong>29. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and see you next week!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
+      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 05:13:36 +0000</pubDate>
       <itunes:duration>07:53</itunes:duration>

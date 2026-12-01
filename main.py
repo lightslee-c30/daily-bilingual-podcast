@@ -10,7 +10,7 @@ import yaml
 
 from src.audio_generator import generate_episode_audio
 from src.feed_generator import update_feed_and_website
-from src.scraper import collect_daily_topics
+from src.scraper import collect_daily_topics, finalize_used_prepared_topics
 from src.script_generator import generate_bilingual_script
 
 
@@ -107,6 +107,7 @@ def main() -> int:
         "date": date_str,
         "episode_title": script_data.get("episode_title", f"Daily Bilingual ({date_str})"),
         "episode_summary": script_data.get("episode_summary", ""),
+        "used_topic_ids": script_data.get("used_topic_ids", []),
         "selected_links": script_data.get("selected_links", []),
         "segments": script_data.get("segments", []),
         "mp3_filename": mp3_filename,
@@ -118,6 +119,17 @@ def main() -> int:
         json.dumps(episode_record, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+
+    # Step 4.5: 將本集已製作完成的「預選知識庫」題目正式移動至 data/used_topics.json
+    if not args.demo and topics:
+        moved = finalize_used_prepared_topics(
+            candidate_topics=topics,
+            script_data=script_data,
+            config=config,
+            episode_date=date_str,
+        )
+        if moved > 0:
+            logger.info(f"已完成預選題庫狀態同步：移動 {moved} 題至 data/used_topics.json。")
 
     # Step 5: 更新 Podcast RSS Feed (docs/feed.xml) 與首頁 (docs/index.html)
     feed_path = update_feed_and_website(docs_dir=docs_dir, config=config)

@@ -3,9 +3,9 @@
 # ==========================================
 
 podcast:
-  title: "Reddit & News 每日五分鐘雙語精華"
-  subtitle: "每天5分鐘，雙主持人一搭一唱，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆"
-  description: "自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！"
+  title: "Reddit & News 每日雙語知識精華"
+  subtitle: "雙主持人李子 & 小蜜一搭一唱，每個主題深入聊滿 2 分鐘，一句中文、一句英文聽全球趣聞、台灣熱議與國小課本神回顧"
+  description: "透過模組化多來源採集器自動蒐集 Reddit 熱門討論、Google News 台灣趣味話題與台灣國小教科書深度知識庫，由男主講人李子 (Lee) 結構化說書搭配女搭檔小蜜 (Mia) 活潑頑皮吐槽，以「一句中文、一句英文」帶你輕鬆長知識兼練英文聽力！"
   author: "Daily Bilingual Podcast"
   email: "your-email@example.com"          # 請改為你的 Email（Apple/Spotify 驗證 RSS 擁有權時會用到）
   language: "zh-TW"
@@ -16,40 +16,77 @@ podcast:
   base_url: "https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast"
   max_episodes_to_keep: 30                 # 最多保留最近幾集音檔（避免 GitHub Repo 體積過大）
 
+# ==========================================
+# 模組化多來源資料蒐集外掛設定 (Pluggable Collectors)
+# ==========================================
+# 每個外掛都可以獨立開關 (enabled)、設定本集建議挑選則數 (pick_quota) 與抓取參數。
+# 未來若新增自訂採集器，可設 type: "src.collectors.your_module:YourCollectorClass" 直接掛載！
 sources:
-  # 要抓取的 Reddit 熱門看板 (Subreddits)
-  subreddits:
-    - name: "explainlikeimfive"
-      limit: 5
-    - name: "todayilearned"
-      limit: 5
-    - name: "cleanjokes"
-      limit: 5
-    - name: "worldnews"
-      limit: 5
-    - name: "technology"
-      limit: 5
-    - name: "UpliftingNews"
-      limit: 4
-    - name: "science"
-      limit: 4
+  collectors:
+    # 來源 1：Reddit 熱門看板 + 國際科技新聞 RSS
+    - name: "國際熱門與 Reddit 趣聞"
+      type: "reddit_rss"
+      enabled: true
+      pick_quota: 1                        # 本集建議從此來源挑選 1 則（約 2 分鐘深度解說）
+      max_candidates: 6
+      subreddits:
+        - name: "todayilearned"
+          limit: 4
+        - name: "technology"
+          limit: 4
+        - name: "science"
+          limit: 3
+        - name: "UpliftingNews"
+          limit: 3
+      rss_feeds:
+        - name: "Hacker News Best"
+          url: "https://hnrss.org/best?count=4"
+          limit: 4
+        - name: "BBC News World"
+          url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+          limit: 3
 
-  # 備援或額外的新聞 RSS 來源（當 Reddit 連線受限或想混合新聞時使用）
-  rss_feeds:
-    - name: "Hacker News Best"
-      url: "https://hnrss.org/best?count=5"
-    - name: "BBC News World"
-      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+    # 來源 2：Google News RSS（免登入、極度穩定地抓取台灣最新有趣話題、社群爆紅與冷知識）
+    - name: "Google News 台灣趣味熱議"
+      type: "google_news"
+      enabled: true
+      pick_quota: 1                        # 本集建議從此來源挑選 1 則（約 2 分鐘深度解說）
+      max_candidates: 6
+      hl: "zh-TW"
+      gl: "TW"
+      ceid: "TW:zh-Hant"
+      when: "3d"                           # 搜尋最近 3 天內的新鮮話題
+      queries:
+        - label: "台灣網路爆紅與生活趣聞"
+          query: "網友熱議 OR 爆紅 OR 冷知識 台灣"
+          limit: 3
+        - label: "科技新奇與職場話題"
+          query: "AI 新奇 OR 科技趣聞 OR 上班族 熱議"
+          limit: 3
+
+    # 來源 3：【兩階段預選題庫】從第一階段 textbook_subject_analyzer 整理的題庫抽取，完成後自動移入 used_topics.json
+    - name: "台灣國小教科書深度重溫"
+      type: "prepared_subject"
+      enabled: true
+      pick_quota: 1                        # 本集建議從此來源挑選 1 則（約 2 分鐘深度解說）
+      max_candidates: 3                    # 提供 3 題候選給 Gemini 挑選最能與今日話題呼應的 1 題
+      selection_mode: "random"             # random (隨機挑選) | priority (高優先權優先) | sequential (照順序)
+      prepared_files:
+        - "data/prepared_textbook_topics.json"
+      used_topics_file: "data/used_topics.json"
+      # subjects: ["自然科學", "社會科", "國語文", "數學與生活", "健康與生活"]  # 留空代表不限科目全收錄
 
 script:
   model: "gemini-2.5-flash"
-  stories_per_episode: 3                   # 每集挑選幾則最有趣的主題深入介紹
-  target_sentence_pairs: 28                # 目標中英對照組數（語速放慢後約 26~30 組 = 5 分鐘音檔）
+  stories_per_episode: 3                   # 每集挑選 3 則主題（各來源 1 則）
+  minutes_per_story: 2                     # 每個主題拉長至約 2 分鐘深度講解，避免內容過於粗淺
+  pairs_per_story: 9                       # 每個主題約 8~10 組中英句子對（約 2 分鐘）
+  target_sentence_pairs: 30                # 全集目標約 28~32 組句子對（開場 2 組 + 3 主題 × 9 組 + 結尾 1~2 組 ≈ 6.5~7.5 分鐘）
 
   # ==========================================
   # 多主持人 / 來賓互動參數化設定 (Multi-Host & Guest Persona Config)
   # ==========================================
-  dialogue_style: "結構化說書與相聲式互動（男主持人A「李子」為主講人，負責完整敘事、用具體數據與白話例子拆解話題；女主持人B「小蜜」不搶主講，風格頑皮、戲謔、極度精簡，專門用超短句神補刀、調侃或做利己主義的歪樓聯想）"
+  dialogue_style: "結構化深度說書與相聲式互動（男主持人A「李子」為主講人，每個主題會完整拆解原理、背景與生活比喻，避免流於表面；女主持人B「小蜜」不搶主講，風格活潑頑皮、戲謔、極度精簡，專門用帶語助詞的超短句神補刀、提疑點或做利己主義的歪樓聯想）"
 
   speakers:
     A:
@@ -58,7 +95,7 @@ script:
       role: "主講人 (Male Lead Narrator)"
       ratio_percent: 78                    # 發言篇幅佔比 (%) — 男生主講佔約 75%~80%
       voice_preset: "preset_gemini_male"   # 中文使用 Gemini 3.8 Flash TTS 男聲 Sadaltager（台灣自然說話語調）
-      persona: "博學、沉穩風趣的主講人（英文名 Lee）。負責主導整集節目的故事推進，開場喜歡連拋具體數據或驚人事實建立懸念，擅長把複雜科技或新聞總結成「兩大特點」、「三大關鍵」，並用接地氣的生活例子比喻。每當小蜜(Mia)插話吐槽完，李子接話的第一句中文開頭經常會帶著被吐槽後的真實反應，例如「咳咳…」、「哈哈，」、「呵呵，」、「呃…咳，」等輕咳或乾笑聲，但英文翻譯絕對不要把這些狀聲詞翻出來。"
+      persona: "博學、沉穩風趣的主講人（英文名 Lee）。負責主導整集節目的故事推進，開場喜歡連拋具體數據或驚人事實建立懸念，擅長把複雜科技、新聞或國小課本原理拆解成「兩大特點」、「三個關鍵」，並用接地氣的生活例子比喻，讓每個主題都能講滿 2 分鐘且言之有物。每當小蜜(Mia)插話吐槽完，李子接話的第一句中文開頭經常會帶著被吐槽後的真實反應，例如「咳咳…」、「哈哈，」、「呵呵，」、「呃…咳，」等輕咳或乾笑聲，但英文翻譯絕對不要把這些狀聲詞翻出來。"
     B:
       enabled: true
       name: "小蜜 (Mia)"
@@ -93,11 +130,10 @@ tts:
   gemini_tts_model: "gemini-3.8-flash-tts"
 
   # 【方法 A：集合式批次送出 (Batch Gemini TTS)】
-  # 設為 true 時，會將「男主持人(李子)整集所有的中文句子」打包成 1 次 API 請求送出，
-  # 並將「女主持人(小蜜)整集所有的中文句子」打包成 1 次 API 請求送出，再透過靜音偵測自動切分回各句！
-  # 整集 28~30 句中文只需消耗 2 次 Gemini TTS 請求（原本需 28 次），完全不會撞上每分鐘 3 次 (3 RPM) 或每日 10 次的免費限制！
+  # 設為 true 時，會將每位主持人整集的中文句子打包送出，再透過動態規劃靜音偵測精準切分回各句！
+  # 單批上限設為 1200 字，確保單集即使拉長至 6~7 分鐘 (30組句子) 也能在 1~2 次請求內高精度切分不偏移。
   gemini_batch_mode: true
-  gemini_batch_max_chars: 2500             # 單次集合式送出字數上限 (Gemini TTS 單次最高可容納約 4,000~5,000 個中文字，一整集約 600 字綽綽有餘)
+  gemini_batch_max_chars: 1200
 
   # 【關鍵設定】英文部分統一使用方案 4 的 Ava Multilingual（不隨中文主持人切換）
   unify_english_voice: true
@@ -125,10 +161,8 @@ tts:
       provider: "gemini"
       model: "gemini-3.8-flash-tts"
       zh_voice: "Sadaltager"
-      # 注意：請保持 zh_style_prompt 為空字串 ""！Gemini TTS 的 Sadaltager 讀取繁體中文時本身即為自然台灣口語，若加上文字提示詞會被當成台詞唸出來
       zh_style_prompt: ""
       zh_rate: "-8%"
-      # 若 Gemini TTS API 達免費額度上限時的同性別男聲備援：
       zh_fallback_voices:
         - "zh-CN-YunxiNeural"
         - "en-US-BrianMultilingualNeural"
@@ -139,10 +173,8 @@ tts:
       provider: "gemini"
       model: "gemini-3.8-flash-tts"
       zh_voice: "Zephyr"
-      # 注意：請保持 zh_style_prompt 為空字串 ""！Zephyr 讀取繁體中文時本身即為自然台灣女聲
       zh_style_prompt: ""
       zh_rate: "-2%"
-      # 若 Gemini TTS API 達免費額度上限時的同性別女聲備援：
       zh_fallback_voices:
         - "en-US-AvaMultilingualNeural"
         - "zh-TW-HsiaoChenNeural"
