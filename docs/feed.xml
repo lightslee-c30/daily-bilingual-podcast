@@ -5,8 +5,8 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Reddit &amp; News 每日五分鐘雙語精華</title>
-    <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
-    <atom:link href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
+    <atom:link href="https://lightslee-c30.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</description>
     <itunes:subtitle>每天5分鐘，雙主持人一搭一唱，一句中文、一句英文，輕鬆聽完全球熱門話題與 Reddit 鄉民神回覆</itunes:subtitle>
     <itunes:summary>自動蒐集 Reddit 熱門看板與國際趣味新聞，透過 AI 雙主持人（男聲李子主講解析 + 女聲小蜜頑皮吐槽）整理成 5 分鐘精華，並以「一句中文、一句英文」雙語朗讀，邊聽新聞邊練英文聽力！</itunes:summary>
@@ -18,16 +18,61 @@
       <itunes:name>Daily Bilingual Podcast</itunes:name>
       <itunes:email>lightslee@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg"/>
+    <itunes:image href="https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg"/>
     <image>
-      <url>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg</url>
+      <url>https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg</url>
       <title>Reddit &amp; News 每日五分鐘雙語精華</title>
-      <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
+      <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
     </image>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
-    <lastBuildDate>Sun, 29 Nov 2026 03:42:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:17:02 +0000</lastBuildDate>
+    <item>
+      <title>今日雙語精華：NVIDIA 5090、實體媒體回歸與群眾智慧AI</title>
+      <itunes:title>今日雙語精華：NVIDIA 5090、實體媒體回歸與群眾智慧AI</itunes:title>
+      <description>本集收錄：1. NVIDIA 5090 晶片電晶體數量超越歷史，一窺科技飛速進展。2. 百思買重啟實體媒體銷售，懷舊潮與市場新商機。3. 群眾協作式AI「CrowdGPT」，探索人工智慧的未來進化。</description>
+      <itunes:summary>本集收錄：1. NVIDIA 5090 晶片電晶體數量超越歷史，一窺科技飛速進展。2. 百思買重啟實體媒體銷售，懷舊潮與市場新商機。3. 群眾協作式AI「CrowdGPT」，探索人工智慧的未來進化。</itunes:summary>
+      <content:encoded><![CDATA[<p>本集收錄：1. NVIDIA 5090 晶片電晶體數量超越歷史，一窺科技飛速進展。2. 百思買重啟實體媒體銷售，懷舊潮與市場新商機。3. 群眾協作式AI「CrowdGPT」，探索人工智慧的未來進化。</p>
+<h3>今日話題來源 (Sources)</h3><ul>
+<li><a href="https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/">Best Buy will officially sell physical media in stores again</a></li>
+<li><a href="https://www.crowdgpt.net/">CrowdGPT – A Collaboratively Trained AI</a></li>
+<li><a href="https://piyh.github.io/transistor-history-vs-flagship-devices/">A 5090 has more transistors than existed on the planet in 1972</a></li>
+</ul>
+<h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
+<p><strong>1. [李子 (Lee)] </strong>大家好，歡迎回到每日五分鐘雙語精華，今天第一則新聞的數據絕對會讓你大吃一驚。<br/><em>Hello everyone, welcome back to our daily bilingual highlights. Today&#x27;s first news piece has a number that will absolutely astound you.</em></p>
+<p><strong>2. [小蜜 (Mia)] </strong>哇!!!! 你每次這麼說，不是有人發財就是有人倒楣啦！<br/><em>Wow! Whenever you say that, someone&#x27;s either getting rich or getting unlucky!</em></p>
+<p><strong>3. [李子 (Lee)] </strong>哈哈，這次是關於科技飛速發展的好消息，你知道嗎？最新 NVIDIA 5090 顯示卡的電晶體數量，已經超越了 1972 年地球上所有電晶體的總和。<br/><em>This time, it&#x27;s great news about rapid technological advancement. Did you know the latest NVIDIA 5090 graphics card has more transistors than all transistors on Earth combined in 1972?</em></p>
+<p><strong>4. [李子 (Lee)] </strong>這簡直是難以想像的成長速度，在短短五十多年間，我們就從幾千個電晶體進化到單一晶片上數千億個。<br/><em>This is an almost unimaginable growth rate. In just over fifty years, we&#x27;ve evolved from a few thousand transistors to hundreds of billions on a single chip.</em></p>
+<p><strong>5. [李子 (Lee)] </strong>想像一下，這不只是數字上的增加，而是代表著運算能力的幾何級數提升，讓 AI、模擬和複雜科學研究的進程大大加速。<br/><em>Imagine, this isn&#x27;t just a numerical increase; it represents a geometric leap in computational power, significantly accelerating AI, simulations, and complex scientific research.</em></p>
+<p><strong>6. [小蜜 (Mia)] </strong>咦？！坐著不動的晶片...果然最貴喽？<br/><em>Huh? A chip that just sits still... is indeed the most expensive, right?</em></p>
+<p><strong>7. [李子 (Lee)] </strong>咳咳，這總結得太狠了。不過，這背後確實是著名的「摩爾定律」在推動，它預測積體電路上可容納的電晶體數量，大約每兩年就會翻一倍。<br/><em>That&#x27;s a brutal summary. However, it is indeed driven by the famous &quot;Moore&#x27;s Law,&quot; which predicts that the number of transistors on an integrated circuit doubles approximately every two years.</em></p>
+<p><strong>8. [李子 (Lee)] </strong>這種指數級的成長，就像你每天的薪水都翻倍一樣，很快就會達到一個天文數字，徹底改變我們的生活與工作方式。<br/><em>This exponential growth, like your salary doubling every day, quickly reaches astronomical figures, completely transforming how we live and work.</em></p>
+<p><strong>9. [李子 (Lee)] </strong>不過，科技的進步有時也會帶來一些意想不到的「復古」趨勢，就像第二則新聞要講的。<br/><em>However, technological progress sometimes brings unexpected &quot;retro&quot; trends, as we&#x27;ll discuss in our second piece of news.</em></p>
+<p><strong>10. [李子 (Lee)] </strong>電子產品零售巨頭百思買，最近宣佈將重新在實體店面銷售實體電影和音樂光碟，這在串流媒體稱霸的時代，是不是有點反常識？<br/><em>Electronics retail giant Best Buy recently announced it will resume selling physical movie and music discs in stores. In an era dominated by streaming, doesn&#x27;t this seem counterintuitive?</em></p>
+<p><strong>11. [李子 (Lee)] </strong>其實這反應了幾個有趣的現象：首先，收藏家對實體媒體的熱情從未消退；其次，在數位內容版權變動頻繁的時代，實體擁有權提供了一種「安心感」。<br/><em>This actually reflects a few interesting phenomena: first, collectors&#x27; passion for physical media has never faded; second, in an era of frequent digital content rights changes, physical ownership offers a sense of security.</em></p>
+<p><strong>12. [李子 (Lee)] </strong>很多人喜歡實體專輯的封面設計、歌詞本，甚至黑膠唱片的音質。這種收藏的樂趣和儀式感，是純粹的數位串流很難取代的。<br/><em>Many people appreciate the cover art, lyric booklets of physical albums, and even the sound quality of vinyl records. This joy of collecting and sense of ritual are hard for pure digital streaming to replace.</em></p>
+<p><strong>13. [小蜜 (Mia)] </strong>吼...現在連找藉口都省了噢！不就是想多賺我的錢嗎！<br/><em>Ugh... now they don&#x27;t even bother making excuses! Isn&#x27;t it just to get more of my money?!</em></p>
+<p><strong>14. [李子 (Lee)] </strong>呵呵，小蜜你這總結得太直接了。但這也讓百思買看到了新的商機，瞄準那些追求高品質影音體驗和收藏價值的特定客群。<br/><em>Mia, your summary is quite blunt. But this also shows Best Buy new business opportunities, targeting specific customers who seek high-quality audio-visual experiences and collection value.</em></p>
+<p><strong>15. [李子 (Lee)] </strong>從曾經的淘汰者，實體媒體現在被賦予了新的意義，成為一種對抗數位時代短暫性的「永恆」象徵。<br/><em>From once being phased out, physical media is now imbued with new meaning, becoming a symbol of &quot;permanence&quot; against the transience of the digital age.</em></p>
+<p><strong>16. [李子 (Lee)] </strong>從過去的物理世界，我們再回到現在最熱門的「數位協作」話題，尤其是人工智慧領域。<br/><em>From the physical world of the past, let&#x27;s return to the hottest topic of &quot;digital collaboration&quot; today, especially in the field of artificial intelligence.</em></p>
+<p><strong>17. [李子 (Lee)] </strong>第三則新聞要介紹一個名為「CrowdGPT」的新專案，它是一個由群眾協作訓練出來的 AI。<br/><em>Our third news item introduces a new project called &quot;CrowdGPT,&quot; which is an AI trained through crowd collaboration.</em></p>
+<p><strong>18. [李子 (Lee)] </strong>CrowdGPT 的核心概念就是利用這種「群眾智慧」來加速 AI 的發展，讓 AI 不再只掌握在少數科技巨頭手中。<br/><em>CrowdGPT&#x27;s core concept is to leverage this &quot;wisdom of the crowd&quot; to accelerate AI development, ensuring AI is no longer solely controlled by a few tech giants.</em></p>
+<p><strong>19. [李子 (Lee)] </strong>想像一下，如果全球數百萬人都能貢獻自己的知識和經驗來訓練一個 AI 模型，那這個 AI 會有多聰明？它將會更全面、更符合大眾需求。<br/><em>Imagine how smart an AI model would be if millions of people worldwide could contribute their knowledge and experience to train it. It would be more comprehensive and better meet public needs.</em></p>
+<p><strong>20. [小蜜 (Mia)] </strong>呃....就是說...讓大家免費幫 AI 打工喽？<br/><em>Uh... meaning... letting everyone work for free for AI?</em></p>
+<p><strong>21. [李子 (Lee)] </strong>呵呵，小蜜你這總結得太直接了。不過，它確實提出了一種新的可能性，讓更多人參與到 AI 的創造和監督中。<br/><em>Mia, your summary is quite blunt. However, it does present a new possibility, allowing more people to participate in the creation and oversight of AI.</em></p>
+<p><strong>22. [李子 (Lee)] </strong>這種模式雖然面臨資料品質、協作管理等挑戰，但其開放性和民主化的潛力，對 AI 的未來發展意義重大。<br/><em>While this model faces challenges like data quality and collaboration management, its potential for openness and democratization is highly significant for the future development of AI.</em></p>
+<p><strong>23. [小蜜 (Mia)] </strong>哼哼，所以結論就是...大家只為錢幫 AI 打工喽？<br/><em>Hmph, so the conclusion is... people only work for AI for money, right?</em></p>
+<p><strong>24. [李子 (Lee)] </strong>呃…咳咳，這倒是個有趣的「利己主義」觀察。但 CrowdGPT 更強調的是集體智慧的力量，以及打破少數壟斷的願景。<br/><em>That&#x27;s an interesting &quot;self-serving&quot; observation. But CrowdGPT emphasizes the power of collective intelligence and the vision of breaking minority monopolies.</em></p>
+<p><strong>25. [李子 (Lee)] </strong>從晶片效能的飛躍、實體媒體的復興，到群眾協作 AI 的崛起，今天的世界真是充滿了各種有趣的反差和創新。<br/><em>From the leap in chip performance and the resurgence of physical media to the rise of crowd-sourced AI, today&#x27;s world is truly full of interesting contrasts and innovations.</em></p>
+<p><strong>26. [李子 (Lee)] </strong>謝謝大家收聽今天的每日雙語精華，我們明天同一時間再見！<br/><em>Thank you for tuning into today&#x27;s daily bilingual highlights. We&#x27;ll see you tomorrow at the same time!</em></p>]]></content:encoded>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-01.mp3" length="3250648" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-bilingual-podcast-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 05:17:02 +0000</pubDate>
+      <itunes:duration>09:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>【雙主持示範集】有些突然！AI 時代不會被取代的工作與章魚的秘密 (2026-11-30)</title>
       <itunes:title>【雙主持示範集】有些突然！AI 時代不會被取代的工作與章魚的秘密 (2026-11-30)</itunes:title>
@@ -54,7 +99,7 @@
 <p><strong>14. [李子 (Lee)] </strong>更神奇的是，章魚有三分之二的神經元都不在腦袋裡，而是分布在八條觸手上，所以每條觸手都能獨立思考跟做決定。<br/><em>Even crazier, two-thirds of an octopus&#x27;s neurons are in its eight arms rather than its brain, so each arm can make decisions independently.</em></p>
 <p><strong>15. [小蜜 (Mia)] </strong>哇!!!!我也希望有章魚員工。<br/><em>Wow! I wish I had octopus employees too!</em></p>
 <p><strong>16. [李子 (Lee)] </strong>哈哈，你這老闆當得太稱職了，以上就是今天我和小蜜的五分鐘雙語精華，感謝大家收聽，我們明天見！<br/><em>You would make quite a boss; that wraps up today&#x27;s five-minute bilingual highlights with Mia, thanks for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 07:34:23 +0000</pubDate>
       <itunes:duration>04:36</itunes:duration>
@@ -73,36 +118,36 @@
 <li><a href="https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&amp;at_campaign=rss">Google halts &#x27;illegal construction&#x27; of Belgian AI data centre</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 哈囉，各位聽眾，歡迎收聽二零二六年十一月二十九日的每日五分鐘雙語新聞與 Reddit 熱門精華。<br/><em>Hello everyone, welcome to today&#x27;s November twenty-ninth, twenty-twenty-six, five-minute bilingual news and Reddit highlights.</em></p>
-<p><strong>2.</strong> 我是你們的雙語主持人，今天我們要聊三個超有意思的話題。<br/><em>I&#x27;m your bilingual host, and today we&#x27;re diving into three super interesting topics.</em></p>
-<p><strong>3.</strong> 從一個精緻的機場模型，到 Gmail 的重大改變，還有 Google 在歐洲遇到的環保挑戰。<br/><em>From an intricate airport replica to a major Gmail change, and Google&#x27;s environmental challenges in Europe.</em></p>
-<p><strong>4.</strong> 首先，來看看這個讓網友驚嘆的「舊金山機場迷你版」！<br/><em>First up, let&#x27;s marvel at this incredible &#x27;tiny San Francisco Airport replica&#x27; that has netizens buzzing!</em></p>
-<p><strong>5.</strong> 有位開發者在 Hacker News 上秀出他用幾週時間打造的舊金山國際機場線上模型。<br/><em>A developer on Hacker News showcased his online model of San Francisco International Airport, built in just a few weeks.</em></p>
-<p><strong>6.</strong> 這個迷你機場不只會顯示即時飛機動態，還有真實的飛航管制和許多彩蛋喔。<br/><em>This tiny airport not only displays live plane movements but also features real air traffic control and tons of easter eggs.</em></p>
-<p><strong>7.</strong> 網友們都超驚訝，有人說這根本是「數位藝術品」，也有人說「我找到我以前的登機門了！」<br/><em>Netizens were amazed; some called it a &#x27;digital work of art,&#x27; while others exclaimed, &#x27;I found my old gate!&#x27;</em></p>
-<p><strong>8.</strong> 創作者說他從小在灣區長大，對這個機場有很深厚的感情，所以想以此致敬。<br/><em>The creator shared that he grew up in the Bay Area, has deep affection for the airport, and wanted to pay homage.</em></p>
-<p><strong>9.</strong> 這種結合熱情與技術的作品，真的會讓大家會心一笑，充滿懷舊感。<br/><em>Projects that blend passion and technology truly bring smiles and evoke a sense of nostalgia in everyone.</em></p>
-<p><strong>10.</strong> 如果你也喜歡飛行或舊金山，一定要去網站上看看這個超酷的小玩意兒。<br/><em>If you love aviation or San Francisco, you definitely need to check out this super cool little gadget online.</em></p>
-<p><strong>11.</strong> 接下來，我們要來聊一個可能會影響很多人的消息：Gmail 的「以其他地址寄件」功能將要終止了。<br/><em>Next up, we have news that might affect many of you: Gmail&#x27;s &#x27;Send as&#x27; feature is coming to an end.</em></p>
-<p><strong>12.</strong> 從二零二七年一月開始，你將無法再透過 Gmail 從自訂的電子郵件網域寄信。<br/><em>Starting January twenty-twenty-seven, you will no longer be able to send emails from custom domains via Gmail.</em></p>
-<p><strong>13.</strong> 這個功能對許多管理多個電子郵件帳號的個人和小型企業來說，非常實用。<br/><em>This feature has been incredibly useful for many individuals and small businesses managing multiple email accounts.</em></p>
-<p><strong>14.</strong> Hacker News 上網友們的反應很激烈，很多人覺得 Google 又在「收回」便利的功能。<br/><em>Reactions on Hacker News were intense, with many feeling Google is once again &#x27;taking back&#x27; convenient features.</em></p>
-<p><strong>15.</strong> 有人留言說：「Google 又在搞事，是時候該換平台了。」<br/><em>One user commented, &#x27;Google is at it again; it&#x27;s time to switch platforms.&#x27;</em></p>
-<p><strong>16.</strong> 也有人擔心這會增加垃圾郵件或讓寄件變得更複雜。<br/><em>Others worried this change might increase spam or complicate the sending process.</em></p>
-<p><strong>17.</strong> Google 聲稱這是為了提升安全性，但許多人認為這是在推廣他們的付費服務。<br/><em>Google claims this is for improved security, but many believe it&#x27;s a push for their paid services.</em></p>
-<p><strong>18.</strong> 如果你有在使用這個功能，可能要開始找替代方案了，像是 Cloudflare 或其他郵件服務。<br/><em>If you use this feature, you might need to start looking for alternatives, like Cloudflare or other mail services.</em></p>
-<p><strong>19.</strong> 這真的是科技巨頭策略改變，對一般使用者影響深遠的一個例子。<br/><em>This truly is an example of a tech giant&#x27;s strategic shift deeply impacting everyday users.</em></p>
-<p><strong>20.</strong> 最後，我們來關注一則國際新聞：Google 在比利時的 AI 資料中心建設被緊急叫停了。<br/><em>Finally, let&#x27;s turn to international news: Google&#x27;s AI data center construction in Belgium has been abruptly halted.</em></p>
-<p><strong>21.</strong> 原因是當地政府指出該工程存在「非法施工」問題，引發了環境保護的爭議。<br/><em>The local government cited &#x27;illegal construction&#x27; issues, sparking environmental protection concerns.</em></p>
-<p><strong>22.</strong> 這不僅是法律問題，更是全球對於資料中心耗能、用水、以及對生態影響的縮影。<br/><em>This isn&#x27;t just a legal issue; it&#x27;s a microcosm of global concerns about data center energy, water, and ecological impact.</em></p>
-<p><strong>23.</strong> 網友們對此意見分歧，有人質疑 Google 的環保承諾，也有人覺得這是當地社區的「鄰避效應」。<br/><em>Netizens had mixed opinions; some questioned Google&#x27;s environmental commitments, while others saw it as local &#x27;NIMBYism.&#x27;</em></p>
-<p><strong>24.</strong> 隨著人工智慧的發展，資料中心的需求越來越大，但對環境的壓力也日益增加。<br/><em>As AI develops, the demand for data centers grows, but so does the environmental pressure.</em></p>
-<p><strong>25.</strong> 如何在科技進步和地球永續之間取得平衡，是我們這個時代的重要課題。<br/><em>Finding a balance between technological advancement and planetary sustainability is a crucial challenge of our time.</em></p>
-<p><strong>26.</strong> 這事件提醒我們，即使是科技巨頭，也需要遵守當地法規，並重視環保責任。<br/><em>This incident reminds us that even tech giants must abide by local regulations and prioritize environmental responsibility.</em></p>
-<p><strong>27.</strong> 或許這會促使更多企業在規劃大型專案時，更早納入環境評估與社區溝通。<br/><em>Perhaps this will encourage more companies to integrate environmental assessments and community communication earlier in large projects.</em></p>
-<p><strong>28.</strong> 今天我們聊了舊金山機場的迷你模型、Gmail 的功能變革，以及 Google 在比利時遇到的環保挑戰。<br/><em>Today we discussed the tiny San Francisco Airport model, Gmail&#x27;s feature changes, and Google&#x27;s environmental challenges in Belgium.</em></p>
-<p><strong>29.</strong> 希望這些話題讓你對今天發生的事情有更多了解與思考。<br/><em>We hope these topics have given you more insight and thoughts on today&#x27;s events.</em></p>
-<p><strong>30.</strong> 感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week!</em></p>]]></content:encoded>
+<p><strong>1. </strong>哈囉，各位聽眾，歡迎收聽二零二六年十一月二十九日的每日五分鐘雙語新聞與 Reddit 熱門精華。<br/><em>Hello everyone, welcome to today&#x27;s November twenty-ninth, twenty-twenty-six, five-minute bilingual news and Reddit highlights.</em></p>
+<p><strong>2. </strong>我是你們的雙語主持人，今天我們要聊三個超有意思的話題。<br/><em>I&#x27;m your bilingual host, and today we&#x27;re diving into three super interesting topics.</em></p>
+<p><strong>3. </strong>從一個精緻的機場模型，到 Gmail 的重大改變，還有 Google 在歐洲遇到的環保挑戰。<br/><em>From an intricate airport replica to a major Gmail change, and Google&#x27;s environmental challenges in Europe.</em></p>
+<p><strong>4. </strong>首先，來看看這個讓網友驚嘆的「舊金山機場迷你版」！<br/><em>First up, let&#x27;s marvel at this incredible &#x27;tiny San Francisco Airport replica&#x27; that has netizens buzzing!</em></p>
+<p><strong>5. </strong>有位開發者在 Hacker News 上秀出他用幾週時間打造的舊金山國際機場線上模型。<br/><em>A developer on Hacker News showcased his online model of San Francisco International Airport, built in just a few weeks.</em></p>
+<p><strong>6. </strong>這個迷你機場不只會顯示即時飛機動態，還有真實的飛航管制和許多彩蛋喔。<br/><em>This tiny airport not only displays live plane movements but also features real air traffic control and tons of easter eggs.</em></p>
+<p><strong>7. </strong>網友們都超驚訝，有人說這根本是「數位藝術品」，也有人說「我找到我以前的登機門了！」<br/><em>Netizens were amazed; some called it a &#x27;digital work of art,&#x27; while others exclaimed, &#x27;I found my old gate!&#x27;</em></p>
+<p><strong>8. </strong>創作者說他從小在灣區長大，對這個機場有很深厚的感情，所以想以此致敬。<br/><em>The creator shared that he grew up in the Bay Area, has deep affection for the airport, and wanted to pay homage.</em></p>
+<p><strong>9. </strong>這種結合熱情與技術的作品，真的會讓大家會心一笑，充滿懷舊感。<br/><em>Projects that blend passion and technology truly bring smiles and evoke a sense of nostalgia in everyone.</em></p>
+<p><strong>10. </strong>如果你也喜歡飛行或舊金山，一定要去網站上看看這個超酷的小玩意兒。<br/><em>If you love aviation or San Francisco, you definitely need to check out this super cool little gadget online.</em></p>
+<p><strong>11. </strong>接下來，我們要來聊一個可能會影響很多人的消息：Gmail 的「以其他地址寄件」功能將要終止了。<br/><em>Next up, we have news that might affect many of you: Gmail&#x27;s &#x27;Send as&#x27; feature is coming to an end.</em></p>
+<p><strong>12. </strong>從二零二七年一月開始，你將無法再透過 Gmail 從自訂的電子郵件網域寄信。<br/><em>Starting January twenty-twenty-seven, you will no longer be able to send emails from custom domains via Gmail.</em></p>
+<p><strong>13. </strong>這個功能對許多管理多個電子郵件帳號的個人和小型企業來說，非常實用。<br/><em>This feature has been incredibly useful for many individuals and small businesses managing multiple email accounts.</em></p>
+<p><strong>14. </strong>Hacker News 上網友們的反應很激烈，很多人覺得 Google 又在「收回」便利的功能。<br/><em>Reactions on Hacker News were intense, with many feeling Google is once again &#x27;taking back&#x27; convenient features.</em></p>
+<p><strong>15. </strong>有人留言說：「Google 又在搞事，是時候該換平台了。」<br/><em>One user commented, &#x27;Google is at it again; it&#x27;s time to switch platforms.&#x27;</em></p>
+<p><strong>16. </strong>也有人擔心這會增加垃圾郵件或讓寄件變得更複雜。<br/><em>Others worried this change might increase spam or complicate the sending process.</em></p>
+<p><strong>17. </strong>Google 聲稱這是為了提升安全性，但許多人認為這是在推廣他們的付費服務。<br/><em>Google claims this is for improved security, but many believe it&#x27;s a push for their paid services.</em></p>
+<p><strong>18. </strong>如果你有在使用這個功能，可能要開始找替代方案了，像是 Cloudflare 或其他郵件服務。<br/><em>If you use this feature, you might need to start looking for alternatives, like Cloudflare or other mail services.</em></p>
+<p><strong>19. </strong>這真的是科技巨頭策略改變，對一般使用者影響深遠的一個例子。<br/><em>This truly is an example of a tech giant&#x27;s strategic shift deeply impacting everyday users.</em></p>
+<p><strong>20. </strong>最後，我們來關注一則國際新聞：Google 在比利時的 AI 資料中心建設被緊急叫停了。<br/><em>Finally, let&#x27;s turn to international news: Google&#x27;s AI data center construction in Belgium has been abruptly halted.</em></p>
+<p><strong>21. </strong>原因是當地政府指出該工程存在「非法施工」問題，引發了環境保護的爭議。<br/><em>The local government cited &#x27;illegal construction&#x27; issues, sparking environmental protection concerns.</em></p>
+<p><strong>22. </strong>這不僅是法律問題，更是全球對於資料中心耗能、用水、以及對生態影響的縮影。<br/><em>This isn&#x27;t just a legal issue; it&#x27;s a microcosm of global concerns about data center energy, water, and ecological impact.</em></p>
+<p><strong>23. </strong>網友們對此意見分歧，有人質疑 Google 的環保承諾，也有人覺得這是當地社區的「鄰避效應」。<br/><em>Netizens had mixed opinions; some questioned Google&#x27;s environmental commitments, while others saw it as local &#x27;NIMBYism.&#x27;</em></p>
+<p><strong>24. </strong>隨著人工智慧的發展，資料中心的需求越來越大，但對環境的壓力也日益增加。<br/><em>As AI develops, the demand for data centers grows, but so does the environmental pressure.</em></p>
+<p><strong>25. </strong>如何在科技進步和地球永續之間取得平衡，是我們這個時代的重要課題。<br/><em>Finding a balance between technological advancement and planetary sustainability is a crucial challenge of our time.</em></p>
+<p><strong>26. </strong>這事件提醒我們，即使是科技巨頭，也需要遵守當地法規，並重視環保責任。<br/><em>This incident reminds us that even tech giants must abide by local regulations and prioritize environmental responsibility.</em></p>
+<p><strong>27. </strong>或許這會促使更多企業在規劃大型專案時，更早納入環境評估與社區溝通。<br/><em>Perhaps this will encourage more companies to integrate environmental assessments and community communication earlier in large projects.</em></p>
+<p><strong>28. </strong>今天我們聊了舊金山機場的迷你模型、Gmail 的功能變革，以及 Google 在比利時遇到的環保挑戰。<br/><em>Today we discussed the tiny San Francisco Airport model, Gmail&#x27;s feature changes, and Google&#x27;s environmental challenges in Belgium.</em></p>
+<p><strong>29. </strong>希望這些話題讓你對今天發生的事情有更多了解與思考。<br/><em>We hope these topics have given you more insight and thoughts on today&#x27;s events.</em></p>
+<p><strong>30. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 03:42:43 +0000</pubDate>
@@ -122,38 +167,38 @@
 <li><a href="https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&amp;at_campaign=rss">Turkish officials &#x27;destroyed&#x27; pro-opposition TV channel, owner tells BBC</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 歡迎收聽今天的每日五分鐘雙語新聞與 Reddit 熱門精華。<br/><em>Welcome to today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
-<p><strong>2.</strong> 今天是二零二六年十一月二十八號，我是你們的主持人小歐。<br/><em>It&#x27;s November twenty-eighth, two thousand twenty-six, and I&#x27;m your host, Xiao Ou.</em></p>
-<p><strong>3.</strong> 今天我們要聊聊三件超有趣的事，從國際政治到言論自由，保證讓你聽得津津有味！<br/><em>Today, we&#x27;re diving into three super interesting topics, from global politics to free speech, you won&#x27;t want to miss it!</em></p>
-<p><strong>4.</strong> 首先，我們來看看烏克蘭總統澤倫斯基，他最近在英國廣播公司專訪中，對川普和普丁的「奇怪友誼」表達了不滿。<br/><em>First up, Ukrainian President Zelensky recently voiced frustration over the &quot;strange friendship&quot; between Trump and Putin in a BBC interview.</em></p>
-<p><strong>5.</strong> 他覺得美國沒有足夠施壓俄羅斯，讓烏俄戰爭早點落幕，這讓他很頭痛。<br/><em>He feels the U.S. isn&#x27;t pushing Russia enough to end the Ukraine-Russia war sooner, causing him a major headache.</em></p>
-<p><strong>6.</strong> 澤倫斯基說，這種關係真的很「奇怪」，畢竟這兩位領導人立場完全不同，卻能維持友誼。<br/><em>Zelensky described this bond as truly &quot;strange,&quot; given their vastly different stances, yet they maintain a friendship.</em></p>
-<p><strong>7.</strong> Reddit 網友們對此簡直炸鍋了！有人說：「這不叫友誼，這叫商業夥伴！」<br/><em>Reddit users absolutely blew up over this! One person commented, &quot;That&#x27;s not friendship; that&#x27;s a business partnership!&quot;</em></p>
-<p><strong>8.</strong> 也有人酸說：「奇怪？我覺得這友誼才不奇怪，根本是『利益共同體』吧！」<br/><em>Another sarcastically remarked, &quot;Strange? I think this isn&#x27;t strange; it&#x27;s clearly a &#x27;community of interests,&#x27; right?&quot;</em></p>
-<p><strong>9.</strong> 還有人開玩笑說，搞不好他們有共同的興趣，像是…都喜歡穿超大件的西裝？<br/><em>Someone even joked, maybe they share common interests, like... both loving oversized suits?</em></p>
-<p><strong>10.</strong> 不過，也有比較嚴肅的討論，認為這反映出國際政治的複雜性，國家利益永遠擺在第一位。<br/><em>However, more serious discussions suggested this reflects complex international politics, where national interests always come first.</em></p>
-<p><strong>11.</strong> 澤倫斯基的發言，無疑讓這場國際大戲又增添了更多戲劇性。<br/><em>Zelensky&#x27;s statement has undoubtedly added more drama to this international political saga.</em></p>
-<p><strong>12.</strong> 到底這段「友誼」會如何影響烏俄戰局，我們就繼續看下去。<br/><em>How this &quot;friendship&quot; will affect the Ukraine-Russia conflict, we&#x27;ll just have to wait and see.</em></p>
-<p><strong>13.</strong> 接下來，把目光轉到歐洲，西班牙總理佩德羅·桑切斯正在努力打破民調預測。<br/><em>Next, let&#x27;s shift our focus to Europe, where Spanish Prime Minister Pedro Sánchez is trying to defy poll predictions.</em></p>
-<p><strong>14.</strong> 他和主要對手們在最後關頭，都卯足全力在全國各地為支持者造勢。<br/><em>He and his main rivals are going all out, rallying supporters across the country in a final push for votes.</em></p>
-<p><strong>15.</strong> 他的對手們可沒在客氣，直接指控桑切斯不老實，甚至還說他「背叛」了國家。<br/><em>His opponents aren&#x27;t holding back, directly accusing Sánchez of dishonesty, and even calling his actions &quot;betrayal.&quot;</em></p>
-<p><strong>16.</strong> 哇，這政治口水戰簡直比西班牙鬥牛還精彩啊！<br/><em>Wow, this political mudslinging is more exciting than a Spanish bullfight!</em></p>
-<p><strong>17.</strong> Reddit 上有網友說：「每次選舉都一樣，大家都在比誰的指控比較大聲！」<br/><em>On Reddit, a user commented, &quot;Every election is the same; everyone just tries to out-shout each other with accusations!&quot;</em></p>
-<p><strong>18.</strong> 另一位則表示：「政客們的承諾，就像海邊的沙堡，潮水一來就沒了。」<br/><em>Another remarked, &quot;Politicians&#x27; promises are like sandcastles by the sea; they disappear with the tide.&quot;</em></p>
-<p><strong>19.</strong> 有人則幽默地問：「有沒有人跟我一樣，只想看他們會不會在辯論會上打起來？」<br/><em>Someone humorously asked, &quot;Am I the only one who just wants to see if they&#x27;ll actually fight during the debate?&quot;</em></p>
-<p><strong>20.</strong> 這場選戰打得火熱，究竟誰能笑到最後，真的讓人很期待。<br/><em>This election battle is fiercely contested; who will have the last laugh is truly something to anticipate.</em></p>
-<p><strong>21.</strong> 選民們也睜大眼睛，看著這些政治人物的表演，準備投下他們關鍵的一票。<br/><em>Voters are also watching these politicians&#x27; performances closely, ready to cast their critical votes.</em></p>
-<p><strong>22.</strong> 最後，我們要來關注土耳其的言論自由狀況，這件事真的讓人很憂心。<br/><em>Finally, we need to focus on the state of free speech in Turkey, which is truly concerning.</em></p>
-<p><strong>23.</strong> 一家親反對派的電視台，Halk TV 的老闆告訴英國廣播公司，土耳其官員「摧毀」了他們的頻道。<br/><em>The owner of pro-opposition TV channel, Halk TV, told the BBC that Turkish officials &quot;destroyed&quot; their station.</em></p>
-<p><strong>24.</strong> 上個月，Halk TV 的總部遭到突襲，這是針對批評政府新聞來源的最新一波打壓。<br/><em>Last month, Halk TV&#x27;s headquarters were raided, the latest in crackdowns on news sources critical of the government.</em></p>
-<p><strong>25.</strong> 這種直接打壓媒體的行為，真的讓人對新聞自由感到非常擔憂。<br/><em>This direct suppression of media truly raises significant concerns about press freedom.</em></p>
-<p><strong>26.</strong> Reddit 上有人義憤填膺地說：「這根本是現代版的焚書坑儒！」<br/><em>On Reddit, someone indignantly commented, &quot;This is basically a modern-day book burning!&quot;</em></p>
-<p><strong>27.</strong> 也有網友諷刺地說：「看來新聞報導的唯一標準，就是政府喜歡聽什麼。」<br/><em>Another user sarcastically remarked, &quot;It seems the only standard for news reporting is whatever the government likes to hear.&quot;</em></p>
-<p><strong>28.</strong> 還有留言提到：「當政府害怕真相，他們就會攻擊傳播真相的人。」<br/><em>Another comment stated, &quot;When governments fear the truth, they attack those who spread it.&quot;</em></p>
-<p><strong>29.</strong> 這提醒我們，新聞自由是民主社會的基石，絕對不能被輕易剝奪。<br/><em>This reminds us that press freedom is a cornerstone of democratic societies and must never be easily taken away.</em></p>
-<p><strong>30.</strong> 我們希望這種對媒體的打壓能早日停止，讓不同的聲音都能被聽見。<br/><em>We hope this suppression of media ends soon, allowing diverse voices to be heard.</em></p>
-<p><strong>31.</strong> 好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual highlights.</em></p>
-<p><strong>32.</strong> 感謝收聽，別忘了訂閱我們的頻道，我們下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
+<p><strong>1. </strong>歡迎收聽今天的每日五分鐘雙語新聞與 Reddit 熱門精華。<br/><em>Welcome to today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
+<p><strong>2. </strong>今天是二零二六年十一月二十八號，我是你們的主持人小歐。<br/><em>It&#x27;s November twenty-eighth, two thousand twenty-six, and I&#x27;m your host, Xiao Ou.</em></p>
+<p><strong>3. </strong>今天我們要聊聊三件超有趣的事，從國際政治到言論自由，保證讓你聽得津津有味！<br/><em>Today, we&#x27;re diving into three super interesting topics, from global politics to free speech, you won&#x27;t want to miss it!</em></p>
+<p><strong>4. </strong>首先，我們來看看烏克蘭總統澤倫斯基，他最近在英國廣播公司專訪中，對川普和普丁的「奇怪友誼」表達了不滿。<br/><em>First up, Ukrainian President Zelensky recently voiced frustration over the &quot;strange friendship&quot; between Trump and Putin in a BBC interview.</em></p>
+<p><strong>5. </strong>他覺得美國沒有足夠施壓俄羅斯，讓烏俄戰爭早點落幕，這讓他很頭痛。<br/><em>He feels the U.S. isn&#x27;t pushing Russia enough to end the Ukraine-Russia war sooner, causing him a major headache.</em></p>
+<p><strong>6. </strong>澤倫斯基說，這種關係真的很「奇怪」，畢竟這兩位領導人立場完全不同，卻能維持友誼。<br/><em>Zelensky described this bond as truly &quot;strange,&quot; given their vastly different stances, yet they maintain a friendship.</em></p>
+<p><strong>7. </strong>Reddit 網友們對此簡直炸鍋了！有人說：「這不叫友誼，這叫商業夥伴！」<br/><em>Reddit users absolutely blew up over this! One person commented, &quot;That&#x27;s not friendship; that&#x27;s a business partnership!&quot;</em></p>
+<p><strong>8. </strong>也有人酸說：「奇怪？我覺得這友誼才不奇怪，根本是『利益共同體』吧！」<br/><em>Another sarcastically remarked, &quot;Strange? I think this isn&#x27;t strange; it&#x27;s clearly a &#x27;community of interests,&#x27; right?&quot;</em></p>
+<p><strong>9. </strong>還有人開玩笑說，搞不好他們有共同的興趣，像是…都喜歡穿超大件的西裝？<br/><em>Someone even joked, maybe they share common interests, like... both loving oversized suits?</em></p>
+<p><strong>10. </strong>不過，也有比較嚴肅的討論，認為這反映出國際政治的複雜性，國家利益永遠擺在第一位。<br/><em>However, more serious discussions suggested this reflects complex international politics, where national interests always come first.</em></p>
+<p><strong>11. </strong>澤倫斯基的發言，無疑讓這場國際大戲又增添了更多戲劇性。<br/><em>Zelensky&#x27;s statement has undoubtedly added more drama to this international political saga.</em></p>
+<p><strong>12. </strong>到底這段「友誼」會如何影響烏俄戰局，我們就繼續看下去。<br/><em>How this &quot;friendship&quot; will affect the Ukraine-Russia conflict, we&#x27;ll just have to wait and see.</em></p>
+<p><strong>13. </strong>接下來，把目光轉到歐洲，西班牙總理佩德羅·桑切斯正在努力打破民調預測。<br/><em>Next, let&#x27;s shift our focus to Europe, where Spanish Prime Minister Pedro Sánchez is trying to defy poll predictions.</em></p>
+<p><strong>14. </strong>他和主要對手們在最後關頭，都卯足全力在全國各地為支持者造勢。<br/><em>He and his main rivals are going all out, rallying supporters across the country in a final push for votes.</em></p>
+<p><strong>15. </strong>他的對手們可沒在客氣，直接指控桑切斯不老實，甚至還說他「背叛」了國家。<br/><em>His opponents aren&#x27;t holding back, directly accusing Sánchez of dishonesty, and even calling his actions &quot;betrayal.&quot;</em></p>
+<p><strong>16. </strong>哇，這政治口水戰簡直比西班牙鬥牛還精彩啊！<br/><em>Wow, this political mudslinging is more exciting than a Spanish bullfight!</em></p>
+<p><strong>17. </strong>Reddit 上有網友說：「每次選舉都一樣，大家都在比誰的指控比較大聲！」<br/><em>On Reddit, a user commented, &quot;Every election is the same; everyone just tries to out-shout each other with accusations!&quot;</em></p>
+<p><strong>18. </strong>另一位則表示：「政客們的承諾，就像海邊的沙堡，潮水一來就沒了。」<br/><em>Another remarked, &quot;Politicians&#x27; promises are like sandcastles by the sea; they disappear with the tide.&quot;</em></p>
+<p><strong>19. </strong>有人則幽默地問：「有沒有人跟我一樣，只想看他們會不會在辯論會上打起來？」<br/><em>Someone humorously asked, &quot;Am I the only one who just wants to see if they&#x27;ll actually fight during the debate?&quot;</em></p>
+<p><strong>20. </strong>這場選戰打得火熱，究竟誰能笑到最後，真的讓人很期待。<br/><em>This election battle is fiercely contested; who will have the last laugh is truly something to anticipate.</em></p>
+<p><strong>21. </strong>選民們也睜大眼睛，看著這些政治人物的表演，準備投下他們關鍵的一票。<br/><em>Voters are also watching these politicians&#x27; performances closely, ready to cast their critical votes.</em></p>
+<p><strong>22. </strong>最後，我們要來關注土耳其的言論自由狀況，這件事真的讓人很憂心。<br/><em>Finally, we need to focus on the state of free speech in Turkey, which is truly concerning.</em></p>
+<p><strong>23. </strong>一家親反對派的電視台，Halk TV 的老闆告訴英國廣播公司，土耳其官員「摧毀」了他們的頻道。<br/><em>The owner of pro-opposition TV channel, Halk TV, told the BBC that Turkish officials &quot;destroyed&quot; their station.</em></p>
+<p><strong>24. </strong>上個月，Halk TV 的總部遭到突襲，這是針對批評政府新聞來源的最新一波打壓。<br/><em>Last month, Halk TV&#x27;s headquarters were raided, the latest in crackdowns on news sources critical of the government.</em></p>
+<p><strong>25. </strong>這種直接打壓媒體的行為，真的讓人對新聞自由感到非常擔憂。<br/><em>This direct suppression of media truly raises significant concerns about press freedom.</em></p>
+<p><strong>26. </strong>Reddit 上有人義憤填膺地說：「這根本是現代版的焚書坑儒！」<br/><em>On Reddit, someone indignantly commented, &quot;This is basically a modern-day book burning!&quot;</em></p>
+<p><strong>27. </strong>也有網友諷刺地說：「看來新聞報導的唯一標準，就是政府喜歡聽什麼。」<br/><em>Another user sarcastically remarked, &quot;It seems the only standard for news reporting is whatever the government likes to hear.&quot;</em></p>
+<p><strong>28. </strong>還有留言提到：「當政府害怕真相，他們就會攻擊傳播真相的人。」<br/><em>Another comment stated, &quot;When governments fear the truth, they attack those who spread it.&quot;</em></p>
+<p><strong>29. </strong>這提醒我們，新聞自由是民主社會的基石，絕對不能被輕易剝奪。<br/><em>This reminds us that press freedom is a cornerstone of democratic societies and must never be easily taken away.</em></p>
+<p><strong>30. </strong>我們希望這種對媒體的打壓能早日停止，讓不同的聲音都能被聽見。<br/><em>We hope this suppression of media ends soon, allowing diverse voices to be heard.</em></p>
+<p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual highlights.</em></p>
+<p><strong>32. </strong>感謝收聽，別忘了訂閱我們的頻道，我們下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 04:44:09 +0000</pubDate>
@@ -173,38 +218,38 @@
 <li><a href="https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&amp;at_campaign=rss">Israeli judges recommend dropping most serious charges against Netanyahu</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 嗨，各位聽眾，歡迎收聽二零二六年十一月二十六日的每日五分鐘雙語精華。<br/><em>Hey everyone, welcome to today&#x27;s five-minute bilingual daily digest on November twenty-sixth, two thousand twenty-six.</em></p>
-<p><strong>2.</strong> 我是你們的主持人，今天我們要聊聊人類的太空防禦、全球貿易戰，還有政治人物的法庭戲碼。<br/><em>I&#x27;m your host, and today we&#x27;ll discuss humanity&#x27;s space defense, global trade wars, and political courtroom dramas.</em></p>
-<p><strong>3.</strong> 準備好了嗎？跟我們一起用中英雙語，輕鬆掌握全球脈動吧！<br/><em>Ready? Let&#x27;s effortlessly grasp global happenings with our bilingual segments!</em></p>
-<p><strong>4.</strong> 首先，來看看一個超酷的科學新聞，關於我們地球的太空防禦計畫。<br/><em>First up, let&#x27;s dive into some super cool science news about our planet&#x27;s space defense program.</em></p>
-<p><strong>5.</strong> 四年前，NASA的DART任務成功撞擊了小行星Dimorphos，改變了它的軌道。<br/><em>Four years ago, NASA&#x27;s DART mission successfully impacted the asteroid Dimorphos, altering its orbit.</em></p>
-<p><strong>6.</strong> 最新影像顯示，這次撞擊在小行星表面留下了一個體育場大小的巨大隕石坑。<br/><em>New images reveal the impact left a stadium-sized crater on the asteroid&#x27;s surface.</em></p>
-<p><strong>7.</strong> 這證明了人類確實有能力保護地球，避免未來可能的小行星撞擊危機。<br/><em>This proves humanity can indeed protect Earth from potential future asteroid impact threats.</em></p>
-<p><strong>8.</strong> Reddit網友們都嗨翻了，有人說：「別惹地球，我們有太空武器！」<br/><em>Reddit users are thrilled, with one saying: &quot;Don&#x27;t mess with Earth, we have space weapons!&quot;</em></p>
-<p><strong>9.</strong> 也有人開玩笑說：「希望我們撞的是對的石頭，而不是讓它偏向我們。」<br/><em>Others joked: &quot;Hope we hit the right rock, and didn&#x27;t just steer it towards us instead.&quot;</em></p>
-<p><strong>10.</strong> 這次任務真是太振奮人心了，讓我們對未來充滿希望。<br/><em>This mission is truly inspiring, filling us with great hope for the future.</em></p>
-<p><strong>11.</strong> 感覺就像是科幻電影情節，但這次它是真實發生的呢！<br/><em>It feels like a sci-fi movie plot, but this time, it&#x27;s actually happening!</em></p>
-<p><strong>12.</strong> 人類文明又向前邁進了一大步，真棒。<br/><em>Human civilization has taken another huge leap forward, which is fantastic.</em></p>
-<p><strong>13.</strong> 接下來，我們把焦點轉向國際經濟，美國宣布對多國祭出新的關稅。<br/><em>Next, let&#x27;s shift our focus to international economics, as the US announced new tariffs on several countries.</em></p>
-<p><strong>14.</strong> 這次受影響的包括中國和歐盟等美國主要貿易夥伴。<br/><em>Key US trading partners, including China and the EU, are among those affected this time.</em></p>
-<p><strong>15.</strong> 這消息一出，全球股市都緊張了起來，大家都在觀望後續影響。<br/><em>This news has global stock markets on edge, with everyone watching for subsequent effects.</em></p>
-<p><strong>16.</strong> Reddit網友們對此議論紛紛，有人擔心這會引發新一輪的貿易戰。<br/><em>Reddit users are buzzing about this, with some worrying it will trigger a new round of trade wars.</em></p>
-<p><strong>17.</strong> 有人質疑：「這些關稅最終會由誰來買單？還不是消費者嗎？」<br/><em>Someone questioned: &quot;Who ultimately pays for these tariffs? Isn&#x27;t it just the consumers?&quot;</em></p>
-<p><strong>18.</strong> 也有人認為，這是保護國內產業的必要手段，雖然短期會有陣痛。<br/><em>Others believe it&#x27;s a necessary measure to protect domestic industries, despite short-term pain.</em></p>
-<p><strong>19.</strong> 無論如何，這都將對全球供應鏈和物價產生深遠的影響。<br/><em>Regardless, this will have a profound impact on global supply chains and prices.</em></p>
-<p><strong>20.</strong> 貿易政策的角力，總是牽動著每個人的荷包啊。<br/><em>The struggle over trade policies always affects everyone&#x27;s wallets.</em></p>
-<p><strong>21.</strong> 希望各國能找到平衡點，避免不必要的經濟衝擊。<br/><em>Hopefully, countries can find a balance to avoid unnecessary economic shocks.</em></p>
-<p><strong>22.</strong> 最後，來看看一則國際政治新聞，關於以色列總理納坦雅胡的貪腐案。<br/><em>Finally, let&#x27;s look at an international political news story regarding Israeli Prime Minister Netanyahu&#x27;s corruption case.</em></p>
-<p><strong>23.</strong> 根據報導，以色列法官建議撤銷對他最嚴重的幾項指控。<br/><em>According to reports, Israeli judges recommended dropping the most serious charges against him.</em></p>
-<p><strong>24.</strong> 這讓納坦雅胡鬆了一口氣，他表示這場審判應該就此結束了。<br/><em>This comes as a relief to Netanyahu, who stated that his trial should now conclude.</em></p>
-<p><strong>25.</strong> 但這也引發了外界對司法獨立性和政治影響的討論。<br/><em>However, this has also sparked discussions about judicial independence and political influence.</em></p>
-<p><strong>26.</strong> Reddit上，許多網友對此持懷疑態度，覺得政治人物總能全身而退。<br/><em>On Reddit, many users are skeptical, feeling politicians always manage to get off scot-free.</em></p>
-<p><strong>27.</strong> 有人諷刺說：「看吧，權力果然是最好的辯護律師。」<br/><em>One sarcastically commented: &quot;See, power truly is the best defense lawyer.&quot;</em></p>
-<p><strong>28.</strong> 也有人認為，如果證據不足，撤銷指控是符合司法程序的。<br/><em>Others argued that if evidence is insufficient, dropping charges aligns with legal procedure.</em></p>
-<p><strong>29.</strong> 無論結果如何，這都再次提醒我們，政治世界從來不缺戲劇性。<br/><em>Regardless of the outcome, this again reminds us that the political world is never short of drama.</em></p>
-<p><strong>30.</strong> 期待後續發展，看這場政治大戲如何收場。<br/><em>We look forward to further developments, to see how this political drama concludes.</em></p>
-<p><strong>31.</strong> 好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual daily digest.</em></p>
-<p><strong>32.</strong> 感謝您的收聽，別忘了訂閱我們的頻道，我們下次節目再見囉！<br/><em>Thank you for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll catch you next time!</em></p>]]></content:encoded>
+<p><strong>1. </strong>嗨，各位聽眾，歡迎收聽二零二六年十一月二十六日的每日五分鐘雙語精華。<br/><em>Hey everyone, welcome to today&#x27;s five-minute bilingual daily digest on November twenty-sixth, two thousand twenty-six.</em></p>
+<p><strong>2. </strong>我是你們的主持人，今天我們要聊聊人類的太空防禦、全球貿易戰，還有政治人物的法庭戲碼。<br/><em>I&#x27;m your host, and today we&#x27;ll discuss humanity&#x27;s space defense, global trade wars, and political courtroom dramas.</em></p>
+<p><strong>3. </strong>準備好了嗎？跟我們一起用中英雙語，輕鬆掌握全球脈動吧！<br/><em>Ready? Let&#x27;s effortlessly grasp global happenings with our bilingual segments!</em></p>
+<p><strong>4. </strong>首先，來看看一個超酷的科學新聞，關於我們地球的太空防禦計畫。<br/><em>First up, let&#x27;s dive into some super cool science news about our planet&#x27;s space defense program.</em></p>
+<p><strong>5. </strong>四年前，NASA的DART任務成功撞擊了小行星Dimorphos，改變了它的軌道。<br/><em>Four years ago, NASA&#x27;s DART mission successfully impacted the asteroid Dimorphos, altering its orbit.</em></p>
+<p><strong>6. </strong>最新影像顯示，這次撞擊在小行星表面留下了一個體育場大小的巨大隕石坑。<br/><em>New images reveal the impact left a stadium-sized crater on the asteroid&#x27;s surface.</em></p>
+<p><strong>7. </strong>這證明了人類確實有能力保護地球，避免未來可能的小行星撞擊危機。<br/><em>This proves humanity can indeed protect Earth from potential future asteroid impact threats.</em></p>
+<p><strong>8. </strong>Reddit網友們都嗨翻了，有人說：「別惹地球，我們有太空武器！」<br/><em>Reddit users are thrilled, with one saying: &quot;Don&#x27;t mess with Earth, we have space weapons!&quot;</em></p>
+<p><strong>9. </strong>也有人開玩笑說：「希望我們撞的是對的石頭，而不是讓它偏向我們。」<br/><em>Others joked: &quot;Hope we hit the right rock, and didn&#x27;t just steer it towards us instead.&quot;</em></p>
+<p><strong>10. </strong>這次任務真是太振奮人心了，讓我們對未來充滿希望。<br/><em>This mission is truly inspiring, filling us with great hope for the future.</em></p>
+<p><strong>11. </strong>感覺就像是科幻電影情節，但這次它是真實發生的呢！<br/><em>It feels like a sci-fi movie plot, but this time, it&#x27;s actually happening!</em></p>
+<p><strong>12. </strong>人類文明又向前邁進了一大步，真棒。<br/><em>Human civilization has taken another huge leap forward, which is fantastic.</em></p>
+<p><strong>13. </strong>接下來，我們把焦點轉向國際經濟，美國宣布對多國祭出新的關稅。<br/><em>Next, let&#x27;s shift our focus to international economics, as the US announced new tariffs on several countries.</em></p>
+<p><strong>14. </strong>這次受影響的包括中國和歐盟等美國主要貿易夥伴。<br/><em>Key US trading partners, including China and the EU, are among those affected this time.</em></p>
+<p><strong>15. </strong>這消息一出，全球股市都緊張了起來，大家都在觀望後續影響。<br/><em>This news has global stock markets on edge, with everyone watching for subsequent effects.</em></p>
+<p><strong>16. </strong>Reddit網友們對此議論紛紛，有人擔心這會引發新一輪的貿易戰。<br/><em>Reddit users are buzzing about this, with some worrying it will trigger a new round of trade wars.</em></p>
+<p><strong>17. </strong>有人質疑：「這些關稅最終會由誰來買單？還不是消費者嗎？」<br/><em>Someone questioned: &quot;Who ultimately pays for these tariffs? Isn&#x27;t it just the consumers?&quot;</em></p>
+<p><strong>18. </strong>也有人認為，這是保護國內產業的必要手段，雖然短期會有陣痛。<br/><em>Others believe it&#x27;s a necessary measure to protect domestic industries, despite short-term pain.</em></p>
+<p><strong>19. </strong>無論如何，這都將對全球供應鏈和物價產生深遠的影響。<br/><em>Regardless, this will have a profound impact on global supply chains and prices.</em></p>
+<p><strong>20. </strong>貿易政策的角力，總是牽動著每個人的荷包啊。<br/><em>The struggle over trade policies always affects everyone&#x27;s wallets.</em></p>
+<p><strong>21. </strong>希望各國能找到平衡點，避免不必要的經濟衝擊。<br/><em>Hopefully, countries can find a balance to avoid unnecessary economic shocks.</em></p>
+<p><strong>22. </strong>最後，來看看一則國際政治新聞，關於以色列總理納坦雅胡的貪腐案。<br/><em>Finally, let&#x27;s look at an international political news story regarding Israeli Prime Minister Netanyahu&#x27;s corruption case.</em></p>
+<p><strong>23. </strong>根據報導，以色列法官建議撤銷對他最嚴重的幾項指控。<br/><em>According to reports, Israeli judges recommended dropping the most serious charges against him.</em></p>
+<p><strong>24. </strong>這讓納坦雅胡鬆了一口氣，他表示這場審判應該就此結束了。<br/><em>This comes as a relief to Netanyahu, who stated that his trial should now conclude.</em></p>
+<p><strong>25. </strong>但這也引發了外界對司法獨立性和政治影響的討論。<br/><em>However, this has also sparked discussions about judicial independence and political influence.</em></p>
+<p><strong>26. </strong>Reddit上，許多網友對此持懷疑態度，覺得政治人物總能全身而退。<br/><em>On Reddit, many users are skeptical, feeling politicians always manage to get off scot-free.</em></p>
+<p><strong>27. </strong>有人諷刺說：「看吧，權力果然是最好的辯護律師。」<br/><em>One sarcastically commented: &quot;See, power truly is the best defense lawyer.&quot;</em></p>
+<p><strong>28. </strong>也有人認為，如果證據不足，撤銷指控是符合司法程序的。<br/><em>Others argued that if evidence is insufficient, dropping charges aligns with legal procedure.</em></p>
+<p><strong>29. </strong>無論結果如何，這都再次提醒我們，政治世界從來不缺戲劇性。<br/><em>Regardless of the outcome, this again reminds us that the political world is never short of drama.</em></p>
+<p><strong>30. </strong>期待後續發展，看這場政治大戲如何收場。<br/><em>We look forward to further developments, to see how this political drama concludes.</em></p>
+<p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual daily digest.</em></p>
+<p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們下次節目再見囉！<br/><em>Thank you for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll catch you next time!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 04:52:13 +0000</pubDate>
@@ -224,36 +269,36 @@
 <li><a href="https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&amp;at_campaign=rss">Indian government has &#x27;lost the plot&#x27;, says &#x27;cockroach&#x27; leader barred from UK flight</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 哈囉！各位聽眾朋友，歡迎收聽二零二六年十一月二十五日的每日五分鐘雙語精華。<br/><em>Hello everyone! Welcome to today&#x27;s five-minute bilingual highlights on November twenty-fifth, two thousand twenty-six.</em></p>
-<p><strong>2.</strong> 我是你們風趣的雙語主持人，今天我們要聊聊 Reddit 上最熱門、最引人入勝的話題。<br/><em>I&#x27;m your fun bilingual host, and today we&#x27;re diving into Reddit&#x27;s hottest and most captivating topics.</em></p>
-<p><strong>3.</strong> 準備好探索 Nvidia 的風暴、移民命運轉折，還有那位被稱作「蟑螂」的印度領袖嗎？<br/><em>Ready to explore Nvidia&#x27;s storm, an immigrant&#x27;s fate, and the Indian leader dubbed &#x27;cockroach&#x27;?</em></p>
-<p><strong>4.</strong> 首先，我們來看看科技巨頭 Nvidia 的麻煩事，股價跌了七個百分點呢！<br/><em>First up, let&#x27;s talk about tech giant Nvidia&#x27;s recent troubles; their stock price actually dropped seven percent!</em></p>
-<p><strong>5.</strong> 美國司法部長被追問關於前總統川普介入黃先生復職的調查，但他卻閃爍其詞。<br/><em>The US Attorney General dodged questions about former President Trump&#x27;s involvement in Mr. Huang&#x27;s reinstatement.</em></p>
-<p><strong>6.</strong> 這讓大家都在猜，到底川普在 Nvidia 的高層人事變動中扮演了什麼角色？<br/><em>Everyone&#x27;s wondering what role Trump played in Nvidia&#x27;s executive personnel changes.</em></p>
-<p><strong>7.</strong> Reddit 網友們當然沒放過這個機會，有人說：「難道川普現在也想當科技大亨了嗎？」<br/><em>Reddit users, of course, seized the opportunity; one joked, &#x27;Is Trump trying to be a tech mogul now?&#x27;</em></p>
-<p><strong>8.</strong> 還有人開玩笑說：「黃先生的職位，大概是史上最昂貴的『實習生』吧！」<br/><em>Another quipped, &#x27;Mr. Huang&#x27;s position must be the most expensive &#x27;internship&#x27; in history!&#x27;</em></p>
-<p><strong>9.</strong> 這場調查讓 Nvidia 股價受到衝擊，也讓市場對其未來發展充滿不確定性。<br/><em>This investigation has hit Nvidia&#x27;s stock and created market uncertainty about its future.</em></p>
-<p><strong>10.</strong> 這也再次證明，政治和商業總是難分難捨啊！<br/><em>It just goes to show you, politics and business are always intertwined!</em></p>
-<p><strong>11.</strong> 接下來，我們把目光轉向一位名叫基爾馬·阿布雷戈·加西亞的移民故事。<br/><em>Next, let&#x27;s turn our attention to the story of an immigrant named Kilmar Ábrego García.</em></p>
-<p><strong>12.</strong> 他與美國政府的驅逐出境戰役，在川普的移民政策下曾引發巨大爭議。<br/><em>His deportation battle with the US government became a flashpoint under Trump&#x27;s immigration policies.</em></p>
-<p><strong>13.</strong> 最新消息是，他將離開美國前往西班牙，這也代表他長期的抗爭終於畫下句點。<br/><em>The latest news is he&#x27;s leaving the US for Spain, marking the end of his long struggle.</em></p>
-<p><strong>14.</strong> Reddit 上有網友感嘆：「這不是勝利，這是悲哀的妥協。」<br/><em>A Reddit user lamented, &#x27;This isn&#x27;t a victory; it&#x27;s a sad compromise.&#x27;</em></p>
-<p><strong>15.</strong> 也有人說：「至少他能去一個真正歡迎他的地方。」<br/><em>Others commented, &#x27;At least he&#x27;s going somewhere he&#x27;ll truly be welcomed.&#x27;</em></p>
-<p><strong>16.</strong> 這段經歷凸顯了許多移民在美國所面臨的困境與掙扎。<br/><em>This experience highlights the difficulties and struggles many immigrants face in the US.</em></p>
-<p><strong>17.</strong> 他的故事，是關於希望、失望，以及最終尋求新開始的旅程。<br/><em>His story is about hope, disappointment, and ultimately a journey to seek a new beginning.</em></p>
-<p><strong>18.</strong> 無論你支持哪一方，這都提醒我們移民議題的複雜性與人性考量。<br/><em>Regardless of your stance, it reminds us of the complexity and human considerations in immigration.</em></p>
-<p><strong>19.</strong> 最後一個故事，絕對會讓你大開眼界！印度政府被一位領袖痛批「失去方向」。<br/><em>Our last story will absolutely blow your mind! The Indian government was slammed for &#x27;losing the plot&#x27;.</em></p>
-<p><strong>20.</strong> 這位領袖名叫索拉夫·達斯，他因為護照被標記，被禁止搭機前往英國。<br/><em>This leader, Saurav Das, was barred from a UK flight because his passport was flagged.</em></p>
-<p><strong>21.</strong> 更離譜的是，達斯先生自稱被政府官員私下稱為「蟑螂」！<br/><em>Even more outrageous, Mr. Das claims government officials privately called him a &#x27;cockroach&#x27;!</em></p>
-<p><strong>22.</strong> 這稱號簡直是聞所未聞，讓 Reddit 網友們都炸鍋了！<br/><em>This nickname is simply unheard of, and Reddit users absolutely exploded!</em></p>
-<p><strong>23.</strong> 有人笑說：「難道他們以為他是害蟲，所以不能搭飛機嗎？」<br/><em>Someone joked, &#x27;Did they think he was a pest, so he couldn&#x27;t fly?&#x27;</em></p>
-<p><strong>24.</strong> 也有人憤怒地說：「這種言論，簡直是侮辱了整個民主！」<br/><em>Others furiously stated, &#x27;Such rhetoric is an insult to democracy itself!&#x27;</em></p>
-<p><strong>25.</strong> 這起事件不僅暴露了印度政府的內部問題，也引發了對言論自由的熱烈討論。<br/><em>This incident exposes internal issues within the Indian government and sparks heated debate on free speech.</em></p>
-<p><strong>26.</strong> 誰能想到，一個看似荒謬的稱號，竟然能引發如此大的政治風波呢？<br/><em>Who would have thought such an absurd nickname could trigger such a huge political uproar?</em></p>
-<p><strong>27.</strong> 好了，今天的雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s bilingual highlights.</em></p>
-<p><strong>28.</strong> 從科技巨頭的政治糾葛，到移民的艱辛旅程，再到離譜的政治綽號。<br/><em>From tech giants&#x27; political entanglements to immigrants&#x27; tough journeys, and absurd political nicknames.</em></p>
-<p><strong>29.</strong> 希望這些精彩的故事，讓你的世界觀又多了一點點不一樣的色彩。<br/><em>I hope these exciting stories have added a little different color to your worldview.</em></p>
-<p><strong>30.</strong> 別忘了訂閱我們的頻道，下週同一時間，我們空中再見！<br/><em>Don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
+<p><strong>1. </strong>哈囉！各位聽眾朋友，歡迎收聽二零二六年十一月二十五日的每日五分鐘雙語精華。<br/><em>Hello everyone! Welcome to today&#x27;s five-minute bilingual highlights on November twenty-fifth, two thousand twenty-six.</em></p>
+<p><strong>2. </strong>我是你們風趣的雙語主持人，今天我們要聊聊 Reddit 上最熱門、最引人入勝的話題。<br/><em>I&#x27;m your fun bilingual host, and today we&#x27;re diving into Reddit&#x27;s hottest and most captivating topics.</em></p>
+<p><strong>3. </strong>準備好探索 Nvidia 的風暴、移民命運轉折，還有那位被稱作「蟑螂」的印度領袖嗎？<br/><em>Ready to explore Nvidia&#x27;s storm, an immigrant&#x27;s fate, and the Indian leader dubbed &#x27;cockroach&#x27;?</em></p>
+<p><strong>4. </strong>首先，我們來看看科技巨頭 Nvidia 的麻煩事，股價跌了七個百分點呢！<br/><em>First up, let&#x27;s talk about tech giant Nvidia&#x27;s recent troubles; their stock price actually dropped seven percent!</em></p>
+<p><strong>5. </strong>美國司法部長被追問關於前總統川普介入黃先生復職的調查，但他卻閃爍其詞。<br/><em>The US Attorney General dodged questions about former President Trump&#x27;s involvement in Mr. Huang&#x27;s reinstatement.</em></p>
+<p><strong>6. </strong>這讓大家都在猜，到底川普在 Nvidia 的高層人事變動中扮演了什麼角色？<br/><em>Everyone&#x27;s wondering what role Trump played in Nvidia&#x27;s executive personnel changes.</em></p>
+<p><strong>7. </strong>Reddit 網友們當然沒放過這個機會，有人說：「難道川普現在也想當科技大亨了嗎？」<br/><em>Reddit users, of course, seized the opportunity; one joked, &#x27;Is Trump trying to be a tech mogul now?&#x27;</em></p>
+<p><strong>8. </strong>還有人開玩笑說：「黃先生的職位，大概是史上最昂貴的『實習生』吧！」<br/><em>Another quipped, &#x27;Mr. Huang&#x27;s position must be the most expensive &#x27;internship&#x27; in history!&#x27;</em></p>
+<p><strong>9. </strong>這場調查讓 Nvidia 股價受到衝擊，也讓市場對其未來發展充滿不確定性。<br/><em>This investigation has hit Nvidia&#x27;s stock and created market uncertainty about its future.</em></p>
+<p><strong>10. </strong>這也再次證明，政治和商業總是難分難捨啊！<br/><em>It just goes to show you, politics and business are always intertwined!</em></p>
+<p><strong>11. </strong>接下來，我們把目光轉向一位名叫基爾馬·阿布雷戈·加西亞的移民故事。<br/><em>Next, let&#x27;s turn our attention to the story of an immigrant named Kilmar Ábrego García.</em></p>
+<p><strong>12. </strong>他與美國政府的驅逐出境戰役，在川普的移民政策下曾引發巨大爭議。<br/><em>His deportation battle with the US government became a flashpoint under Trump&#x27;s immigration policies.</em></p>
+<p><strong>13. </strong>最新消息是，他將離開美國前往西班牙，這也代表他長期的抗爭終於畫下句點。<br/><em>The latest news is he&#x27;s leaving the US for Spain, marking the end of his long struggle.</em></p>
+<p><strong>14. </strong>Reddit 上有網友感嘆：「這不是勝利，這是悲哀的妥協。」<br/><em>A Reddit user lamented, &#x27;This isn&#x27;t a victory; it&#x27;s a sad compromise.&#x27;</em></p>
+<p><strong>15. </strong>也有人說：「至少他能去一個真正歡迎他的地方。」<br/><em>Others commented, &#x27;At least he&#x27;s going somewhere he&#x27;ll truly be welcomed.&#x27;</em></p>
+<p><strong>16. </strong>這段經歷凸顯了許多移民在美國所面臨的困境與掙扎。<br/><em>This experience highlights the difficulties and struggles many immigrants face in the US.</em></p>
+<p><strong>17. </strong>他的故事，是關於希望、失望，以及最終尋求新開始的旅程。<br/><em>His story is about hope, disappointment, and ultimately a journey to seek a new beginning.</em></p>
+<p><strong>18. </strong>無論你支持哪一方，這都提醒我們移民議題的複雜性與人性考量。<br/><em>Regardless of your stance, it reminds us of the complexity and human considerations in immigration.</em></p>
+<p><strong>19. </strong>最後一個故事，絕對會讓你大開眼界！印度政府被一位領袖痛批「失去方向」。<br/><em>Our last story will absolutely blow your mind! The Indian government was slammed for &#x27;losing the plot&#x27;.</em></p>
+<p><strong>20. </strong>這位領袖名叫索拉夫·達斯，他因為護照被標記，被禁止搭機前往英國。<br/><em>This leader, Saurav Das, was barred from a UK flight because his passport was flagged.</em></p>
+<p><strong>21. </strong>更離譜的是，達斯先生自稱被政府官員私下稱為「蟑螂」！<br/><em>Even more outrageous, Mr. Das claims government officials privately called him a &#x27;cockroach&#x27;!</em></p>
+<p><strong>22. </strong>這稱號簡直是聞所未聞，讓 Reddit 網友們都炸鍋了！<br/><em>This nickname is simply unheard of, and Reddit users absolutely exploded!</em></p>
+<p><strong>23. </strong>有人笑說：「難道他們以為他是害蟲，所以不能搭飛機嗎？」<br/><em>Someone joked, &#x27;Did they think he was a pest, so he couldn&#x27;t fly?&#x27;</em></p>
+<p><strong>24. </strong>也有人憤怒地說：「這種言論，簡直是侮辱了整個民主！」<br/><em>Others furiously stated, &#x27;Such rhetoric is an insult to democracy itself!&#x27;</em></p>
+<p><strong>25. </strong>這起事件不僅暴露了印度政府的內部問題，也引發了對言論自由的熱烈討論。<br/><em>This incident exposes internal issues within the Indian government and sparks heated debate on free speech.</em></p>
+<p><strong>26. </strong>誰能想到，一個看似荒謬的稱號，竟然能引發如此大的政治風波呢？<br/><em>Who would have thought such an absurd nickname could trigger such a huge political uproar?</em></p>
+<p><strong>27. </strong>好了，今天的雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s bilingual highlights.</em></p>
+<p><strong>28. </strong>從科技巨頭的政治糾葛，到移民的艱辛旅程，再到離譜的政治綽號。<br/><em>From tech giants&#x27; political entanglements to immigrants&#x27; tough journeys, and absurd political nicknames.</em></p>
+<p><strong>29. </strong>希望這些精彩的故事，讓你的世界觀又多了一點點不一樣的色彩。<br/><em>I hope these exciting stories have added a little different color to your worldview.</em></p>
+<p><strong>30. </strong>別忘了訂閱我們的頻道，下週同一時間，我們空中再見！<br/><em>Don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 05:24:27 +0000</pubDate>
@@ -273,38 +318,38 @@
 <li><a href="https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&amp;at_campaign=rss">Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 歡迎收聽今天的每日五分鐘雙語新聞與 Reddit 熱門精華。<br/><em>Welcome to today&#x27;s five-minute bilingual news and Reddit hot topics highlights.</em></p>
-<p><strong>2.</strong> 今天是二零二六年十一月二十三日，我是你們的主持人。<br/><em>Today is November twenty-third, two thousand twenty-six, and I&#x27;m your host.</em></p>
-<p><strong>3.</strong> 本集為您精選了三大熱門話題，保證讓你聽得津津有味、收穫滿滿喔。<br/><em>This episode brings you three exciting hot topics that are sure to be engaging and insightful.</em></p>
-<p><strong>4.</strong> 首先，全球矚目的第三十一屆聯合國氣候變遷大會，COP三十一，竟然沒有達成重大協議。<br/><em>First up, the highly anticipated COP31 United Nations Climate Change Conference concluded without a major agreement.</em></p>
-<p><strong>5.</strong> 談判因為化石燃料的措辭爭議而破裂，甚至比原定結束日期多拖了兩天才收場。<br/><em>Talks broke down over the wording about fossil fuels, extending two days past the scheduled end.</em></p>
-<p><strong>6.</strong> 這讓許多致力於氣候行動的人們感到非常失望，畢竟地球暖化問題刻不容緩。<br/><em>Many climate activists are deeply disappointed, as global warming is an urgent issue.</em></p>
-<p><strong>7.</strong> 有網友就酸說：「每次會議都像是一場大型的豪華派對，然後什麼都沒改變。」<br/><em>One netizen sarcastically commented, &quot;Every conference feels like a big fancy party where nothing ever changes.&quot;</em></p>
-<p><strong>8.</strong> 另一位則諷刺地寫道：「化石燃料公司大概正在開香檳慶祝吧？」<br/><em>Another cynically wrote, &quot;I bet fossil fuel companies are popping champagne bottles right now.&quot;</em></p>
-<p><strong>9.</strong> 也有人認為，這是人類自私的本性使然，短期利益總是優先於長遠目標。<br/><em>Some believe this reflects human selfishness, where short-term gains always outweigh long-term goals.</em></p>
-<p><strong>10.</strong> 的確，如何在經濟發展與環境保護之間取得平衡，一直是個世紀難題。<br/><em>Indeed, balancing economic development with environmental protection remains a century-old challenge.</em></p>
-<p><strong>11.</strong> 但我們真的能再拖延下去嗎？地球的未來可等不起。<br/><em>But can we really afford further delays? The planet&#x27;s future cannot wait.</em></p>
-<p><strong>12.</strong> 希望下一次的氣候峰會能有更實質的進展，別再讓大家失望了。<br/><em>Hopefully, the next climate summit will make more substantial progress and not disappoint us again.</em></p>
-<p><strong>13.</strong> 接下來，我們來聊聊舊金山的人工智慧熱潮，但這股熱潮似乎也伴隨著泡沫化的擔憂。<br/><em>Next, let&#x27;s talk about San Francisco&#x27;s artificial intelligence boom, which is accompanied by fears of a bubble.</em></p>
-<p><strong>14.</strong> 許多身處 AI 產業核心的員工，都擔心這個產業可能過熱了，會不會重蹈網路泡沫的覆轍呢？<br/><em>Many AI industry employees worry the sector is overheated, fearing a repeat of the dot-com bubble.</em></p>
-<p><strong>15.</strong> Reddit 上有網友說：「我每天都看到新的 AI 新創公司成立，但它們真的有實際產品嗎？」<br/><em>On Reddit, a user commented, &quot;I see new AI startups daily, but do they actually have viable products?&quot;</em></p>
-<p><strong>16.</strong> 也有人分享自身經驗：「我朋友拿到一份高薪 AI 工作，結果兩個月後公司就倒了。」<br/><em>Someone else shared, &quot;My friend got a high-paying AI job, but the company folded two months later.&quot;</em></p>
-<p><strong>17.</strong> 當然，也有樂觀派認為，AI 技術是真正能改變世界的，泡沫破裂只是汰弱留強的過程。<br/><em>Of course, optimists believe AI technology is truly world-changing, and a bubble burst simply weeds out the weak.</em></p>
-<p><strong>18.</strong> 他們覺得，這就像當年網路剛興起時一樣，總會有一波洗牌期。<br/><em>They feel it&#x27;s similar to the early days of the internet, with an inevitable shakeout period.</em></p>
-<p><strong>19.</strong> 不過，也有人警告，這次的 AI 泡沫可能比網路泡沫影響範圍更廣，因為它涉及了更多行業。<br/><em>However, some warn this AI bubble could be broader than the dot-com one, affecting more industries.</em></p>
-<p><strong>20.</strong> 無論如何，這股 AI 熱潮確實讓人又愛又怕，期待它帶來創新，也擔心市場的波動。<br/><em>Regardless, this AI craze is both exciting and concerning, bringing innovation while also market volatility.</em></p>
-<p><strong>21.</strong> 你怎麼看呢？你覺得 AI 產業是前景一片光明，還是即將面臨考驗呢？<br/><em>What are your thoughts? Do you think the AI industry faces a bright future or an impending test?</em></p>
-<p><strong>22.</strong> 最後，讓我們把目光轉向烏克蘭，一個令人心碎卻又充滿希望的故事。<br/><em>Finally, let&#x27;s turn our attention to Ukraine for a heartbreaking yet hopeful story.</em></p>
-<p><strong>23.</strong> 俄羅斯空襲後數小時，一名七歲男童奇蹟般地從瓦礫堆中被救出。<br/><em>Hours after a Russian strike, a seven-year-old boy was miraculously rescued alive from rubble.</em></p>
-<p><strong>24.</strong> 這次襲擊造成至少九人死亡，救援人員仍在努力搜尋失蹤者。<br/><em>The attack killed at least nine people, with rescuers still searching for those missing.</em></p>
-<p><strong>25.</strong> 這消息讓 Reddit 網友們心疼不已，紛紛為受害者祈禱，也為小男孩的生還感到欣慰。<br/><em>This news deeply moved Reddit users, who prayed for victims and rejoiced at the boy&#x27;s survival.</em></p>
-<p><strong>26.</strong> 有人留言說：「在這麼可怕的悲劇中，能聽到這樣的好消息真是太棒了。」<br/><em>One comment read, &quot;It&#x27;s wonderful to hear such good news amidst such a terrible tragedy.&quot;</em></p>
-<p><strong>27.</strong> 另一位則感嘆：「戰爭真是殘酷，但人性的光輝總能在最黑暗的時刻閃耀。」<br/><em>Another lamented, &quot;War is brutal, but the light of humanity always shines brightest in the darkest times.&quot;</em></p>
-<p><strong>28.</strong> 救援人員的努力也獲得了高度讚揚，他們不顧危險，在瓦礫中爭分奪秒地搜救。<br/><em>Rescuers also received high praise for their dangerous, minute-by-minute search in the rubble.</em></p>
-<p><strong>29.</strong> 雖然戰爭的陰影依然籠罩，但這小小的奇蹟，無疑為烏克蘭人民帶來了一絲溫暖與希望。<br/><em>Though the shadow of war persists, this small miracle undoubtedly brings a glimmer of warmth and hope to the Ukrainian people.</em></p>
-<p><strong>30.</strong> 願和平早日降臨，也願所有受苦的人們都能得到安寧。<br/><em>May peace come soon, and may all who suffer find solace.</em></p>
-<p><strong>31.</strong> 好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that concludes today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
-<p><strong>32.</strong> 感謝您的收聽，別忘了訂閱我們的頻道，我們明天同一時間空中再會囉！<br/><em>Thank you for listening, remember to subscribe to our channel, and we&#x27;ll meet again tomorrow!</em></p>]]></content:encoded>
+<p><strong>1. </strong>歡迎收聽今天的每日五分鐘雙語新聞與 Reddit 熱門精華。<br/><em>Welcome to today&#x27;s five-minute bilingual news and Reddit hot topics highlights.</em></p>
+<p><strong>2. </strong>今天是二零二六年十一月二十三日，我是你們的主持人。<br/><em>Today is November twenty-third, two thousand twenty-six, and I&#x27;m your host.</em></p>
+<p><strong>3. </strong>本集為您精選了三大熱門話題，保證讓你聽得津津有味、收穫滿滿喔。<br/><em>This episode brings you three exciting hot topics that are sure to be engaging and insightful.</em></p>
+<p><strong>4. </strong>首先，全球矚目的第三十一屆聯合國氣候變遷大會，COP三十一，竟然沒有達成重大協議。<br/><em>First up, the highly anticipated COP31 United Nations Climate Change Conference concluded without a major agreement.</em></p>
+<p><strong>5. </strong>談判因為化石燃料的措辭爭議而破裂，甚至比原定結束日期多拖了兩天才收場。<br/><em>Talks broke down over the wording about fossil fuels, extending two days past the scheduled end.</em></p>
+<p><strong>6. </strong>這讓許多致力於氣候行動的人們感到非常失望，畢竟地球暖化問題刻不容緩。<br/><em>Many climate activists are deeply disappointed, as global warming is an urgent issue.</em></p>
+<p><strong>7. </strong>有網友就酸說：「每次會議都像是一場大型的豪華派對，然後什麼都沒改變。」<br/><em>One netizen sarcastically commented, &quot;Every conference feels like a big fancy party where nothing ever changes.&quot;</em></p>
+<p><strong>8. </strong>另一位則諷刺地寫道：「化石燃料公司大概正在開香檳慶祝吧？」<br/><em>Another cynically wrote, &quot;I bet fossil fuel companies are popping champagne bottles right now.&quot;</em></p>
+<p><strong>9. </strong>也有人認為，這是人類自私的本性使然，短期利益總是優先於長遠目標。<br/><em>Some believe this reflects human selfishness, where short-term gains always outweigh long-term goals.</em></p>
+<p><strong>10. </strong>的確，如何在經濟發展與環境保護之間取得平衡，一直是個世紀難題。<br/><em>Indeed, balancing economic development with environmental protection remains a century-old challenge.</em></p>
+<p><strong>11. </strong>但我們真的能再拖延下去嗎？地球的未來可等不起。<br/><em>But can we really afford further delays? The planet&#x27;s future cannot wait.</em></p>
+<p><strong>12. </strong>希望下一次的氣候峰會能有更實質的進展，別再讓大家失望了。<br/><em>Hopefully, the next climate summit will make more substantial progress and not disappoint us again.</em></p>
+<p><strong>13. </strong>接下來，我們來聊聊舊金山的人工智慧熱潮，但這股熱潮似乎也伴隨著泡沫化的擔憂。<br/><em>Next, let&#x27;s talk about San Francisco&#x27;s artificial intelligence boom, which is accompanied by fears of a bubble.</em></p>
+<p><strong>14. </strong>許多身處 AI 產業核心的員工，都擔心這個產業可能過熱了，會不會重蹈網路泡沫的覆轍呢？<br/><em>Many AI industry employees worry the sector is overheated, fearing a repeat of the dot-com bubble.</em></p>
+<p><strong>15. </strong>Reddit 上有網友說：「我每天都看到新的 AI 新創公司成立，但它們真的有實際產品嗎？」<br/><em>On Reddit, a user commented, &quot;I see new AI startups daily, but do they actually have viable products?&quot;</em></p>
+<p><strong>16. </strong>也有人分享自身經驗：「我朋友拿到一份高薪 AI 工作，結果兩個月後公司就倒了。」<br/><em>Someone else shared, &quot;My friend got a high-paying AI job, but the company folded two months later.&quot;</em></p>
+<p><strong>17. </strong>當然，也有樂觀派認為，AI 技術是真正能改變世界的，泡沫破裂只是汰弱留強的過程。<br/><em>Of course, optimists believe AI technology is truly world-changing, and a bubble burst simply weeds out the weak.</em></p>
+<p><strong>18. </strong>他們覺得，這就像當年網路剛興起時一樣，總會有一波洗牌期。<br/><em>They feel it&#x27;s similar to the early days of the internet, with an inevitable shakeout period.</em></p>
+<p><strong>19. </strong>不過，也有人警告，這次的 AI 泡沫可能比網路泡沫影響範圍更廣，因為它涉及了更多行業。<br/><em>However, some warn this AI bubble could be broader than the dot-com one, affecting more industries.</em></p>
+<p><strong>20. </strong>無論如何，這股 AI 熱潮確實讓人又愛又怕，期待它帶來創新，也擔心市場的波動。<br/><em>Regardless, this AI craze is both exciting and concerning, bringing innovation while also market volatility.</em></p>
+<p><strong>21. </strong>你怎麼看呢？你覺得 AI 產業是前景一片光明，還是即將面臨考驗呢？<br/><em>What are your thoughts? Do you think the AI industry faces a bright future or an impending test?</em></p>
+<p><strong>22. </strong>最後，讓我們把目光轉向烏克蘭，一個令人心碎卻又充滿希望的故事。<br/><em>Finally, let&#x27;s turn our attention to Ukraine for a heartbreaking yet hopeful story.</em></p>
+<p><strong>23. </strong>俄羅斯空襲後數小時，一名七歲男童奇蹟般地從瓦礫堆中被救出。<br/><em>Hours after a Russian strike, a seven-year-old boy was miraculously rescued alive from rubble.</em></p>
+<p><strong>24. </strong>這次襲擊造成至少九人死亡，救援人員仍在努力搜尋失蹤者。<br/><em>The attack killed at least nine people, with rescuers still searching for those missing.</em></p>
+<p><strong>25. </strong>這消息讓 Reddit 網友們心疼不已，紛紛為受害者祈禱，也為小男孩的生還感到欣慰。<br/><em>This news deeply moved Reddit users, who prayed for victims and rejoiced at the boy&#x27;s survival.</em></p>
+<p><strong>26. </strong>有人留言說：「在這麼可怕的悲劇中，能聽到這樣的好消息真是太棒了。」<br/><em>One comment read, &quot;It&#x27;s wonderful to hear such good news amidst such a terrible tragedy.&quot;</em></p>
+<p><strong>27. </strong>另一位則感嘆：「戰爭真是殘酷，但人性的光輝總能在最黑暗的時刻閃耀。」<br/><em>Another lamented, &quot;War is brutal, but the light of humanity always shines brightest in the darkest times.&quot;</em></p>
+<p><strong>28. </strong>救援人員的努力也獲得了高度讚揚，他們不顧危險，在瓦礫中爭分奪秒地搜救。<br/><em>Rescuers also received high praise for their dangerous, minute-by-minute search in the rubble.</em></p>
+<p><strong>29. </strong>雖然戰爭的陰影依然籠罩，但這小小的奇蹟，無疑為烏克蘭人民帶來了一絲溫暖與希望。<br/><em>Though the shadow of war persists, this small miracle undoubtedly brings a glimmer of warmth and hope to the Ukrainian people.</em></p>
+<p><strong>30. </strong>願和平早日降臨，也願所有受苦的人們都能得到安寧。<br/><em>May peace come soon, and may all who suffer find solace.</em></p>
+<p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that concludes today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
+<p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們明天同一時間空中再會囉！<br/><em>Thank you for listening, remember to subscribe to our channel, and we&#x27;ll meet again tomorrow!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 03:41:35 +0000</pubDate>
@@ -324,38 +369,38 @@
 <li><a href="https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&amp;at_campaign=rss">Europe ready for talks with Russia on ending war in Ukraine, leaders say</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 嗨，各位親愛的聽眾，歡迎收聽今天的《每日五分鐘雙語精華》！我是你們的主持人。<br/><em>Hey there, awesome listeners! Welcome to today&#x27;s &quot;Five-Minute Bilingual Bites&quot;! I&#x27;m your host.</em></p>
-<p><strong>2.</strong> 今天是二零二六年十一月二十日，我們精選了三則熱門話題，保證讓你聽得津津有味。<br/><em>It&#x27;s November twentieth, two thousand twenty-six, and we&#x27;ve picked three hot topics that are guaranteed to keep you hooked.</em></p>
-<p><strong>3.</strong> 從AI巨頭上市，到全球領袖峰會，再到烏克蘭和談，精彩內容馬上開始！<br/><em>From an AI giant&#x27;s IPO, to a global leaders&#x27; summit, and Ukraine peace talks, exciting content starts now!</em></p>
-<p><strong>4.</strong> 首先，我們來聊聊科技界的大新聞：AI新創公司 Anthropic 終於公開上市了！<br/><em>First up, let&#x27;s talk about big tech news: the AI startup Anthropic has finally gone public!</em></p>
-<p><strong>5.</strong> 這是第一家純粹的 AI 公司上市，意義非凡，讓它成為全球最有價值的公司之一。<br/><em>It&#x27;s the first pure AI company to be publicly listed, making it one of the world&#x27;s most valuable companies.</em></p>
-<p><strong>6.</strong> 這麼大的動作，Reddit 上的網友當然吵翻天啦！有人說這是新時代的開端。<br/><em>With such a big move, Reddit users are naturally buzzing! Some are calling it the dawn of a new era.</em></p>
-<p><strong>7.</strong> 但也有人酸說：「又一家 AI 公司要搶我飯碗？我還沒準備好被機器人取代欸！」<br/><em>But others sarcastically commented, &quot;Oh, another AI company to take my job? I&#x27;m not ready to be replaced by robots yet!&quot;</em></p>
-<p><strong>8.</strong> 有網友開玩笑說，要是 AI 股價跌了，是不是代表機器人會集體罷工？想像那畫面。<br/><em>One user joked, &quot;If AI stocks drop, does that mean robots will go on strike?&quot; Just imagine that scene.</em></p>
-<p><strong>9.</strong> 大家都很關心，這代表 AI 泡沫要來了，還是說這只是冰山一角呢？<br/><em>Everyone&#x27;s wondering if this signals an AI bubble, or if it&#x27;s just the tip of the iceberg.</em></p>
-<p><strong>10.</strong> 不過，更多人則是看好 AI 的未來，覺得這將徹底改變我們的生活方式。<br/><em>However, many are more optimistic about AI&#x27;s future, believing it will fundamentally change our way of life.</em></p>
-<p><strong>11.</strong> 不管怎麼說，Anthropic 上市，確實為整個 AI 產業立下重要里程碑。<br/><em>Either way, Anthropic&#x27;s IPO certainly marks a significant milestone for the entire AI industry.</em></p>
-<p><strong>12.</strong> 接下來，就看這些 AI 到底能帶來多大的驚喜，還是會變成驚嚇了！<br/><em>Now, we&#x27;ll just have to see how much surprise, or perhaps shock, these AIs will bring!</em></p>
-<p><strong>13.</strong> 接著，我們看重量級國際新聞：川普、普丁和習近平三位領袖，史無前例地舉行三方會談！<br/><em>Next, let&#x27;s dive into some heavy international news: Trump, Putin, and Xi have held an unprecedented trilateral meeting!</em></p>
-<p><strong>14.</strong> 他們會後還共同發表了一份「和平宣言」，這簡直是跌破大家眼鏡。<br/><em>Afterward, they even jointly released a &quot;peace declaration,&quot; which completely caught everyone off guard.</em></p>
-<p><strong>15.</strong> 雖然這三位元首之前有過一對一會面，但這是他們第一次坐下來一起討論。<br/><em>While these three leaders have met one-on-one before, this was their first time sitting down for a trilateral discussion.</em></p>
-<p><strong>16.</strong> 聽到「和平宣言」這幾個字，Reddit 上的鄉民們馬上就炸鍋了。<br/><em>Upon hearing the words &quot;peace declaration,&quot; netizens on Reddit immediately exploded.</em></p>
-<p><strong>17.</strong> 有人吐槽：「這『和平』宣言聽起來有點毛毛的，該不會是世界末日宣言吧？」<br/><em>One user quipped, &quot;Why does this &#x27;peace&#x27; declaration sound a bit unsettling? It&#x27;s not a doomsday declaration, is it?&quot;</em></p>
-<p><strong>18.</strong> 也有人犀利評論：「三位權力最大領導人，談的真是和平？還是權力分配？」<br/><em>Another sharply commented, &quot;Three of the most powerful leaders meeting, are they truly discussing peace, or just power distribution?&quot;</em></p>
-<p><strong>19.</strong> 不過，也有少數人抱持樂觀態度，覺得這至少是個開始，總比劍拔弩張好。<br/><em>However, a few remain optimistic, feeling it&#x27;s at least a start, better than constant tension.</em></p>
-<p><strong>20.</strong> 但大部分的網友都對這個「和平宣言」的實際效果，抱持著高度的懷疑。<br/><em>But most Reddit users are highly skeptical about the actual effectiveness of this &quot;peace declaration.&quot;</em></p>
-<p><strong>21.</strong> 畢竟，歷史告訴我們，重要的不是說了什麼，而是做了什麼，對吧？<br/><em>After all, history tells us it&#x27;s not about what&#x27;s said, but what&#x27;s done, right?</em></p>
-<p><strong>22.</strong> 最後，我們把目光轉向烏克蘭戰事，歐洲領袖們終於表示，準備好與俄羅斯和談了。<br/><em>Finally, let&#x27;s turn our attention to the war in Ukraine, as European leaders have finally stated they&#x27;re ready for peace talks with Russia.</em></p>
-<p><strong>23.</strong> 烏克蘭的歐洲盟友們在柏林峰會表示，已形成一個「團結」的談判立場。<br/><em>Ukraine&#x27;s European allies, at a summit in Berlin, announced they&#x27;ve formed a &quot;united&quot; negotiating position.</em></p>
-<p><strong>24.</strong> 這消息一出，Reddit 上也是一片譁然，大家對此看法兩極。<br/><em>As soon as this news broke, Reddit was also abuzz, with opinions sharply divided.</em></p>
-<p><strong>25.</strong> 有網友很激動地說：「終於！等這句話等好久了，希望真的能帶來和平！」<br/><em>One user excitedly said, &quot;Finally! I&#x27;ve been waiting for this for so long; I hope it truly brings peace!&quot;</em></p>
-<p><strong>26.</strong> 但更多人潑冷水：「『準備好了』不代表談成，過去教訓還不夠多嗎？」<br/><em>But many were more cynical, saying, &quot;&#x27;Ready&#x27; doesn&#x27;t mean it&#x27;ll happen. Haven&#x27;t we learned enough from past lessons?&quot;</em></p>
-<p><strong>27.</strong> 有網友務實指出，關鍵在於俄羅斯誠意，以及談判的條件是什麼。<br/><em>Another user pragmatically pointed out that the key lies in Russia&#x27;s sincerity and the terms of negotiation.</em></p>
-<p><strong>28.</strong> 畢竟，戰爭打了這麼久，光是說要談判，距離真正的停火還有很長一段路。<br/><em>After all, the war has dragged on for so long; just saying &quot;ready to talk&quot; is still a long way from a real ceasefire.</em></p>
-<p><strong>29.</strong> 大家觀望，這次「團結」立場，能否為烏克蘭帶來一線和平曙光。<br/><em>Everyone is watching to see if this &quot;united&quot; stance can truly bring a glimmer of hope for peace to Ukraine.</em></p>
-<p><strong>30.</strong> 只能說，期待歸期待，但現實總是殘酷的，希望這次能有個好結果。<br/><em>All we can say is, hope is one thing, but reality is often harsh; let&#x27;s hope for a good outcome this time.</em></p>
-<p><strong>31.</strong> 好的，今天的《每日五分鐘雙語精華》到這邊告一段落，感謝收聽。<br/><em>Alright, that brings us to the end of today&#x27;s &quot;Five-Minute Bilingual Bites.&quot; Thanks for tuning in!</em></p>
-<p><strong>32.</strong> 別忘了訂閱頻道，下週同一時間，我們再用最有趣的方式，帶你掌握全球脈動！<br/><em>Don&#x27;t forget to subscribe to our channel! Next week, same time, we&#x27;ll bring you global updates in the most entertaining way!</em></p>]]></content:encoded>
+<p><strong>1. </strong>嗨，各位親愛的聽眾，歡迎收聽今天的《每日五分鐘雙語精華》！我是你們的主持人。<br/><em>Hey there, awesome listeners! Welcome to today&#x27;s &quot;Five-Minute Bilingual Bites&quot;! I&#x27;m your host.</em></p>
+<p><strong>2. </strong>今天是二零二六年十一月二十日，我們精選了三則熱門話題，保證讓你聽得津津有味。<br/><em>It&#x27;s November twentieth, two thousand twenty-six, and we&#x27;ve picked three hot topics that are guaranteed to keep you hooked.</em></p>
+<p><strong>3. </strong>從AI巨頭上市，到全球領袖峰會，再到烏克蘭和談，精彩內容馬上開始！<br/><em>From an AI giant&#x27;s IPO, to a global leaders&#x27; summit, and Ukraine peace talks, exciting content starts now!</em></p>
+<p><strong>4. </strong>首先，我們來聊聊科技界的大新聞：AI新創公司 Anthropic 終於公開上市了！<br/><em>First up, let&#x27;s talk about big tech news: the AI startup Anthropic has finally gone public!</em></p>
+<p><strong>5. </strong>這是第一家純粹的 AI 公司上市，意義非凡，讓它成為全球最有價值的公司之一。<br/><em>It&#x27;s the first pure AI company to be publicly listed, making it one of the world&#x27;s most valuable companies.</em></p>
+<p><strong>6. </strong>這麼大的動作，Reddit 上的網友當然吵翻天啦！有人說這是新時代的開端。<br/><em>With such a big move, Reddit users are naturally buzzing! Some are calling it the dawn of a new era.</em></p>
+<p><strong>7. </strong>但也有人酸說：「又一家 AI 公司要搶我飯碗？我還沒準備好被機器人取代欸！」<br/><em>But others sarcastically commented, &quot;Oh, another AI company to take my job? I&#x27;m not ready to be replaced by robots yet!&quot;</em></p>
+<p><strong>8. </strong>有網友開玩笑說，要是 AI 股價跌了，是不是代表機器人會集體罷工？想像那畫面。<br/><em>One user joked, &quot;If AI stocks drop, does that mean robots will go on strike?&quot; Just imagine that scene.</em></p>
+<p><strong>9. </strong>大家都很關心，這代表 AI 泡沫要來了，還是說這只是冰山一角呢？<br/><em>Everyone&#x27;s wondering if this signals an AI bubble, or if it&#x27;s just the tip of the iceberg.</em></p>
+<p><strong>10. </strong>不過，更多人則是看好 AI 的未來，覺得這將徹底改變我們的生活方式。<br/><em>However, many are more optimistic about AI&#x27;s future, believing it will fundamentally change our way of life.</em></p>
+<p><strong>11. </strong>不管怎麼說，Anthropic 上市，確實為整個 AI 產業立下重要里程碑。<br/><em>Either way, Anthropic&#x27;s IPO certainly marks a significant milestone for the entire AI industry.</em></p>
+<p><strong>12. </strong>接下來，就看這些 AI 到底能帶來多大的驚喜，還是會變成驚嚇了！<br/><em>Now, we&#x27;ll just have to see how much surprise, or perhaps shock, these AIs will bring!</em></p>
+<p><strong>13. </strong>接著，我們看重量級國際新聞：川普、普丁和習近平三位領袖，史無前例地舉行三方會談！<br/><em>Next, let&#x27;s dive into some heavy international news: Trump, Putin, and Xi have held an unprecedented trilateral meeting!</em></p>
+<p><strong>14. </strong>他們會後還共同發表了一份「和平宣言」，這簡直是跌破大家眼鏡。<br/><em>Afterward, they even jointly released a &quot;peace declaration,&quot; which completely caught everyone off guard.</em></p>
+<p><strong>15. </strong>雖然這三位元首之前有過一對一會面，但這是他們第一次坐下來一起討論。<br/><em>While these three leaders have met one-on-one before, this was their first time sitting down for a trilateral discussion.</em></p>
+<p><strong>16. </strong>聽到「和平宣言」這幾個字，Reddit 上的鄉民們馬上就炸鍋了。<br/><em>Upon hearing the words &quot;peace declaration,&quot; netizens on Reddit immediately exploded.</em></p>
+<p><strong>17. </strong>有人吐槽：「這『和平』宣言聽起來有點毛毛的，該不會是世界末日宣言吧？」<br/><em>One user quipped, &quot;Why does this &#x27;peace&#x27; declaration sound a bit unsettling? It&#x27;s not a doomsday declaration, is it?&quot;</em></p>
+<p><strong>18. </strong>也有人犀利評論：「三位權力最大領導人，談的真是和平？還是權力分配？」<br/><em>Another sharply commented, &quot;Three of the most powerful leaders meeting, are they truly discussing peace, or just power distribution?&quot;</em></p>
+<p><strong>19. </strong>不過，也有少數人抱持樂觀態度，覺得這至少是個開始，總比劍拔弩張好。<br/><em>However, a few remain optimistic, feeling it&#x27;s at least a start, better than constant tension.</em></p>
+<p><strong>20. </strong>但大部分的網友都對這個「和平宣言」的實際效果，抱持著高度的懷疑。<br/><em>But most Reddit users are highly skeptical about the actual effectiveness of this &quot;peace declaration.&quot;</em></p>
+<p><strong>21. </strong>畢竟，歷史告訴我們，重要的不是說了什麼，而是做了什麼，對吧？<br/><em>After all, history tells us it&#x27;s not about what&#x27;s said, but what&#x27;s done, right?</em></p>
+<p><strong>22. </strong>最後，我們把目光轉向烏克蘭戰事，歐洲領袖們終於表示，準備好與俄羅斯和談了。<br/><em>Finally, let&#x27;s turn our attention to the war in Ukraine, as European leaders have finally stated they&#x27;re ready for peace talks with Russia.</em></p>
+<p><strong>23. </strong>烏克蘭的歐洲盟友們在柏林峰會表示，已形成一個「團結」的談判立場。<br/><em>Ukraine&#x27;s European allies, at a summit in Berlin, announced they&#x27;ve formed a &quot;united&quot; negotiating position.</em></p>
+<p><strong>24. </strong>這消息一出，Reddit 上也是一片譁然，大家對此看法兩極。<br/><em>As soon as this news broke, Reddit was also abuzz, with opinions sharply divided.</em></p>
+<p><strong>25. </strong>有網友很激動地說：「終於！等這句話等好久了，希望真的能帶來和平！」<br/><em>One user excitedly said, &quot;Finally! I&#x27;ve been waiting for this for so long; I hope it truly brings peace!&quot;</em></p>
+<p><strong>26. </strong>但更多人潑冷水：「『準備好了』不代表談成，過去教訓還不夠多嗎？」<br/><em>But many were more cynical, saying, &quot;&#x27;Ready&#x27; doesn&#x27;t mean it&#x27;ll happen. Haven&#x27;t we learned enough from past lessons?&quot;</em></p>
+<p><strong>27. </strong>有網友務實指出，關鍵在於俄羅斯誠意，以及談判的條件是什麼。<br/><em>Another user pragmatically pointed out that the key lies in Russia&#x27;s sincerity and the terms of negotiation.</em></p>
+<p><strong>28. </strong>畢竟，戰爭打了這麼久，光是說要談判，距離真正的停火還有很長一段路。<br/><em>After all, the war has dragged on for so long; just saying &quot;ready to talk&quot; is still a long way from a real ceasefire.</em></p>
+<p><strong>29. </strong>大家觀望，這次「團結」立場，能否為烏克蘭帶來一線和平曙光。<br/><em>Everyone is watching to see if this &quot;united&quot; stance can truly bring a glimmer of hope for peace to Ukraine.</em></p>
+<p><strong>30. </strong>只能說，期待歸期待，但現實總是殘酷的，希望這次能有個好結果。<br/><em>All we can say is, hope is one thing, but reality is often harsh; let&#x27;s hope for a good outcome this time.</em></p>
+<p><strong>31. </strong>好的，今天的《每日五分鐘雙語精華》到這邊告一段落，感謝收聽。<br/><em>Alright, that brings us to the end of today&#x27;s &quot;Five-Minute Bilingual Bites.&quot; Thanks for tuning in!</em></p>
+<p><strong>32. </strong>別忘了訂閱頻道，下週同一時間，我們再用最有趣的方式，帶你掌握全球脈動！<br/><em>Don&#x27;t forget to subscribe to our channel! Next week, same time, we&#x27;ll bring you global updates in the most entertaining way!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 04:02:17 +0000</pubDate>
@@ -401,7 +446,7 @@
 <p><strong>24. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新知識。<br/><em>That concludes today&#x27;s show. I hope you enjoyed it and learned something new.</em></p>
 <p><strong>25. </strong>別忘了訂閱我們的頻道，才不會錯過每天的雙語精華！<br/><em>Don&#x27;t forget to subscribe to our channel so you won&#x27;t miss our daily bilingual highlights!</em></p>
 <p><strong>26. </strong>我是你們的主持人，我們明天同一時間空中再會囉！<br/><em>I&#x27;m your host, and we&#x27;ll meet again on air at the same time tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:06:27 +0000</pubDate>
       <itunes:duration>06:05</itunes:duration>
@@ -449,7 +494,7 @@
 <p><strong>27. </strong>感謝收聽今天的『耳邊風雙語頻道』，希望大家喜歡今天的內容。<br/><em>Thanks for tuning into today&#x27;s &#x27;Earbud Breeze Bilingual Channel.&#x27; Hope you enjoyed today&#x27;s content.</em></p>
 <p><strong>28. </strong>別忘了訂閱我們的頻道，並且分享給你身邊的朋友喔！<br/><em>Don&#x27;t forget to subscribe to our channel and share it with your friends!</em></p>
 <p><strong>29. </strong>我們下週同一時間再見，祝你有美好的一天！<br/><em>We&#x27;ll see you next week at the same time. Have a wonderful day!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 04:11:21 +0000</pubDate>
       <itunes:duration>06:46</itunes:duration>
@@ -466,14 +511,14 @@
 <li><a href="https://www.reddit.com/r/todayilearned/">Reddit r/todayilearned &amp; r/technology Highlights</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 歡迎收聽每日五分鐘雙語精華，一起用輕鬆的方式聽新聞學英文。<br/><em>Welcome to the Daily Five-Minute Bilingual Highlights, where we learn English effortlessly through trending stories.</em></p>
-<p><strong>2.</strong> 今天我們從 Reddit 上挑選了幾個討論度極高的有趣話題。<br/><em>Today we have handpicked several fascinating topics that are trending heavily on Reddit.</em></p>
-<p><strong>3.</strong> 首先在今日冷知識看板上，有網友分享了一個關於海洋生物的驚人發現。<br/><em>First up on the Today I Learned board, a user shared an amazing discovery about marine life.</em></p>
-<p><strong>4.</strong> 科學家發現，章魚其實擁有三個心臟，而且牠們的血液是藍色的。<br/><em>Scientists found that octopuses actually have three hearts, and their blood is blue.</em></p>
-<p><strong>5.</strong> 留言區的網友幽默地表示，難怪章魚面對壓力時比人類還要冷靜。<br/><em>Commenters joked that this explains why octopuses stay much calmer under pressure than humans do.</em></p>
-<p><strong>6.</strong> 接著在科技看板上，大家正熱烈討論人工智慧語音技術的最新進展。<br/><em>Next on the technology board, people are actively discussing the latest breakthroughs in artificial intelligence voice synthesis.</em></p>
-<p><strong>7.</strong> 現在我們只需要簡單的腳本，就能每天自動把全球趣聞轉換成雙語廣播節目。<br/><em>Now with just a simple script, we can automatically turn global stories into a daily bilingual podcast.</em></p>
-<p><strong>8.</strong> 以上就是今天的示範內容，感謝你的收聽，我們明天見！<br/><em>That wraps up today&#x27;s demo episode, thank you for listening, and see you tomorrow!</em></p>]]></content:encoded>
+<p><strong>1. </strong>歡迎收聽每日五分鐘雙語精華，一起用輕鬆的方式聽新聞學英文。<br/><em>Welcome to the Daily Five-Minute Bilingual Highlights, where we learn English effortlessly through trending stories.</em></p>
+<p><strong>2. </strong>今天我們從 Reddit 上挑選了幾個討論度極高的有趣話題。<br/><em>Today we have handpicked several fascinating topics that are trending heavily on Reddit.</em></p>
+<p><strong>3. </strong>首先在今日冷知識看板上，有網友分享了一個關於海洋生物的驚人發現。<br/><em>First up on the Today I Learned board, a user shared an amazing discovery about marine life.</em></p>
+<p><strong>4. </strong>科學家發現，章魚其實擁有三個心臟，而且牠們的血液是藍色的。<br/><em>Scientists found that octopuses actually have three hearts, and their blood is blue.</em></p>
+<p><strong>5. </strong>留言區的網友幽默地表示，難怪章魚面對壓力時比人類還要冷靜。<br/><em>Commenters joked that this explains why octopuses stay much calmer under pressure than humans do.</em></p>
+<p><strong>6. </strong>接著在科技看板上，大家正熱烈討論人工智慧語音技術的最新進展。<br/><em>Next on the technology board, people are actively discussing the latest breakthroughs in artificial intelligence voice synthesis.</em></p>
+<p><strong>7. </strong>現在我們只需要簡單的腳本，就能每天自動把全球趣聞轉換成雙語廣播節目。<br/><em>Now with just a simple script, we can automatically turn global stories into a daily bilingual podcast.</em></p>
+<p><strong>8. </strong>以上就是今天的示範內容，感謝你的收聽，我們明天見！<br/><em>That wraps up today&#x27;s demo episode, thank you for listening, and see you tomorrow!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 01:35:16 +0000</pubDate>
@@ -493,35 +538,35 @@
 <li><a href="https://www.bbc.co.uk/news/articles/cqdj1ellpd70o?at_medium=RSS&amp;at_campaign=rss">North Korean hackers used fake video calls in $400m crypto hack, says FBI</a></li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
-<p><strong>1.</strong> 哈囉各位聽眾，歡迎收聽二零二六年十一月十三日的每日五分鐘雙語精華。<br/><em>Hey everyone, welcome to today&#x27;s five-minute bilingual highlights on November thirteenth, two thousand twenty-six.</em></p>
-<p><strong>2.</strong> 我是你們的主持人，今天我們要深入探討三個超有趣又發人深省的話題。<br/><em>I&#x27;m your host, and today we&#x27;re diving into three super interesting and thought-provoking topics.</em></p>
-<p><strong>3.</strong> 從一首經典放克歌曲的爆笑由來，到令人心疼的動物福利議題，還有最新的網路詐騙手法。<br/><em>From the hilarious origin of a classic funk song to a heartbreaking animal welfare issue and the latest online scam tactics.</em></p>
-<p><strong>4.</strong> 首先，我們來聊聊一首大家耳熟能詳的經典歌曲《Play That Funky Music》。<br/><em>First up, let&#x27;s talk about a classic song everyone knows: &quot;Play That Funky Music.&quot;</em></p>
-<p><strong>5.</strong> 你知道嗎？這首歌的誕生，竟然是一次超級即興的意外！<br/><em>Did you know this song was born from a totally spontaneous and unexpected moment?</em></p>
-<p><strong>6.</strong> 樂團Wild Cherry當時在一個幾乎都是黑人觀眾的場合表演。<br/><em>The band Wild Cherry was performing for a crowd that was mostly Black at the time.</em></p>
-<p><strong>7.</strong> 休息時，一位觀眾問：「白人小子，你們會不會玩點放克音樂啊？」<br/><em>During a break, a patron asked, &quot;Are you going to play some funky music, white boys?&quot;</em></p>
-<p><strong>8.</strong> 結果，他們就在五分鐘內寫出了這首傳奇金曲！<br/><em>And just like that, they wrote this legendary hit song in only five minutes!</em></p>
-<p><strong>9.</strong> Reddit網友們都笑翻了，說這根本是史上最棒的歌曲創作故事。<br/><em>Redditors cracked up, saying it&#x27;s simply the best song origin story ever.</em></p>
-<p><strong>10.</strong> 有人說：「這就是真正的觀眾參與啊！」<br/><em>One user commented, &quot;Now that&#x27;s what I call true audience participation!&quot;</em></p>
-<p><strong>11.</strong> 還有網友開玩笑說：「想像他們如果拒絕了會怎樣？」<br/><em>Another Redditor joked, &quot;Imagine what would&#x27;ve happened if they had said no?&quot;</em></p>
-<p><strong>12.</strong> 真的是太有趣了，證明靈感往往來自最意想不到的地方。<br/><em>It&#x27;s truly fascinating, proving inspiration often strikes from the most unexpected places.</em></p>
-<p><strong>13.</strong> 接下來，我們要轉換一下心情，關注一個比較沉重的議題。<br/><em>Next, we&#x27;re shifting gears to focus on a more somber issue.</em></p>
-<p><strong>14.</strong> 你知道圈養的虎鯨，牠們的牙齒常常有嚴重磨損、斷裂，甚至是被鑽孔嗎？<br/><em>Did you know that captive orcas often have severely worn-down, broken, or even drilled teeth?</em></p>
-<p><strong>15.</strong> 這是因為牠們在壓力大又無聊的時候，會去啃咬水泥池壁和鋼製柵欄。<br/><em>This happens because, out of stress and boredom, they chew on concrete pool walls and steel gates.</em></p>
-<p><strong>16.</strong> 這真的是讓人聽了很心疼，也反映出圈養環境對牠們造成的巨大傷害。<br/><em>This is truly heartbreaking and highlights the immense harm caused by captive environments.</em></p>
-<p><strong>17.</strong> Reddit上很多網友都表示很難過，認為虎鯨不該被關在水族箱裡。<br/><em>Many Redditors expressed sadness, believing orcas shouldn&#x27;t be kept in tanks.</em></p>
-<p><strong>18.</strong> 有人說：「這就是為什麼我們應該停止去海洋世界這種地方。」<br/><em>One user stated, &quot;This is exactly why we should stop visiting places like SeaWorld.&quot;</em></p>
-<p><strong>19.</strong> 這些討論提醒我們，要更重視動物的福利與牠們的自然棲息地。<br/><em>These discussions remind us to prioritize animal welfare and their natural habitats.</em></p>
-<p><strong>20.</strong> 希望未來有更多虎鯨能回到廣闊的海洋，自由自在地生活。<br/><em>Hopefully, more orcas can return to the vast ocean and live freely in the future.</em></p>
-<p><strong>21.</strong> 最後，我們要來談談一個跟網路安全有關的警訊。<br/><em>Finally, let&#x27;s discuss a crucial warning related to online security.</em></p>
-<p><strong>22.</strong> 美國聯邦調查局最新報告指出，北韓駭客用假視訊電話詐騙了四億美元。<br/><em>The FBI&#x27;s latest report reveals North Korean hackers scammed four hundred million dollars using fake video calls.</em></p>
-<p><strong>23.</strong> 這些駭客利用所謂的「變臉竊賊」手法，讓九百多名受害者上當。<br/><em>These hackers used a &quot;FaceStealer&quot; scheme, tricking over nine hundred victims.</em></p>
-<p><strong>24.</strong> 他們會假冒成不同身份，引誘受害者加入視訊通話，然後竊取加密貨幣。<br/><em>They impersonate various identities, luring victims into video calls, then stealing cryptocurrency.</em></p>
-<p><strong>25.</strong> 這類詐騙手法越來越高明，很難靠肉眼辨識真偽。<br/><em>These scams are getting increasingly sophisticated, making them hard to identify visually.</em></p>
-<p><strong>26.</strong> 所以，在網路上遇到任何可疑的連結或通話請求，千萬要多方查證。<br/><em>So, always double-check any suspicious links or call requests online.</em></p>
-<p><strong>27.</strong> 保護好自己的數位資產，才不會落入詐騙集團的陷阱喔。<br/><em>Protect your digital assets to avoid falling into scammers&#x27; traps.</em></p>
-<p><strong>28.</strong> 今天的節目就到這裡告一段落，希望大家聽得開心也學到新東西。<br/><em>That&#x27;s all for today&#x27;s episode; I hope you enjoyed it and learned something new.</em></p>
-<p><strong>29.</strong> 感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and see you next week!</em></p>]]></content:encoded>
+<p><strong>1. </strong>哈囉各位聽眾，歡迎收聽二零二六年十一月十三日的每日五分鐘雙語精華。<br/><em>Hey everyone, welcome to today&#x27;s five-minute bilingual highlights on November thirteenth, two thousand twenty-six.</em></p>
+<p><strong>2. </strong>我是你們的主持人，今天我們要深入探討三個超有趣又發人深省的話題。<br/><em>I&#x27;m your host, and today we&#x27;re diving into three super interesting and thought-provoking topics.</em></p>
+<p><strong>3. </strong>從一首經典放克歌曲的爆笑由來，到令人心疼的動物福利議題，還有最新的網路詐騙手法。<br/><em>From the hilarious origin of a classic funk song to a heartbreaking animal welfare issue and the latest online scam tactics.</em></p>
+<p><strong>4. </strong>首先，我們來聊聊一首大家耳熟能詳的經典歌曲《Play That Funky Music》。<br/><em>First up, let&#x27;s talk about a classic song everyone knows: &quot;Play That Funky Music.&quot;</em></p>
+<p><strong>5. </strong>你知道嗎？這首歌的誕生，竟然是一次超級即興的意外！<br/><em>Did you know this song was born from a totally spontaneous and unexpected moment?</em></p>
+<p><strong>6. </strong>樂團Wild Cherry當時在一個幾乎都是黑人觀眾的場合表演。<br/><em>The band Wild Cherry was performing for a crowd that was mostly Black at the time.</em></p>
+<p><strong>7. </strong>休息時，一位觀眾問：「白人小子，你們會不會玩點放克音樂啊？」<br/><em>During a break, a patron asked, &quot;Are you going to play some funky music, white boys?&quot;</em></p>
+<p><strong>8. </strong>結果，他們就在五分鐘內寫出了這首傳奇金曲！<br/><em>And just like that, they wrote this legendary hit song in only five minutes!</em></p>
+<p><strong>9. </strong>Reddit網友們都笑翻了，說這根本是史上最棒的歌曲創作故事。<br/><em>Redditors cracked up, saying it&#x27;s simply the best song origin story ever.</em></p>
+<p><strong>10. </strong>有人說：「這就是真正的觀眾參與啊！」<br/><em>One user commented, &quot;Now that&#x27;s what I call true audience participation!&quot;</em></p>
+<p><strong>11. </strong>還有網友開玩笑說：「想像他們如果拒絕了會怎樣？」<br/><em>Another Redditor joked, &quot;Imagine what would&#x27;ve happened if they had said no?&quot;</em></p>
+<p><strong>12. </strong>真的是太有趣了，證明靈感往往來自最意想不到的地方。<br/><em>It&#x27;s truly fascinating, proving inspiration often strikes from the most unexpected places.</em></p>
+<p><strong>13. </strong>接下來，我們要轉換一下心情，關注一個比較沉重的議題。<br/><em>Next, we&#x27;re shifting gears to focus on a more somber issue.</em></p>
+<p><strong>14. </strong>你知道圈養的虎鯨，牠們的牙齒常常有嚴重磨損、斷裂，甚至是被鑽孔嗎？<br/><em>Did you know that captive orcas often have severely worn-down, broken, or even drilled teeth?</em></p>
+<p><strong>15. </strong>這是因為牠們在壓力大又無聊的時候，會去啃咬水泥池壁和鋼製柵欄。<br/><em>This happens because, out of stress and boredom, they chew on concrete pool walls and steel gates.</em></p>
+<p><strong>16. </strong>這真的是讓人聽了很心疼，也反映出圈養環境對牠們造成的巨大傷害。<br/><em>This is truly heartbreaking and highlights the immense harm caused by captive environments.</em></p>
+<p><strong>17. </strong>Reddit上很多網友都表示很難過，認為虎鯨不該被關在水族箱裡。<br/><em>Many Redditors expressed sadness, believing orcas shouldn&#x27;t be kept in tanks.</em></p>
+<p><strong>18. </strong>有人說：「這就是為什麼我們應該停止去海洋世界這種地方。」<br/><em>One user stated, &quot;This is exactly why we should stop visiting places like SeaWorld.&quot;</em></p>
+<p><strong>19. </strong>這些討論提醒我們，要更重視動物的福利與牠們的自然棲息地。<br/><em>These discussions remind us to prioritize animal welfare and their natural habitats.</em></p>
+<p><strong>20. </strong>希望未來有更多虎鯨能回到廣闊的海洋，自由自在地生活。<br/><em>Hopefully, more orcas can return to the vast ocean and live freely in the future.</em></p>
+<p><strong>21. </strong>最後，我們要來談談一個跟網路安全有關的警訊。<br/><em>Finally, let&#x27;s discuss a crucial warning related to online security.</em></p>
+<p><strong>22. </strong>美國聯邦調查局最新報告指出，北韓駭客用假視訊電話詐騙了四億美元。<br/><em>The FBI&#x27;s latest report reveals North Korean hackers scammed four hundred million dollars using fake video calls.</em></p>
+<p><strong>23. </strong>這些駭客利用所謂的「變臉竊賊」手法，讓九百多名受害者上當。<br/><em>These hackers used a &quot;FaceStealer&quot; scheme, tricking over nine hundred victims.</em></p>
+<p><strong>24. </strong>他們會假冒成不同身份，引誘受害者加入視訊通話，然後竊取加密貨幣。<br/><em>They impersonate various identities, luring victims into video calls, then stealing cryptocurrency.</em></p>
+<p><strong>25. </strong>這類詐騙手法越來越高明，很難靠肉眼辨識真偽。<br/><em>These scams are getting increasingly sophisticated, making them hard to identify visually.</em></p>
+<p><strong>26. </strong>所以，在網路上遇到任何可疑的連結或通話請求，千萬要多方查證。<br/><em>So, always double-check any suspicious links or call requests online.</em></p>
+<p><strong>27. </strong>保護好自己的數位資產，才不會落入詐騙集團的陷阱喔。<br/><em>Protect your digital assets to avoid falling into scammers&#x27; traps.</em></p>
+<p><strong>28. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新東西。<br/><em>That&#x27;s all for today&#x27;s episode; I hope you enjoyed it and learned something new.</em></p>
+<p><strong>29. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and see you next week!</em></p>]]></content:encoded>
       <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 05:13:36 +0000</pubDate>
