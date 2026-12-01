@@ -23,5 +23,30 @@
     "episode_title": "今日雙語精華：AI的無形之手、飛機升空的秘密與意想不到的和平守護者",
     "moved_at_utc": "2026-12-01T06:46:35.688672+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_83772488",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "昆蟲的防身術：擬態、保護色與警戒色，誰才是大自然影帝？",
+    "summary": "竹節蟲長得跟樹枝一模一樣（擬態）、樹蛙跟樹葉同色（保護色），而毒箭蛙跟虎頭蜂故意穿得鮮豔亮眼警告天敵「我有毒別吃我」（警戒色），有些無毒蝴蝶還會偷偷模仿有毒蝴蝶的配色騙過小鳥！",
+    "talking_points": [
+      "大自然裡的「冒牌貨策略」：長得像壞人就能免於被吃",
+      "昆蟲有六隻腳，所以蜘蛛（八隻腳）其實不是昆蟲！"
+    ],
+    "english_keywords": [
+      "camouflage",
+      "mimicry",
+      "warning coloration"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-01",
+    "episode_title": "今日雙語精華：金正恩習近平再會、AI主導消費、昆蟲偽裝術",
+    "moved_at_utc": "2026-12-01T11:41:17.360078+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]

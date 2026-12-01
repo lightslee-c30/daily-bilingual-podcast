@@ -5,8 +5,8 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Reddit &amp; News 每日雙語知識精華</title>
-    <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
-    <atom:link href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
+    <atom:link href="https://lightslee-c30.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>透過模組化多來源採集器自動蒐集 Reddit 熱門討論、Google News 台灣趣味話題與台灣國小教科書深度知識庫，由男主講人李子 (Lee) 結構化說書搭配女搭檔小蜜 (Mia) 活潑頑皮吐槽，以「一句中文、一句英文」帶你輕鬆長知識兼練英文聽力！</description>
     <itunes:subtitle>雙主持人李子 &amp; 小蜜一搭一唱，每個主題深入聊滿 2 分鐘，一句中文、一句英文聽全球趣聞、台灣熱議與國小課本神回顧</itunes:subtitle>
     <itunes:summary>透過模組化多來源採集器自動蒐集 Reddit 熱門討論、Google News 台灣趣味話題與台灣國小教科書深度知識庫，由男主講人李子 (Lee) 結構化說書搭配女搭檔小蜜 (Mia) 活潑頑皮吐槽，以「一句中文、一句英文」帶你輕鬆長知識兼練英文聽力！</itunes:summary>
@@ -18,64 +18,64 @@
       <itunes:name>Daily Bilingual Podcast</itunes:name>
       <itunes:email>lightslee@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg"/>
+    <itunes:image href="https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg"/>
     <image>
-      <url>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/cover.jpg</url>
+      <url>https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg</url>
       <title>Reddit &amp; News 每日雙語知識精華</title>
-      <link>https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/</link>
+      <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
     </image>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
-    <lastBuildDate>Tue, 01 Dec 2026 06:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:41:17 +0000</lastBuildDate>
     <item>
-      <title>今日雙語精華：AI的無形之手、飛機升空的秘密與意想不到的和平守護者</title>
-      <itunes:title>今日雙語精華：AI的無形之手、飛機升空的秘密與意想不到的和平守護者</itunes:title>
-      <description>本集收錄：1. 為什麼連牙膏、衛生紙的價格都受AI交易驅動？深入解析AI如何滲入各行業，成為無形市場推手。2. 超乎想像！以色列退役將軍竟在西岸保護巴勒斯坦人採收橄欖，這份「反常」的和平行動背後有什麼深層意義？3. 重溫國小課本！數百噸重的飛機如何違反重力飛上天？白努利定律與機翼的魔法大解密。讓李子與小蜜帶你深度探索這些有趣又知識滿載的話題！</description>
-      <itunes:summary>本集收錄：1. 為什麼連牙膏、衛生紙的價格都受AI交易驅動？深入解析AI如何滲入各行業，成為無形市場推手。2. 超乎想像！以色列退役將軍竟在西岸保護巴勒斯坦人採收橄欖，這份「反常」的和平行動背後有什麼深層意義？3. 重溫國小課本！數百噸重的飛機如何違反重力飛上天？白努利定律與機翼的魔法大解密。讓李子與小蜜帶你深度探索這些有趣又知識滿載的話題！</itunes:summary>
-      <content:encoded><![CDATA[<p>本集收錄：1. 為什麼連牙膏、衛生紙的價格都受AI交易驅動？深入解析AI如何滲入各行業，成為無形市場推手。2. 超乎想像！以色列退役將軍竟在西岸保護巴勒斯坦人採收橄欖，這份「反常」的和平行動背後有什麼深層意義？3. 重溫國小課本！數百噸重的飛機如何違反重力飛上天？白努利定律與機翼的魔法大解密。讓李子與小蜜帶你深度探索這些有趣又知識滿載的話題！</p>
+      <title>今日雙語精華：金正恩習近平再會、AI主導消費、昆蟲偽裝術</title>
+      <itunes:title>今日雙語精華：金正恩習近平再會、AI主導消費、昆蟲偽裝術</itunes:title>
+      <description>本集節目，李子和小蜜將帶您深入解析三大熱門議題！首先，我們將剖析金正恩與習近平的最新會晤，探討其背後的權力遊戲與地緣政治信號。接著，揭開AI如何悄然滲透金融市場，連黃金、債券甚至牙膏衛生紙的交易都由其驅動，一起看看這對我們的生活有何影響。最後，重溫國小自然課本的經典，深入探討昆蟲的「防身術」，解密擬態、保護色與警戒色這些大自然影帝的生存智慧！</description>
+      <itunes:summary>本集節目，李子和小蜜將帶您深入解析三大熱門議題！首先，我們將剖析金正恩與習近平的最新會晤，探討其背後的權力遊戲與地緣政治信號。接著，揭開AI如何悄然滲透金融市場，連黃金、債券甚至牙膏衛生紙的交易都由其驅動，一起看看這對我們的生活有何影響。最後，重溫國小自然課本的經典，深入探討昆蟲的「防身術」，解密擬態、保護色與警戒色這些大自然影帝的生存智慧！</itunes:summary>
+      <content:encoded><![CDATA[<p>本集節目，李子和小蜜將帶您深入解析三大熱門議題！首先，我們將剖析金正恩與習近平的最新會晤，探討其背後的權力遊戲與地緣政治信號。接著，揭開AI如何悄然滲透金融市場，連黃金、債券甚至牙膏衛生紙的交易都由其驅動，一起看看這對我們的生活有何影響。最後，重溫國小自然課本的經典，深入探討昆蟲的「防身術」，解密擬態、保護色與警戒色這些大自然影帝的生存智慧！</p>
 <h3>今日話題來源 (Sources)</h3><ul>
-<li><a href="https://news.google.com/rss/articles/CBMiswJBVV95cUxOdXk5OW43Tld4dGdMNllWQTdxMHI5bGppc1ZrZDBVbGd6N09OcVItVHhubVp5RHZ1Vkt4anp5eUo4dHhTekE1NWRBMFROSnl1RWpZeUkwNU9lT2NmdWFwbHJCcEdVdnhXRTN4RnNiX3hhWUtWNFJWYWlBUnR6RWttNTZDU1RwOE1UVklBd1ZENDBobXR4S18xVVF2aTdYT0NHZXUxNUo5a1VmdnprOXMxb2FxUzBhM3YxajB4XzV5N0tSYmN1eEwzcW5MNGxxWHc1Z3NaX1hvOVM1czFzeWktQ2FWU1YyTFhHd3hsMDA3TWFsUFdLaUR2aG9DSm5JaHdmSkdDeUFmYVppSkR6anJWMFducVI3VXJ4Zk94Q2xjQjJicjJ5WEhEN2M0TUg4Y19MaV9N?oc=5">金融熱議》AI真的已滲入各行業！黃金、債券、牙膏、衛生紙，全受AI交易驅動</a></li>
-<li><a href="https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&amp;at_campaign=rss">The retired Israeli generals protecting Palestinians from West Bank settler attacks</a></li>
-<li>為什麼飛機那麼重卻能飛上天？白努利定律與機翼的魔法</li>
+<li><a href="https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss">North Korea&#x27;s Kim Jong Un meets Xi Jinping on state visit to Beijing</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMiswJBVV95cUxOdXk5OW43Tnd4dGdMNllWQTdxMHI5bGppc1ZrZDBVbGd6N09OcVItVHhubVp5RHZ1Vkt4anp5eUo4dHhTekE1NWRBMFROSnl1RWpZeUkwNU9lT2NmdWFwbHJCcEdVdnhXRTN4RnNiX3hhWUtWNFJWYWlBUnR6RWttNTZDU1RwOE1UVklBd1ZENDBobXR4S18xVVF2aTdYT0NHZXUxNUo5a1VmdnprOXMxb2FxUzBhM3YxajB4XzV5N0tSYmN1eEwzcW5MNGxxWHc1Z3NaX1hvOVM1czFzeWktQ2FWU1YyTFhHd3hsMDA3TWFsUFdLaUR2aG9DSm5JaHdmSkdDeUFmYVppSkR6anJWMFducVI3VXJ4Zk94Q2xjQjJicjJ5WEhEN2M0TUg4Y19MaV9N?oc=5">金融熱議》AI真的已滲入各行業！黃金、債券、牙膏、衛生紙，全受AI交易驅動</a></li>
+<li>昆蟲的防身術：擬態、保護色與警戒色，誰才是大自然影帝？</li>
 </ul>
 <h3>中英雙語逐字稿 (Bilingual Transcript)</h3>
 <p><strong>1. [李子 (Lee)] </strong>大家好，我是李子，歡迎回到我和小蜜的每日雙語知識精華，今天我們有三個超精彩的主題要深入聊。<br/><em>Hello everyone, I&#x27;m Lee, welcome back to my daily bilingual podcast with Mia; today we have three fascinating topics to dive deep into.</em></p>
 <p><strong>2. [小蜜 (Mia)] </strong>哇...聽起來今天又有好多八卦跟冷知識噢！<br/><em>Wow... sounds like we have plenty of juicy stories and fun facts today!</em></p>
-<p><strong>3. [李子 (Lee)] </strong>沒錯，首先來看看你可能沒想過的事：AI已經不只影響科技巨頭，連黃金、債券，甚至你每天用的牙膏和衛生紙價格，背後都受到AI交易驅動！<br/><em>Exactly, first, let&#x27;s look at something you might not have considered: AI is no longer just affecting tech giants; even the prices of gold, bonds, and the toothpaste and toilet paper you use daily are driven by AI trading!</em></p>
-<p><strong>4. [李子 (Lee)] </strong>這可不是科幻情節，而是2026年金融市場的真實日常，AI的觸角已經深入到我們生活的每個角落。<br/><em>This isn&#x27;t science fiction; it&#x27;s the real daily life of financial markets in 2026, where AI&#x27;s reach has extended into every corner of our lives.</em></p>
-<p><strong>5. [李子 (Lee)] </strong>這背後有兩大關鍵。第一個是「演算法交易」：AI能以人類無法比擬的速度，分析海量數據，從新聞、社群媒體到經濟指標，預測市場走勢並執行交易。<br/><em>There are two key factors behind this. The first is &#x27;algorithmic trading&#x27;: AI can analyze vast amounts of data, from news and social media to economic indicators, at speeds humans can&#x27;t match, predicting market trends and executing trades.</em></p>
-<p><strong>6. [李子 (Lee)] </strong>第二個關鍵是「供應鏈優化與需求預測」：AI精準預測消費行為，影響著日常商品的生產量和定價，就像一隻無形卻超級聰明的手，悄悄左右著你的荷包。<br/><em>The second key is &#x27;supply chain optimization and demand forecasting&#x27;: AI accurately predicts consumer behavior, influencing the production volume and pricing of everyday goods, acting like an invisible yet super-intelligent hand subtly affecting your wallet.</em></p>
-<p><strong>7. [小蜜 (Mia)] </strong>哇...所以以後連上廁所都要AI批准嗎？天啊！<br/><em>Wow... so even going to the bathroom will need AI approval now? Oh my god!</em></p>
-<p><strong>8. [李子 (Lee)] </strong>呵呵，倒沒那麼誇張，但你買的每一捲衛生紙，背後都可能有AI的影子在決定它的價格和供應鏈。<br/><em>Hehe, it&#x27;s not that exaggerated, but every roll of toilet paper you buy might have AI&#x27;s shadow behind it, determining its price and supply chain.</em></p>
-<p><strong>9. [小蜜 (Mia)] </strong>欸...那AI會自己炒股嗎？老闆是不是應該先裁掉AI啊？<br/><em>Wait... can AI trade stocks itself? Shouldn&#x27;t bosses fire AI first?</em></p>
-<p><strong>10. [李子 (Lee)] </strong>呃…咳咳，這總結得太狠了，但AI確實是個雙面刃，它提高效率但也帶來新的挑戰，例如「演算法透明度」就日益重要。<br/><em>Uh... cough, that&#x27;s a harsh summary, but AI is indeed a double-edged sword; it boosts efficiency but also brings new challenges, such as &#x27;algorithmic transparency&#x27; becoming increasingly important.</em></p>
-<p><strong>11. [李子 (Lee)] </strong>這也讓我們意識到，在「AI驅動經濟」時代，理解這些無形的力量，是我們每個人的必修課。<br/><em>This also makes us realize that in the era of an &#x27;AI-driven economy&#x27;, understanding these invisible forces is a mandatory lesson for all of us.</em></p>
-<p><strong>12. [李子 (Lee)] </strong>接著這個新聞更讓人驚訝：一群以色列退役將軍竟然在西岸保護巴勒斯坦人免受屯墾者襲擊，特別是在橄欖收穫期間。<br/><em>Next, this news is even more surprising: a group of retired Israeli generals are actually protecting Palestinians from settler attacks in the West Bank, especially during the olive harvest.</em></p>
-<p><strong>13. [李子 (Lee)] </strong>這聽起來非常反常，因為他們過去曾是軍事對手，現在卻成了意想不到的和平守護者，這是怎麼回事？<br/><em>This sounds very counterintuitive, as they were once military adversaries, but now they&#x27;ve become unexpected guardians of peace. What&#x27;s going on?</em></p>
-<p><strong>14. [李子 (Lee)] </strong>這份不尋常的結盟，背後有兩個關鍵因素。首先是「道德信念與共同人性」，這些將軍在戰場上見證過衝突的殘酷，深知無辜平民所受的苦難。<br/><em>Behind this unusual alliance are two key factors. First is &#x27;moral conviction and shared humanity&#x27;; these generals have witnessed the brutality of conflict on the battlefield and deeply understand the suffering of innocent civilians.</em></p>
-<p><strong>15. [李子 (Lee)] </strong>他們認為，維護人權和正義，是超越政治和國界的普世價值，不能坐視暴力行為。<br/><em>They believe that upholding human rights and justice are universal values transcending politics and borders, and they cannot stand by idly while violence occurs.</em></p>
-<p><strong>16. [李子 (Lee)] </strong>第二個是「長遠安全觀」：他們從軍事戰略角度理解，屯墾者暴力行為不僅無法帶來安全，反而會加劇地區不穩定，製造更多仇恨。<br/><em>Second is a &#x27;long-term security perspective&#x27;: from a military strategy viewpoint, they understand that settler violence not only fails to bring security but exacerbates regional instability, generating more hatred.</em></p>
-<p><strong>17. [李子 (Lee)] </strong>因此，保護巴勒斯坦人，其實也是在為以色列爭取長期的和平與穩定。<br/><em>Therefore, protecting Palestinians is also, in essence, working towards long-term peace and stability for Israel.</em></p>
-<p><strong>18. [小蜜 (Mia)] </strong>哇!!!! 以為是敵人，結果變保鑣？這反差好大噢！<br/><em>Wow! Thought they were enemies, turns out they&#x27;re bodyguards? What a huge contrast!</em></p>
-<p><strong>19. [李子 (Lee)] </strong>咳咳，沒錯，這份勇氣和轉變，展現了即使在最複雜的衝突中，人性中的「道德指南」依然能引導人們做出正確的選擇。<br/><em>Ahem, exactly, this courage and transformation demonstrate that even in the most complex conflicts, the &#x27;moral compass&#x27; within humanity can still guide people to make the right choices.</em></p>
-<p><strong>20. [小蜜 (Mia)] </strong>呃....那他們以前不就白打了嗎？<br/><em>Uh... so all their previous fighting was for nothing?</em></p>
-<p><strong>21. [李子 (Lee)] </strong>哈哈，這不是白打，而是更深層次的體悟，他們透過親身經歷，理解到真正的安全來自於公正與和平，而非一味對抗。<br/><em>Haha, it&#x27;s not for nothing, but a deeper realization; through their personal experiences, they&#x27;ve understood that true security comes from justice and peace, not endless confrontation.</em></p>
-<p><strong>22. [李子 (Lee)] </strong>他們的行動證明了，即使是最「非傳統的盟友」，也能為和平帶來希望。<br/><em>Their actions prove that even the most &#x27;unconventional allies&#x27; can bring hope for peace.</em></p>
-<p><strong>23. [李子 (Lee)] </strong>最後，讓我們重溫一下國小課本，一個看似簡單卻充滿智慧的問題：為什麼數百噸重的飛機，卻能輕盈地飛上天？<br/><em>Finally, let&#x27;s revisit an elementary school textbook, a seemingly simple yet insightful question: why can hundreds of tons of aircraft soar into the sky so effortlessly?</em></p>
-<p><strong>24. [李子 (Lee)] </strong>這背後可不是魔法，而是精妙的物理原理在運作。<br/><em>It&#x27;s not magic, but sophisticated physics principles at work.</em></p>
-<p><strong>25. [李子 (Lee)] </strong>關鍵有兩點。首先是「機翼的特殊形狀」，也就是所謂的「翼型」：機翼上方是彎曲的，下方則相對平坦。<br/><em>There are two key points. First is the &#x27;special shape of the wing&#x27;, also known as an &#x27;airfoil&#x27;: the top surface of the wing is curved, while the bottom is relatively flat.</em></p>
-<p><strong>26. [李子 (Lee)] </strong>第二，也是最核心的原理，就是「白努利定律」：當空氣流過這個特殊形狀的機翼時，流過上方的空氣速度會比下方快，導致上方壓力較低、下方壓力較高。<br/><em>Second, and the most crucial principle, is &#x27;Bernoulli&#x27;s principle&#x27;: when air flows over this specially shaped wing, the air above moves faster than below, resulting in lower pressure above and higher pressure below.</em></p>
-<p><strong>27. [李子 (Lee)] </strong>這個上下壓力差，就產生了巨大的向上力量，我們稱之為「升力」，把整架飛機穩穩地托上天空。<br/><em>This pressure difference between top and bottom creates a huge upward force, which we call &#x27;lift&#x27;, steadily carrying the entire aircraft into the sky.</em></p>
-<p><strong>28. [小蜜 (Mia)] </strong>哇!!!! 聽起來好複雜，我只知道飛機餐很難吃。<br/><em>Wow! Sounds so complicated, I just know airplane food is bad.</em></p>
-<p><strong>29. [李子 (Lee)] </strong>哈哈，的確，但這個原理其實很生活化，你回家拿張白紙放在嘴唇下方往前吹氣，紙竟然會往上飄起來，在家就能秒做實驗！<br/><em>Haha, indeed, but this principle is actually very relatable; try blowing on a piece of white paper held below your lips, and the paper will float upwards—you can do this experiment at home instantly!</em></p>
-<p><strong>30. [小蜜 (Mia)] </strong>咦？所以說...我吹氣就可以飛起來嗎？那我減肥幹嘛？<br/><em>Huh? So... I can fly by blowing air? Why bother losing weight then?</em></p>
-<p><strong>31. [李子 (Lee)] </strong>咳咳，呃…你的體重可能需要很多很多的紙跟風速，不過棒球投手投出拐彎的「曲球」，也是同樣的「流體力學」原理喔！<br/><em>Ahem, uh... your weight might require a lot of paper and wind speed, but a baseball pitcher throwing a &#x27;curveball&#x27; also relies on the same &#x27;fluid dynamics&#x27; principle!</em></p>
-<p><strong>32. [李子 (Lee)] </strong>這就是「空氣動力學」的魔法，讓飛機的「升力」克服重力，帶我們遨遊天際。<br/><em>This is the magic of &#x27;aerodynamics&#x27;, allowing the aircraft&#x27;s &#x27;lift force&#x27; to overcome gravity and take us soaring through the skies.</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-12-01.mp3" length="3893728" type="audio/mpeg"/>
+<p><strong>3. [李子 (Lee)] </strong>沒錯，首先來看看國際熱點。金正恩跟習近平又見面了！這一年內兩次會晤，頻率之高其實很不尋常，背後有什麼玄機？<br/><em>Exactly, let&#x27;s start with an international hot topic. Kim Jong Un and Xi Jinping met again! Two meetings within a year is quite unusual; what&#x27;s the mystery behind it?</em></p>
+<p><strong>4. [李子 (Lee)] </strong>尤其在國際關係如此複雜的今天，這兩位領導人的互動，絕不只是一般的禮尚往來。<br/><em>Especially in today&#x27;s complex international relations, the interaction between these two leaders is certainly more than just courtesy.</em></p>
+<p><strong>5. [李子 (Lee)] </strong>這背後有兩大關鍵動機：第一，對北韓來說，是尋求生存的策略性援手。<br/><em>There are two major underlying motivations: First, for North Korea, it&#x27;s about seeking strategic assistance for survival.</em></p>
+<p><strong>6. [李子 (Lee)] </strong>面對國際制裁與經濟壓力，金正恩需要中國的經濟支持和政治背書，以確保政權穩定。<br/><em>Facing international sanctions and economic pressure, Kim Jong Un needs China&#x27;s economic support and political endorsement to ensure regime stability.</em></p>
+<p><strong>7. [李子 (Lee)] </strong>第二，對中國而言，這是鞏固區域影響力、抗衡西方壓力的重要棋子。<br/><em>Second, for China, North Korea is a crucial piece in consolidating regional influence and countering Western pressure.</em></p>
+<p><strong>8. [小蜜 (Mia)] </strong>哇...所以這是「各取所需」的權力遊戲喽？感覺像兩個大老闆在喬事情！<br/><em>Wow... so this is a power game of &quot;mutual benefit&quot;? Feels like two big bosses negotiating deals!</em></p>
+<p><strong>9. [李子 (Lee)] </strong>咳咳，你這比喻還挺貼切的。中國可以透過北韓這張牌，在東北亞地區增加與美國、日本、韓國談判的籌碼。<br/><em>That analogy is quite apt. China can use the North Korea card to gain leverage in negotiations with the U.S., Japan, and South Korea in Northeast Asia.</em></p>
+<p><strong>10. [李子 (Lee)] </strong>這種互動就像一場精心策劃的棋局，每個走子都有深層的戰略考量，遠遠超出表面看到的。<br/><em>This interaction is like a carefully planned chess game, where every move has deep strategic considerations, far beyond what appears on the surface.</em></p>
+<p><strong>11. [李子 (Lee)] </strong>這種高層次的會晤，其實是一種強烈的「外交信號」，英文叫做 &quot;diplomatic signaling&quot;，用來向國際社會傳達特定的訊息。<br/><em>Such high-level meetings are actually strong &quot;diplomatic signaling,&quot; used to convey specific messages to the international community.</em></p>
+<p><strong>12. [李子 (Lee)] </strong>它告訴世界，中朝關係依舊緊密，並且雙方都在積極應對日益變化的國際局勢。<br/><em>It tells the world that the China-DPRK relationship remains close, and both sides are actively responding to the ever-changing international landscape.</em></p>
+<p><strong>13. [李子 (Lee)] </strong>轉到下一個主題，最近金融界在熱議一個現象：AI 不只操盤股票、債券，現在連牙膏、衛生紙的交易都由它驅動了！<br/><em>Moving on to our next topic, there&#x27;s a hot debate in the financial world: AI isn&#x27;t just trading stocks and bonds; now, even toothpaste and toilet paper transactions are driven by it!</em></p>
+<p><strong>14. [李子 (Lee)] </strong>聽起來很不可思議對不對？難道 AI 也會關心我們家裡還有沒有備用衛生紙嗎？<br/><em>Sounds incredible, doesn&#x27;t it? Does AI really care if we have spare toilet paper at home?</em></p>
+<p><strong>15. [李子 (Lee)] </strong>其實這背後有兩個主要原因。首先，是「演算法交易」的普及。<br/><em>Actually, there are two main reasons behind this. First, it&#x27;s the widespread adoption of &quot;algorithmic trading.&quot;</em></p>
+<p><strong>16. [李子 (Lee)] </strong>許多大型零售商和供應鏈公司，都在運用 AI 分析海量的銷售數據和消費者行為模式，來預測需求和最佳庫存量。<br/><em>Many large retailers and supply chain companies are using AI to analyze massive amounts of sales data and consumer behavior patterns to predict demand and optimal inventory levels.</em></p>
+<p><strong>17. [小蜜 (Mia)] </strong>呃....就是說... AI 比我還知道我什麼時候要補貨？太可怕了吧！<br/><em>Uh... meaning... AI knows when I need to restock better than I do? That&#x27;s terrifying!</em></p>
+<p><strong>18. [李子 (Lee)] </strong>哈哈，某種程度上是這樣沒錯。第二個原因則是「預測性分析」的能力大幅提升。<br/><em>Haha, in a way, yes, that&#x27;s right. The second reason is the significant improvement in &quot;predictive analytics.&quot;</em></p>
+<p><strong>19. [李子 (Lee)] </strong>AI 現在能綜合各種非結構化數據，像是社群媒體趨勢、天氣預報，甚至是流行文化，來精準預測市場波動。<br/><em>AI can now synthesize various unstructured data, such as social media trends, weather forecasts, and even popular culture, to accurately predict market fluctuations.</em></p>
+<p><strong>20. [小蜜 (Mia)] </strong>哇！所以 AI 連我在 Facebook 抱怨沒牙膏都知道，然後就去買了？太貼心還是太變態啊？！<br/><em>Wow! So AI even knows if I complain about running out of toothpaste on Facebook and then buys it? Is that sweet or creepy?!</em></p>
+<p><strong>21. [李子 (Lee)] </strong>呵呵，這總結得太狠了。它就像一個超級聰明的購物機器人，還會預測你下一秒想買什麼，只是它做的決策是為了優化供應鏈和利潤。<br/><em>That&#x27;s quite a harsh summary. It&#x27;s like a super-smart shopping robot that even predicts what you&#x27;ll want to buy next, but its decisions are made to optimize supply chains and profits.</em></p>
+<p><strong>22. [李子 (Lee)] </strong>這種由 AI 驅動的「演算法交易」和「預測性分析」正在重塑整個零售和金融業，我們的消費行為也成了它演算法的一部分。<br/><em>This AI-driven &quot;algorithmic trading&quot; and &quot;predictive analytics&quot; are reshaping the entire retail and financial industries, and our consumer behavior has also become part of its algorithms.</em></p>
+<p><strong>23. [李子 (Lee)] </strong>聊完高大上的國際政治和科技，我們來點輕鬆又充滿智慧的自然科學吧！大家還記得國小自然課本裡，昆蟲怎麼「變裝」保護自己嗎？<br/><em>After discussing grand international politics and technology, let&#x27;s talk about some lighthearted yet wise natural science! Do you still remember from elementary school science how insects &quot;disguise&quot; themselves to protect themselves?</em></p>
+<p><strong>24. [李子 (Lee)] </strong>你知道嗎？大自然裡有些昆蟲，根本是奧斯卡影帝級的偽裝大師，牠們的防身術超乎想像。<br/><em>Did you know? Some insects in nature are Oscar-winning masters of disguise; their self-defense mechanisms are beyond imagination.</em></p>
+<p><strong>25. [李子 (Lee)] </strong>昆蟲主要有兩大類防身術。第一種是「融入環境派」，包含保護色和擬態。<br/><em>Insects primarily have two major types of self-defense. The first is the &quot;blend-in-with-the-environment&quot; school, which includes camouflage and mimicry.</em></p>
+<p><strong>26. [李子 (Lee)] </strong>像竹節蟲長得跟樹枝一模一樣，就是典型的「擬態」；樹蛙跟樹葉同色，則是「保護色」，讓天敵根本看不見牠們。<br/><em>For example, stick insects looking exactly like twigs are a classic case of &quot;mimicry&quot;; tree frogs being the same color as leaves is &quot;camouflage,&quot; making them invisible to predators.</em></p>
+<p><strong>27. [李子 (Lee)] </strong>而更厲害的是，有些無毒蝴蝶還會偷偷模仿有毒蝴蝶的配色，讓小鳥不敢吃！這根本是生物界的「冒牌貨策略」。<br/><em>Even more impressive, some harmless butterflies secretly mimic the color patterns of toxic butterflies, deterring birds from eating them! This is essentially nature&#x27;s &quot;impostor strategy.&quot;</em></p>
+<p><strong>28. [小蜜 (Mia)] </strong>哇...現在連找藉口都省了噢！直接假裝有毒，這招太聰明了吧！<br/><em>Wow... now they don&#x27;t even bother making excuses! Just pretending to be toxic, that&#x27;s such a clever trick!</em></p>
+<p><strong>29. [李子 (Lee)] </strong>哈哈，沒錯，這招非常高明。第二種防身術則是「高調警告派」，也就是「警戒色」。<br/><em>Haha, exactly, it&#x27;s a very clever trick. The second type of self-defense is the &quot;conspicuous warning&quot; school, also known as &quot;warning coloration.&quot;</em></p>
+<p><strong>30. [李子 (Lee)] </strong>像毒箭蛙跟虎頭蜂，牠們故意穿得鮮豔亮眼，是在警告天敵：「我有毒別吃我！」<br/><em>Like poison dart frogs and hornets, they deliberately wear bright, eye-catching colors to warn predators: &quot;I&#x27;m poisonous, don&#x27;t eat me!&quot;</em></p>
+<p><strong>31. [李子 (Lee)] </strong>這種策略其實是一種生物演化上的「軍備競賽」，英文稱作 &quot;evolutionary arms race&quot;，捕食者和獵物都在不斷進化，以求生存。<br/><em>This strategy is actually an &quot;evolutionary arms race&quot; in biological evolution, where both predators and prey are constantly evolving to survive.</em></p>
+<p><strong>32. [李子 (Lee)] </strong>昆蟲們的這些生存智慧，是不是比我們想像的還要豐富有趣呢？<br/><em>Aren&#x27;t these survival wisdoms of insects far richer and more interesting than we imagined?</em></p>]]></content:encoded>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-01.mp3" length="3613648" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 06:46:35 +0000</pubDate>
-      <itunes:duration>10:49</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 11:41:17 +0000</pubDate>
+      <itunes:duration>10:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -105,7 +105,7 @@
 <p><strong>14. [李子 (Lee)] </strong>更神奇的是，章魚有三分之二的神經元都不在腦袋裡，而是分布在八條觸手上，所以每條觸手都能獨立思考跟做決定。<br/><em>Even crazier, two-thirds of an octopus&#x27;s neurons are in its eight arms rather than its brain, so each arm can make decisions independently.</em></p>
 <p><strong>15. [小蜜 (Mia)] </strong>哇!!!!我也希望有章魚員工。<br/><em>Wow! I wish I had octopus employees too!</em></p>
 <p><strong>16. [李子 (Lee)] </strong>哈哈，你這老闆當得太稱職了，以上就是今天我和小蜜的五分鐘雙語精華，感謝大家收聽，我們明天見！<br/><em>You would make quite a boss; that wraps up today&#x27;s five-minute bilingual highlights with Mia, thanks for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 07:34:23 +0000</pubDate>
       <itunes:duration>04:36</itunes:duration>
@@ -154,7 +154,7 @@
 <p><strong>28. </strong>今天我們聊了舊金山機場的迷你模型、Gmail 的功能變革，以及 Google 在比利時遇到的環保挑戰。<br/><em>Today we discussed the tiny San Francisco Airport model, Gmail&#x27;s feature changes, and Google&#x27;s environmental challenges in Belgium.</em></p>
 <p><strong>29. </strong>希望這些話題讓你對今天發生的事情有更多了解與思考。<br/><em>We hope these topics have given you more insight and thoughts on today&#x27;s events.</em></p>
 <p><strong>30. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 03:42:43 +0000</pubDate>
       <itunes:duration>07:34</itunes:duration>
@@ -205,7 +205,7 @@
 <p><strong>30. </strong>我們希望這種對媒體的打壓能早日停止，讓不同的聲音都能被聽見。<br/><em>We hope this suppression of media ends soon, allowing diverse voices to be heard.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual highlights.</em></p>
 <p><strong>32. </strong>感謝收聽，別忘了訂閱我們的頻道，我們下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 04:44:09 +0000</pubDate>
       <itunes:duration>07:53</itunes:duration>
@@ -256,7 +256,7 @@
 <p><strong>30. </strong>期待後續發展，看這場政治大戲如何收場。<br/><em>We look forward to further developments, to see how this political drama concludes.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual daily digest.</em></p>
 <p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們下次節目再見囉！<br/><em>Thank you for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll catch you next time!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 04:52:13 +0000</pubDate>
       <itunes:duration>07:02</itunes:duration>
@@ -305,7 +305,7 @@
 <p><strong>28. </strong>從科技巨頭的政治糾葛，到移民的艱辛旅程，再到離譜的政治綽號。<br/><em>From tech giants&#x27; political entanglements to immigrants&#x27; tough journeys, and absurd political nicknames.</em></p>
 <p><strong>29. </strong>希望這些精彩的故事，讓你的世界觀又多了一點點不一樣的色彩。<br/><em>I hope these exciting stories have added a little different color to your worldview.</em></p>
 <p><strong>30. </strong>別忘了訂閱我們的頻道，下週同一時間，我們空中再見！<br/><em>Don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 05:24:27 +0000</pubDate>
       <itunes:duration>06:45</itunes:duration>
@@ -356,7 +356,7 @@
 <p><strong>30. </strong>願和平早日降臨，也願所有受苦的人們都能得到安寧。<br/><em>May peace come soon, and may all who suffer find solace.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that concludes today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
 <p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們明天同一時間空中再會囉！<br/><em>Thank you for listening, remember to subscribe to our channel, and we&#x27;ll meet again tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 03:41:35 +0000</pubDate>
       <itunes:duration>07:44</itunes:duration>
@@ -407,7 +407,7 @@
 <p><strong>30. </strong>只能說，期待歸期待，但現實總是殘酷的，希望這次能有個好結果。<br/><em>All we can say is, hope is one thing, but reality is often harsh; let&#x27;s hope for a good outcome this time.</em></p>
 <p><strong>31. </strong>好的，今天的《每日五分鐘雙語精華》到這邊告一段落，感謝收聽。<br/><em>Alright, that brings us to the end of today&#x27;s &quot;Five-Minute Bilingual Bites.&quot; Thanks for tuning in!</em></p>
 <p><strong>32. </strong>別忘了訂閱頻道，下週同一時間，我們再用最有趣的方式，帶你掌握全球脈動！<br/><em>Don&#x27;t forget to subscribe to our channel! Next week, same time, we&#x27;ll bring you global updates in the most entertaining way!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 04:02:17 +0000</pubDate>
       <itunes:duration>08:14</itunes:duration>
@@ -452,7 +452,7 @@
 <p><strong>24. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新知識。<br/><em>That concludes today&#x27;s show. I hope you enjoyed it and learned something new.</em></p>
 <p><strong>25. </strong>別忘了訂閱我們的頻道，才不會錯過每天的雙語精華！<br/><em>Don&#x27;t forget to subscribe to our channel so you won&#x27;t miss our daily bilingual highlights!</em></p>
 <p><strong>26. </strong>我是你們的主持人，我們明天同一時間空中再會囉！<br/><em>I&#x27;m your host, and we&#x27;ll meet again on air at the same time tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:06:27 +0000</pubDate>
       <itunes:duration>06:05</itunes:duration>
@@ -500,7 +500,7 @@
 <p><strong>27. </strong>感謝收聽今天的『耳邊風雙語頻道』，希望大家喜歡今天的內容。<br/><em>Thanks for tuning into today&#x27;s &#x27;Earbud Breeze Bilingual Channel.&#x27; Hope you enjoyed today&#x27;s content.</em></p>
 <p><strong>28. </strong>別忘了訂閱我們的頻道，並且分享給你身邊的朋友喔！<br/><em>Don&#x27;t forget to subscribe to our channel and share it with your friends!</em></p>
 <p><strong>29. </strong>我們下週同一時間再見，祝你有美好的一天！<br/><em>We&#x27;ll see you next week at the same time. Have a wonderful day!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 04:11:21 +0000</pubDate>
       <itunes:duration>06:46</itunes:duration>
@@ -525,7 +525,7 @@
 <p><strong>6. </strong>接著在科技看板上，大家正熱烈討論人工智慧語音技術的最新進展。<br/><em>Next on the technology board, people are actively discussing the latest breakthroughs in artificial intelligence voice synthesis.</em></p>
 <p><strong>7. </strong>現在我們只需要簡單的腳本，就能每天自動把全球趣聞轉換成雙語廣播節目。<br/><em>Now with just a simple script, we can automatically turn global stories into a daily bilingual podcast.</em></p>
 <p><strong>8. </strong>以上就是今天的示範內容，感謝你的收聽，我們明天見！<br/><em>That wraps up today&#x27;s demo episode, thank you for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 01:35:16 +0000</pubDate>
       <itunes:duration>01:50</itunes:duration>
@@ -573,7 +573,7 @@
 <p><strong>27. </strong>保護好自己的數位資產，才不會落入詐騙集團的陷阱喔。<br/><em>Protect your digital assets to avoid falling into scammers&#x27; traps.</em></p>
 <p><strong>28. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新東西。<br/><em>That&#x27;s all for today&#x27;s episode; I hope you enjoyed it and learned something new.</em></p>
 <p><strong>29. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and see you next week!</em></p>]]></content:encoded>
-      <enclosure url="https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
+      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 05:13:36 +0000</pubDate>
       <itunes:duration>07:53</itunes:duration>
