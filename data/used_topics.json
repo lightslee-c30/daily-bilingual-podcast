@@ -48,5 +48,30 @@
     "episode_title": "今日雙語精華：金正恩習近平再會、AI主導消費、昆蟲偽裝術",
     "moved_at_utc": "2026-12-01T11:41:17.360078+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ceb6162b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼駱駝的駝峰裡裝的不是水，而是滿滿的「脂肪」？",
+    "summary": "許多人小時候誤以為駱駝駝峰像兩個大水壺，其實裡面全都是高能量脂肪！如果把脂肪鋪滿全身會太熱中暑，集中背在駝峰上既能當隔熱傘擋太陽，沒東西吃時分解脂肪還能產生能量跟代謝水。",
+    "talking_points": [
+      "駱駝一口氣可以在 10 分鐘內喝下 100 公升水，但水是存放在血液跟胃裡的",
+      "駱駝甚至有三層眼皮加超長雙排睫毛來防沙塵暴"
+    ],
+    "english_keywords": [
+      "camel hump",
+      "fat storage",
+      "desert adaptation"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-02",
+    "episode_title": "今日雙語精華：烏俄局勢擴大、三節獎金縮水危機，以及駱駝駝峰的驚人真相",
+    "moved_at_utc": "2026-12-02T18:08:36.113331+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
