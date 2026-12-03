@@ -3043,5 +3043,635 @@
     "priority": 94,
     "origin": "seed",
     "created_at_utc": "2026-12-01T06:28:00.532319+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_9096eb28",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「校 T」跟「黑人問號」：當小學生開始用網路迷因统治世界！",
+    "summary": "課本裡教我們學會正統國語，但現代小學生的社交語言早就被「我就爛」、「是在哈囉」跟各種表情符號占領。這些網路流行語看似沒營養，卻是當代迷因文化的精隨，甚至展現出強大的群體認同與解構權威的幽默感。",
+    "talking_points": [
+      "從國語日報的詞彙到小學生口中的「真假」、「芭比Q了」，語言的演化速度比翻書還快。",
+      "主持人可以互相吐槽對方上次講出過氣流行語是什麼時候，氣氛瞬間尷尬好笑。"
+    ],
+    "english_keywords": [
+      "Internet Meme",
+      "Slang",
+      "Language Evolution"
+    ],
+    "priority": 95,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_b431cf64",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「像極了愛情」：教科書沒教的 5 個過度濫用浪漫造樣造句！",
+    "summary": "幾年前全台瘋狂洗版的「像極了愛情」，不管前面接什麼廢話，只要加上這句就瞬間變大師。這種看似文青卻充滿惡搞的造句結構，其實反映了台灣人集體苦中作樂的幽默感，也狠狠打臉了國語課本裡一本正經的作文範本。",
+    "talking_points": [
+      "隨便挑一句課本課文加上「像極了愛情」，例如「小明在樹下吃便當，像極了愛情」。",
+      "吐槽國語老師如果看到考卷被這樣寫，紅筆大概會直接氣到斷水。"
+    ],
+    "english_keywords": [
+      "Poetic Slang",
+      "Humor",
+      "Sentence Pattern"
+    ],
+    "priority": 90,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_38667ece",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「咩噗」到底是什麼鳥叫聲？網路流行語背後的字典大崩潰！",
+    "summary": "當小學生在訊息裡狂傳「咩噗」，大人們一開始還以為是什麼神祕生物。其實這是藝人發明的疊字縮寫，代表「哭哭」或「每個人都想哭」。語言學家看了直搖頭，但這正是當今網路世代高效率、高情緒渲染力的文字魔法。",
+    "talking_points": [
+      "試著用「咩噗」來回覆老闆或老師的嚴肅訊息，看會被罵得有多慘。",
+      "探討為什麼現代人講話越來越依賴可愛的擬聲詞和迷因圖，而不是好好講完整句子。"
+    ],
+    "english_keywords": [
+      "Meme",
+      "Emoji",
+      "Communication"
+    ],
+    "priority": 88,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_664689da",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學邏輯",
+    "grade": "國小高年級",
+    "title": "「全都要」小孩才做選擇：數學上的極端邏輯與貪婪陷阱！",
+    "summary": "周星馳電影裡的台詞「我全都要！」成了跨世代的經典迷因。從數學機率與賽局理論來看，人類面對有限資源時，總是想打破互斥事件的限制。教科書叫我們做選擇題，但迷因教我們打破框架，全都要的代價是什麼？",
+    "talking_points": [
+      "如果數學考卷的複選題可以勾「全都要」，那世界會和平還是大亂？",
+      "吐槽現實生活中「大人才不做選擇，因為口袋沒錢」的悲傷真相。"
+    ],
+    "english_keywords": [
+      "Game Theory",
+      "Optimization",
+      "Greed"
+    ],
+    "priority": 85,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ead817fa",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "「這我」跟「我就爛」：用迷因心理學看現代人的躺平哲學！",
+    "summary": "當別人稱讚你或是指出缺點時，一句「這我」直接承認自己就是那個廢物，完美展現了現代人的「反向自嘲防禦機制」。從心理學角度來看，這種大方承認自己爛的態度，反而比打腫臉充胖子還要更有心理韌性。",
+    "talking_points": [
+      "檢視主持人的日常行為，看看哪一項最符合「這我」的標準。",
+      "吐槽以前健康與護理課本教我們要「積極向上」，現在的小孩只想要「原地躺平」."
+    ],
+    "english_keywords": [
+      "Psychology",
+      "Defense Mechanism",
+      "Self-Deprecation"
+    ],
+    "priority": 92,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_54780d1d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「尊嘟假嘟」：可愛到模糊的疊字流行語與語言退化危機？",
+    "summary": "源自抖音的「尊嘟假嘟」（真的假的）用極度可愛的幼態語音迅速洗腦全台。雖然聽久了讓人頭皮發麻，但這種「疊字化」的溝通方式其實歷史悠久，從古詩「迢迢牽牛星」到現代迷因，人類對萌文化的追求從未改變。",
+    "talking_points": [
+      "現場模仿「尊嘟假嘟」的語氣對話，讓另一位主持人起雞皮疙瘩並大喊受不了。",
+      "討論為什麼越幼稚、發音越不標準的詞彙，在網路上反而傳播得越快。"
+    ],
+    "english_keywords": [
+      "Baby Talk",
+      "Linguistic Trend",
+      "Viral Culture"
+    ],
+    "priority": 89,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ef6676c0",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「阿公您怎麼沒感覺」到「Skr」：台灣廣告與流行語的尷尬百年史！",
+    "summary": "從早期的電視廣告台詞「阿公您怎麼沒感覺」，到後來的嘻哈用語「Skr」，台灣人總是能把特定的流行語變成國民迷因。這些洗腦神句背後，其實是廣告商與大眾文化互相結合、甚至互相荼毒的精彩歷史。",
+    "talking_points": [
+      "盤點那些小時候被洗腦、長大覺得超恥的經典廣告台詞。",
+      "吐槽現在的小朋友如果聽到古早味廣告，可能完全無法理解笑點在哪。"
+    ],
+    "english_keywords": [
+      "Advertising",
+      "Pop Culture",
+      "Catchphrase"
+    ],
+    "priority": 87,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.648495+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a05d7126",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「企鵝家族 Pingu」的亂叫迷因：為什麼人類對無意義聲音毫無抵抗力？",
+    "summary": "經典卡通企鵝家族裡的「Noot Noot」成了歷久彌新的全球迷因。這些角色雖然講著沒有意義的火星文，卻能靠著豐富的肢體語言和荒謬的宏亮叫聲傳達所有情緒，證明了人類溝通不一定要靠精準的詞彙。",
+    "talking_points": [
+      "現場重現 Pingu 生氣或興奮時的經典叫聲。",
+      "吐槽開會時如果同事用這種聲音發言，主管應該會直接原地氣炸。"
+    ],
+    "english_keywords": [
+      "Animation",
+      "Non-verbal Communication",
+      "Meme Sound"
+    ],
+    "priority": 86,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_baae360b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "「真．時間管理大師」：迷因背後的生物時鐘與拖延症科學！",
+    "summary": "網路上常笑稱某些人是「時間管理大師」，通常不是指他行程排得很滿，而是指他能在死線前五分鐘完成不可能的任務。從大腦多巴胺與前額葉的運作來看，拖延症其實是人類與生俱來的自我保護與逃避機制。",
+    "talking_points": [
+      "坦白自己寫廣播腳本或作業時，最極端的死線趕工經驗。",
+      "吐槽理化老師講的時間精準跟一般人認知的「最後一刻」完全是兩回事。"
+    ],
+    "english_keywords": [
+      "Procrastination",
+      "Dopamine",
+      "Biological Clock"
+    ],
+    "priority": 91,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_724ad880",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「是在哈囉？」：當一個英文單詞結合莫名其妙的地名與迷因日常！",
+    "summary": "「是在哈囉」迅速攻佔台灣人的日常對話，意思是「搞什麼鬼、搞不清楚狀況」。這個詞融合了英文打招呼與台灣特有的本土疑惑感，展現了強大的中英夾雜文化，也成為大人永遠搞不懂小孩在想什麼的最佳證明。",
+    "talking_points": [
+      "想像外國人聽到「是在哈囉」時，心裡到底是在找哪一個叫哈囉的人。",
+      "吐槽長輩總是學不會這句話的精髓，講出來都有一種莫名的尷尬感。"
+    ],
+    "english_keywords": [
+      "Chinglish",
+      "Slang",
+      "Cross-cultural"
+    ],
+    "priority": 88,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_e4b041e1",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「大型翻車現場」：從網路成語到真實人生的完美崩壞！",
+    "summary": "本來想展現帥氣或專業，卻在眾人面前出大糗，這個現象被完美統稱為「翻車」。從物理上的車輛失控，延伸到社交與網路言論的崩潰，這種「期望與現實的巨大落差」正是當代迷因最愛取笑的題材。",
+    "talking_points": [
+      "分享自己人生中最經典的一次「大型翻車現場」。",
+      "吐槽教科書裡的偉人傳記都把人寫得太完美，完全沒有這種跌股的真實感。"
+    ],
+    "english_keywords": [
+      "Epic Fail",
+      "Reality Check",
+      "Social Mishap"
+    ],
+    "priority": 84,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_3cdc1d4a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「表情包」大戰文字：為什麼我們現在聊天不愛打字只愛傳貼圖？",
+    "summary": "現代人傳訊息常常「講話講到一半就開始丟貓咪貼圖」。從符號學的角度來看，表情包與迷因圖已經取代了部分文字功能，成為傳遞情緒、化解尷尬或結束話題的神兵利器，文字的地位正面臨前所未有的挑戰。",
+    "talking_points": [
+      "測試只用貼圖對話五分鐘，看能不能順利溝通完一個企劃案。",
+      "吐槽國文老師如果看到現在的聯絡簿全都是貼圖，應該會氣到把聯絡簿撕掉。"
+    ],
+    "english_keywords": [
+      "Sticker",
+      "Semiotics",
+      "Visual Communication"
+    ],
+    "priority": 90,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_f6780ed0",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學邏輯",
+    "grade": "國小高年級",
+    "title": "「真理面前，屁都不算」：迷因邏輯與詭辯的數學極限！",
+    "summary": "網路上流傳各種荒謬但又好像很有道理的迷因邏輯（例如：只要我不尷尬，尷尬的就是別人）。這種生活中的「迷因式詭辯」，雖然經不起嚴格的數學與邏輯檢驗，卻往往能精準解決生活中的各種精神內耗。",
+    "talking_points": [
+      "用荒謬的迷因邏輯來反駁另一位主持人的嚴肅提問。",
+      "吐槽數學課本的證明題如果也用這種邏輯，早就被當掉了。"
+    ],
+    "english_keywords": [
+      "Logic",
+      "Fallacy",
+      "Humor"
+    ],
+    "priority": 83,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_35a1f062",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "「阿嬤你覺得呢？」：迷因背後的長輩群組與迷因傳播學！",
+    "summary": "長輩圖跟年輕人的迷因，堪稱網路上最具代表性的兩大文化奇觀。一邊充滿正能量與蓮花背景，另一邊充滿地獄梗與諷刺。這兩種截然不同的視覺語言，其實反映了不同世代大腦神經對資訊處理的極大差異。",
+    "talking_points": [
+      "模仿長輩群組裡早安圖的語氣跟特效字。",
+      "吐槽年輕人發的地獄梗迷因，長輩絕對會在下面留言問「這是真的嗎？」"
+    ],
+    "english_keywords": [
+      "Boomer Humor",
+      "Information Spread",
+      "Visual Culture"
+    ],
+    "priority": 87,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_7038a1d7",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「小孩子才做選擇」：周星馳電影台詞如何變成全民迷因？",
+    "summary": "「大人才不做選擇，我全都要！」這句經典台詞誕生多年後，依然穩居網路迷因界的寶座。它精準諷刺了成人世界的妥協與貪婪，也成為小學生在面對營養午餐兩樣都想吃時的最佳擋箭牌。",
+    "talking_points": [
+      "小時候以為大人真的很爽什麼都能要，長大才發現大人連選都不敢選。",
+      "吐槽如果把這句話用在社會科考題的單選題上，絕對會零分。"
+    ],
+    "english_keywords": [
+      "Pop Culture",
+      "Movie Quote",
+      "Humor"
+    ],
+    "priority": 89,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5ca50b53",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「真香定律」：從王境澤到全人類都逃不過的打臉骨牌效應！",
+    "summary": "「我就是餓死，死外邊，從這裡跳下去，也絕不吃你們一點東西……真香！」這段真人秀畫面成了宇宙級迷因「真香定律」。它完美詮釋了人類在絕對的飢餓或慾望面前，尊嚴有多麼不值一提。",
+    "talking_points": [
+      "分享自己曾經發誓絕對不做某件事，結果最後做得最開心的打臉經驗。",
+      "吐槽道德與生活課本裡教的「言出必行」，在真香定律面前完全破功。"
+    ],
+    "english_keywords": [
+      "Irony",
+      "Human Nature",
+      "Meme Origin"
+    ],
+    "priority": 91,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_9b977f65",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「火星文」的復活祭：從注音文到現在看不懂的符號密碼！",
+    "summary": "七八年級生當年在即時通用的「火星文」（如：降子、偶棉），現在看來幼稚又懷念，而現在的小學生則發展出更新一代的縮寫與符號。每個世代都在努力發明一套大人看不懂的密碼，這其實是青少年渴望獨立的獨特儀式。",
+    "talking_points": [
+      "現場唸出一句十年前的極端火星文，考考另一位主持人看得懂嗎。",
+      "吐槽國文老師當年沒收紙條時，可能得先去上解碼課程才能看懂學生在罵誰。"
+    ],
+    "english_keywords": [
+      "Internet Slang",
+      "Youth Culture",
+      "Cryptic Language"
+    ],
+    "priority": 86,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_e7ebd38b",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "「腦袋空空」的迷因科學：為什麼發呆時大腦反而最耗能？",
+    "summary": "網路上常說自己「腦袋空空、迷因治百病」。但神經科學告訴我們，當你什麼都不做、單純在放空或滑迷因時，大腦的「預設模式網絡」反而開到最大。你在休息，大腦其實正在忙著整理八卦跟迷因！",
+    "talking_points": [
+      "解釋為什麼滑迷因看似在放鬆，看完卻覺得更累的科學原因。",
+      "吐槽老師常罵的上課發呆，其實是人類大腦最高級的背景運作狀態。"
+    ],
+    "english_keywords": [
+      "Default Mode Network",
+      "Neuroscience",
+      "Daydreaming"
+    ],
+    "priority": 92,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_937d380d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「求陰影面積」：從數學考題悲劇變身全網瘋傳的地獄梗！",
+    "summary": "國小數學考卷最愛叫學生「求斜線部分的陰影面積」，這個痛苦的回憶後來被網友惡搞成「當你發生一件慘事時，心理陰影的面積有多大」。數學題目不只折磨學生，還意外成為療癒人心的迷因素材。",
+    "talking_points": [
+      "計算自己聽到明天又要早起上班時的心理陰影面積有多大。",
+      "吐槽數學老師出這種題目時，心裡是不是也充滿了黑暗的惡趣味。"
+    ],
+    "english_keywords": [
+      "Math Trauma",
+      "Meme Culture",
+      "Dark Humor"
+    ],
+    "priority": 85,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_9ef66a04",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「表情管理失敗」：從明星崩壞照到日常尷尬瞬間的迷因學！",
+    "summary": "走在路上突然跌倒，或是拍照時被抓拍到翻白眼的瞬間，往往會變成朋友之間流傳的最強表情包。這種「表情管理失敗」的迷因，讓我們看到完美包裝底下的真實笑點，也拉近了人與人之間的距離。",
+    "talking_points": [
+      "公開自己手機裡最想立刻刪除、卻被朋友截圖保存的黑歷史照片。",
+      "吐槽美勞課或健康課教的儀態端莊，在突如其來的自拍鏡頭前完全無用。"
+    ],
+    "english_keywords": [
+      "Unflattering Photo",
+      "Facial Expression",
+      "Humor"
+    ],
+    "priority": 84,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5cc29bb9",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學邏輯",
+    "grade": "國小高年級",
+    "title": "「貧窮限制我的想像力」：用迷因看經濟學的殘酷級距！",
+    "summary": "當看到富豪們難以理解的奢華消費時，網友就會留言「貧窮限制了我的想像力」。這句話表面上是自我調侃，實際上卻精準點出了貧富差距所帶來的認知鴻溝，連數學上的數字加乘都無法想像那種財富。",
+    "talking_points": [
+      "想像自己如果中樂透頭獎，第一件會做超出想像力的荒謬事是什麼。",
+      "吐槽數學課本的應用題永遠停留在「小明買了十個蘋果」，根本想像不到有錢人的世界。"
+    ],
+    "english_keywords": [
+      "Economic Inequality",
+      "Imagination",
+      "Meme"
+    ],
+    "priority": 88,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_1f967840",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「諧音梗笑話」的核武級災難：為什麼我們越冷越愛講？",
+    "summary": "從「為什麼橘子跌倒叫椪柑？」到各種讓人冷到發抖的諧音梗，這類迷因雖然被視為「地獄級爛笑話」，但它卻擁有讓人忍不住翻白眼卻又嘴角失守的神奇魔力，是華語世界獨有的語言暴力。",
+    "talking_points": [
+      "現場互講三個最爛的諧音梗，看誰先笑出來就輸了。",
+      "吐槽國語日報的成語典故如果變成諧音梗，孔子大概會氣到從墳墓裡跳出來。"
+    ],
+    "english_keywords": [
+      "Puns",
+      "Mandarin Humor",
+      "Wordplay"
+    ],
+    "priority": 94,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_779fd1c5",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "「貓咪是液體做的」：物理學無法解釋的吸貓迷因與科學真相！",
+    "summary": "網路上常說「貓是液體」，因為牠們可以把自己塞進任何奇形怪狀的盒子或杯子裡。從流體力學來看這當然是開玩笑，但貓咪極度柔軟的脊椎與沒有鎖骨的構造，確實讓牠們展現出接近流體的驚人變形能力。",
+    "talking_points": [
+      "分享自家主子做出哪些違反物理定律的柔軟姿勢。",
+      "吐槽自然課本講的固體與液體分類，遇到貓咪直接宣告失效。"
+    ],
+    "english_keywords": [
+      "Cat Physics",
+      "Fluid Dynamics",
+      "Biology"
+    ],
+    "priority": 90,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_21f59b75",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「社會在走，行頭要有」：從本土迷因看台灣特有的江湖兄弟文化！",
+    "summary": "「社會在走，X要有」這類押韻的江湖俚語，透過網路迷因迅速傳播，變成全民朗朗上口的玩笑話。這些帶有草根氣息的句子，其實反映了台灣早期社會特有的生存哲學與幽默感。",
+    "talking_points": [
+      "試著用最道地的兄弟口氣講出一句小學生活日常（例如：社會在走，橡皮擦要有）。",
+      "吐槽公民課本教的法治社會，跟這些江湖迷因傳達的生存法則完全是兩回事。"
+    ],
+    "english_keywords": [
+      "Street Slang",
+      "Taiwanese Culture",
+      "Rhyme"
+    ],
+    "priority": 86,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_55dab878",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「大型真香現場」：從拒絕到沉迷的心理學迷因防線崩潰！",
+    "summary": "嘴巴說不要，身體倒是挺誠實的。這個迷因完美呈現了人類內心的矛盾。從心理學的認知失調理論來看，當我們的行為與信念衝突時，大腦為了減輕焦慮，往往會直接選擇改變信念來配合行為。",
+    "talking_points": [
+      "分享自己曾經堅決不追某部劇或不吃某種食物，最後卻全網刷完的打臉經過。",
+      "吐槽健康教育課本教的「堅定拒絕」，在美食或追劇面前根本是個笑話。"
+    ],
+    "english_keywords": [
+      "Cognitive Dissonance",
+      "Psychology",
+      "Meme"
+    ],
+    "priority": 89,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_809fa135",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "「當你嘗試裝作沒事」的迷因：動物界的尷尬癌與防衛本能！",
+    "summary": "網路上常有貓狗做錯事後「假裝看風景」的爆笑短片。從動物行為學來看，這種人類解讀的「尷尬」，其實是動物面對壓力時的轉移行為，用來緩解緊張情緒的本能反應。",
+    "talking_points": [
+      "模仿寵物被抓包偷吃零食時，那種極度心虛又假裝鎮定的神情。",
+      "吐槽生物課本總是把動物寫得太理性，完全沒提到牠們也會演戲裝傻。"
+    ],
+    "english_keywords": [
+      "Animal Behavior",
+      "Displacement Activity",
+      "Humor"
+    ],
+    "priority": 85,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_d16ce1e4",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小高年級",
+    "title": "「句點王」的誕生：為什麼一個「嗯」字能瞬間凍結所有對話？",
+    "summary": "在聊天軟體裡，回覆一個「嗯」、「好」或是句號，往往會被視為終結話題的「句點神功」。這個現代通訊特有的語言現象，讓標點符號跟簡單字眼擁有了巨大的殺傷力，甚至比直接吵架還要讓人心死。",
+    "talking_points": [
+      "示範收到「嗯。」跟「嗯～」時，內心小劇場的天壤之別。",
+      "吐槽國語文課本教的標點符號用法，完全沒教我們怎麼在已讀不回時自保。"
+    ],
+    "english_keywords": [
+      "Texting Etiquette",
+      "Punctuation",
+      "Communication"
+    ],
+    "priority": 91,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_39cb0e57",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學邏輯",
+    "grade": "國小高年級",
+    "title": "「小明永遠很忙」：數學考卷主角的迷因化與勞動剝削！",
+    "summary": "從小到大，數學考卷裡的小明總是買西瓜、追火車、水管注水。網友戲稱小明是「地表最忙勞工」。這種把數學應用題主角迷因化的現象，成了集體吐槽學生時代痛苦回憶的最強笑點。",
+    "talking_points": [
+      "細數小明在各大科目裡受過的折磨（國文叫他背影，數學叫他追火車）。",
+      "吐槽如果勞動部要調查過勞死，數學考卷裡的小明絕對名列榜首。"
+    ],
+    "english_keywords": [
+      "Math Word Problem",
+      "Meme",
+      "Labor Humor"
+    ],
+    "priority": 93,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_1ea6bbde",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會歷史",
+    "grade": "國小高年級",
+    "title": "「芭比Q了」：當電玩用語變成全民悲劇代名詞的文化奇觀！",
+    "summary": "源自遊戲實況主的「芭比Q了」（Barbeque，意指完蛋了、烤焦了），在短短幾個月內變成全台小學生到大人朗朗上口的口頭禪。這種將特定電玩失誤轉化為通用迷因的速度，展現了當代網路社群驚人的傳播力。",
+    "talking_points": [
+      "現場重現這句話要搭配多麼絕望的表情才算到位。",
+      "吐槽歷史課本如果發生重大戰敗，古人如果會喊這句，氣氛應該會輕鬆很多。"
+    ],
+    "english_keywords": [
+      "Gaming Slang",
+      "Viral Phrase",
+      "Pop Culture"
+    ],
+    "priority": 87,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_2fae87ae",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "生活常識",
+    "grade": "國小中年級",
+    "title": "「大型社死現場」：解構現代人最害怕的社會性死亡迷因！",
+    "summary": "「社會性死亡」是指一個人名譽掃地、在大眾面前出醜到極點，恨不得挖個洞把自己埋起來。這種源自網路社群的新興詞彙，精準捕捉了現代人在高度互聯網社會中，對隱私曝光與尷尬出糗的極致恐懼。",
+    "talking_points": [
+      "分享自己曾在群組傳錯訊息（把要罵主管的訊息傳給主管）的驚悚經驗。",
+      "吐槽健康課本教的心理衛生，完全無法治療這種瞬間社死的精神創傷。"
+    ],
+    "english_keywords": [
+      "Social Death",
+      "Embarrassment",
+      "Modern Slang"
+    ],
+    "priority": 94,
+    "origin": "ai_brainstorm",
+    "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
   }
 ]
