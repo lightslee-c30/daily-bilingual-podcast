@@ -73,5 +73,30 @@
     "episode_title": "今日雙語精華：烏俄局勢擴大、三節獎金縮水危機，以及駱駝駝峰的驚人真相",
     "moved_at_utc": "2026-12-02T18:08:36.113331+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_080c7474",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小中年級",
+    "title": "「0」的發明史：為什麼人類花了幾千年才敢承認「沒有」也是一個數字？",
+    "summary": "古羅馬數字 I、V、X、L、C 裡面完全沒有 0，算起乘法來簡直是地獄！直到古印度數學家發明了「0」與十進位位置記數法，透過阿拉伯傳遍世界，才讓人類算術與現代電腦二進位（0 和 1）成為可能。",
+    "talking_points": [
+      "我們現在稱呼的「阿拉伯數字」，其實真正的原產地是印度喔",
+      "數學界絕對不能踩的禁忌：永遠不能除以 0！"
+    ],
+    "english_keywords": [
+      "zero",
+      "place value",
+      "Roman numerals"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-03",
+    "episode_title": "今日雙語精華：黃仁勳聽證會風波、台灣國語「有沒有想偶」鬧鐘，以及古老「0」的數學祕密！",
+    "moved_at_utc": "2026-12-03T22:06:34.722333+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]

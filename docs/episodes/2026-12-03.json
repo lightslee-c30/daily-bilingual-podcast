@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-03",
+  "episode_title": "今日雙語精華：黃仁勳聽證會風波、台灣國語「有沒有想偶」鬧鐘，以及古老「0」的數學祕密！",
+  "episode_summary": "本集收錄：1. 輝達執行長黃仁勳赴美國參議院面對晶片走私與國安拷問。2. 台灣爆紅的「有沒有想偶」鬧鐘迷因與李四川幽默回應。3. 國小數學課本沒教透的「0」與十進位發明史。",
+  "used_topic_ids": [
+    "rss:BBC News World:0:Jensen Huang says AI",
+    "gnews:台灣國語爆紅有沒有想偶變成鬧鐘鈴",
+    "textbook_subject_analyzer_080c7474"
+  ],
+  "selected_links": [
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "台灣國語爆紅！「有沒有想偶」變成鬧鐘鈴聲 李四川笑喊：叫得起床嗎？",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXdVFqWUNXa1hlazdWZllNa0xwSjhTcFAySG1KUlFUYWtkbGMteHB2YXl5ZVpfbTU5ZlIyUGtRZDAtZlRoSzN6YU54UXVpd1A2RGhVRWVnZGFRQWs?oc=5"
+    },
+    {
+      "title": "「0」的發明史：為什麼人類花了幾千年才敢承認「沒有」也是一個數字？",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎來到我和小蜜的每日雙語知識精華，今天我們有三個超精彩的主題要帶大家深入聊聊。",
+      "en": "Hello everyone, I'm Lee, welcome back to my daily bilingual podcast with Mia; today we have three fascinating topics to dive deep into.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...聽起來今天又有好多科技大瓜跟冷知識噢！",
+      "en": "Wow... sounds like we have plenty of tech gossip and fun facts today!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，首先我們要關注國際熱門的科技焦點，輝達執行長黃仁勳最近出席了一場相當激烈的美國參議院聽證會。",
+      "en": "That's right. First, let's look at a hot international tech headline: Nvidia boss Jensen Huang recently faced an intense Senate hearing.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "在這場聽證會上，議員們針對人工智慧晶片遭密謀走私進入中國市場的敏感問題，展開了非常嚴厲的拷問與質疑。",
+      "en": "At the hearing, lawmakers grilled him hard over the sensitive issue of AI chips being smuggled into the Chinese market.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這背後的關鍵在於美國對高階半導體出口有嚴格管制，任何漏洞都直接牽涉到國家安全的最高層級利益。",
+      "en": "The core issue lies in strict US export controls on advanced semiconductors, where any loophole directly impacts top-tier national security.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "我們可以把這個情況比喻成海關把關，如果頂級防禦裝備不小心流到對手手上，整個防線就會出現巨大的破口。",
+      "en": "We can compare this to customs security; if top-tier defensive gear leaks to a rival, a massive breach forms in the defense line.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....就是說...大佬在大風大浪中賺錢，果然連皮都要繃得很緊噢？",
+      "en": "Uh... meaning... big tech bosses making fortunes still have to walk on thin ice, right?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，說得真貼切，面對國安單局的嚴格檢視，科技巨頭現在連呼吸都必須符合最高合規標準。",
+      "en": "Haha, that is so spot on. Facing strict national security scrutiny, tech giants now have to keep every move fully compliant.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這也提醒我們，當科技發展超越了傳統地緣政治的邊界，企業領袖必須承擔超乎想像的壓力與審查。",
+      "en": "This reminds us that as tech grows beyond geopolitical borders, corporate leaders must carry unimaginable pressure and scrutiny.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸...所以結論就是...晶片賣得再好，老大哥盯著還是得乖乖站好喽？",
+      "en": "Wait... so the conclusion is... no matter how well chips sell, big brother is watching you stand straight?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，完全沒錯，希望這場聽證會能讓全球供應鏈找到更穩健的平衡點，我們趕快進入下一個台灣熱議話題。",
+      "en": "Hehe, exactly right. Let's hope this hearing helps the global supply chain find a steady balance, and move on to our next trending topic.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來這則來自 Google News 台灣趣味熱議，最近在網路上有一句台灣國語爆紅，就是「有沒有想偶」這句話。",
+      "en": "Next up from Google News Taiwan, a funny Taiwanese-accented phrase has gone viral online: have you missed me.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這句可愛的腔調甚至被許多年輕網友惡搞設立成早上的鬧鐘鈴聲，連當事人李四川得知後都幽默笑著問說大家到底叫不叫得起床。",
+      "en": "This cute accent was even set as morning alarm tones by young netizens, and official figure Li Shih-chuan laughed and asked if people can actually wake up to it.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這種幽默的迷因現象展現了台灣社群極強的娛樂解構能力，把嚴肅的政治人物日常轉化成全民參與的日常笑料。",
+      "en": "This humorous meme shows Taiwan's strong viral culture, turning a serious public figure's speech into a fun daily joke for everyone.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "如果用生活比喻來看，這就像是走在路上突然有人對你撒嬌，雖然有點突兀，但聽久了竟然還帶有一點療癒的魔性。",
+      "en": "Using a daily metaphor, it is like someone acting cute to you out of nowhere; a bit sudden, but strangely addictive after a while.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....每天早上被這句萌音吵醒，精神大概立刻錯亂吧！",
+      "en": "Wow... waking up to this cute voice every morning would probably confuse my brain instantly!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，沒錯，這正是網路迷因迷人的地方，它把嚴肅的日常變成了大家紓壓的集體狂歡。",
+      "en": "Haha, exactly, that's the magic of internet memes; they turn serious daily routines into collective stress relief.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "從傳播學角度來看，聲音的獨特辨識度往往比完美的發音更能引起大眾的模仿與二次創作。",
+      "en": "From a communication standpoint, unique voice traits often spark public imitation and remixes much faster than standard pronunciation.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...現在連鬧鐘鈴聲都這麼有戲，難怪大家上班都不會遲到了噢！",
+      "en": "Wow... now even alarm rings are so dramatic, no wonder nobody is late for work anymore!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，遲到可能不會減少，但笑聲絕對變多了，我們接著進入最後一個深度知識重溫的主題。",
+      "en": "Hehe, being late might not drop, but laughter definitely goes up. Let's head into our final deep-dive knowledge topic.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後我們把時空拉回國小數學課本，大家還記得我們每天都在用的「0」這個數字，到底是誰發明的嗎？",
+      "en": "Finally, let's take a trip back to elementary school math textbooks. Do you remember who actually invented the number zero that we use every day?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "古羅馬數字完全沒有零這個概念，導致古人光是做個簡單的乘法運算就像在地獄受苦一樣痛苦。",
+      "en": "Ancient Roman numerals had no concept of zero, making simple multiplication feel like going through absolute hell for ancient folks.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "直到古印度數學家勇敢發明了「0」與十進位的位置記數法，才徹底解放了人類的算術極限。",
+      "en": "It wasn't until ancient Indian mathematicians bravely invented zero and the place value system that human arithmetic limits were unlocked.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這項偉大發明就像是幫繁雜的算術加上了萬能的空格支架，讓所有的數字有了位階與無限擴充的可能。",
+      "en": "This great invention acted like a universal scaffold for messy arithmetic, giving every digit a rank and infinite expansion potential.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！所以說...數學考零分其實不是我的錯，是古人花了好幾千年才搞懂這件事喽？",
+      "en": "Huh?! So... getting zero on math tests isn't my fault; it just took ancient humans thousands of years to figure it out?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呃…咳咳，這邏輯轉得真快，但承認「沒有」這件事在人類思想史上確實是一場巨大的革命。",
+      "en": "Ahem, that logic shifts fast, but admitting nothingness in human intellectual history was truly a massive revolution.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒有零的出現，我們現在的現代電腦二進位科技，以及所有複雜的科學計算都將無法成真。",
+      "en": "Without the emergence of zero, modern computer binary technology and all complex scientific calculations would never have come true.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸...所以結論就是...數學裡最小的那個圓圈圈，才是掌控全人類世界的真正大佬噢？",
+      "en": "Wait... so the conclusion is... that tiny little circle in math is the real boss ruling the whole human world?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，說得太精闢了，希望大家今天聽完這三個主題，對科技、迷因與數字都有了全新的收穫。",
+      "en": "Haha, so brilliantly put. I hope everyone gained fresh insights into tech, memes, and numbers after listening today.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "感謝大家的收聽，我們明天同一時間再見，掰拜！",
+      "en": "Thank you for listening, see you tomorrow at the same time, goodbye!",
+      "speaker_name": "李子 (Lee)"
+    }
+  ],
+  "mp3_filename": "2026-12-03.mp3",
+  "file_size": 3290856,
+  "duration_seconds": 548,
+  "pub_date_rfc2822": "Thu, 03 Dec 2026 22:06:34 +0000"
+}
