@@ -1155,27 +1155,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_f13c8d2e",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "社會科",
-    "grade": "國小中年級",
-    "title": "澎湖玄武岩與「雙心石滬」：古人不用漁網的潮汐捕魚陷阱",
-    "summary": "澎湖群島由遠古海底火山岩漿冷卻形成壯觀的六角柱狀玄武岩，而七美島浪漫爆紅的「雙心石滬」，其實是早期漁民用玄武岩與珊瑚礁徒手堆疊出的智慧捕魚陷阱，漲潮讓魚游進來、退潮就把魚困在石牆內。",
-    "talking_points": [
-      "看似超浪漫的打卡景點，背後其實是魚兒的「心碎陷阱」",
-      "澎湖的「菜宅」石牆是為了幫青菜擋住超強東北季風"
-    ],
-    "english_keywords": [
-      "basalt column",
-      "stone tidal weir",
-      "intertidal zone"
-    ],
-    "priority": 88,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_0f6e5df8",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
@@ -2747,27 +2726,6 @@
       "time calculation"
     ],
     "priority": 90,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
-    "topic_id": "textbook_subject_analyzer_388eb55e",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "數學與生活",
-    "grade": "國小高年級",
-    "title": "莫比烏斯環：把紙條扭半圈黏起來，竟然變成只有「一面」的魔法圈！",
-    "summary": "拿一張長紙條扭轉 180 度黏起來，讓螞蟻沿著表面一直走，不用翻越邊緣竟然能走遍紙條的正面跟背面！更瘋狂的是拿剪刀沿正中央剪一圈，它不會變成兩個圈，而是變成一個兩倍長的大圈圈！",
-    "talking_points": [
-      "資源回收標誌的三個箭頭其實就是一條莫比烏斯環",
-      "輸送帶做成莫比烏斯環可以兩面均勻磨損，壽命直接延長一倍！"
-    ],
-    "english_keywords": [
-      "Mobius strip",
-      "topology",
-      "one-sided surface"
-    ],
-    "priority": 88,
     "origin": "seed",
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
