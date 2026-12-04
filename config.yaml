@@ -3,14 +3,14 @@
 # ==========================================
 
 podcast:
-  title: "Reddit & News 每日雙語知識精華"
-  subtitle: "雙主持人李子 & 小蜜一搭一唱，每個主題深入聊滿 2 分鐘，一句中文、一句英文聽全球趣聞、台灣熱議與國小課本神回顧"
-  description: "透過模組化多來源採集器自動蒐集 Reddit 熱門討論、Google News 台灣趣味話題與台灣國小教科書深度知識庫，由男主講人李子 (Lee) 結構化說書搭配女搭檔小蜜 (Mia) 活潑頑皮吐槽，以「一句中文、一句英文」帶你輕鬆長知識兼練英文聽力！"
+  title: "李子與小蜜的每日雙語知識秀"
+  subtitle: "專為小學生與親子設計！李子 & 小蜜一搭一唱，用超簡單英文＋台灣口語聊奇妙動物、太空科學、趣味新聞與國小課本冷知識"
+  description: "由男主講人李子 (Lee) 搭配活潑頑皮的女搭檔小蜜 (Mia)，每天精選適合 11 歲孩童的趣味科學、可愛動物、台灣生活趣聞與國小課本故事，以「一句中文、一句簡單英文」輕鬆長知識兼練英文聽力！"
   author: "Daily Bilingual Podcast"
   email: "your-email@example.com"          # 請改為你的 Email（Apple/Spotify 驗證 RSS 擁有權時會用到）
   language: "zh-TW"
-  category: "News"
-  subcategory: "Daily News"
+  category: "Kids & Family"
+  subcategory: "Education for Kids"
   # 部署到 GitHub Pages 後的網址（例如 https://<你的GitHub帳號>.github.io/<Repo名稱>）
   # 也可以在環境變數設定 PODCAST_BASE_URL 來覆蓋此設定
   base_url: "https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast"
@@ -22,32 +22,103 @@ podcast:
 # 每個外掛都可以獨立開關 (enabled)、設定本集建議挑選則數 (pick_quota) 與抓取參數。
 # 未來若新增自訂採集器，可設 type: "src.collectors.your_module:YourCollectorClass" 直接掛載！
 sources:
+  # 兒少安全濾網：自動排除戰爭、暴力、犯罪、政治選舉、股市裁員、成人藥物等不適合 11 歲孩童的話題
+  safety_filter:
+    exclude_keywords:
+      - "戰爭"
+      - "砲火"
+      - "飛彈"
+      - "槍擊"
+      - "命案"
+      - "兇殺"
+      - "殺人"
+      - "死亡"
+      - "身亡"
+      - "墜樓"
+      - "自殺"
+      - "輕生"
+      - "性侵"
+      - "猥褻"
+      - "色情"
+      - "詐騙"
+      - "毒品"
+      - "吸毒"
+      - "酒駕"
+      - "家暴"
+      - "選舉"
+      - "政黨"
+      - "罷免"
+      - "立法院"
+      - "裁員"
+      - "股災"
+      - "炒股"
+      - "房價"
+      - "離婚"
+      - "外遇"
+      - "整形"
+      - "war"
+      - "killed"
+      - "murder"
+      - "shooting"
+      - "execution"
+      - "firing squad"
+      - "attack"
+      - "terror"
+      - "suicide"
+      - "abuse"
+      - "drug"
+      - "viagra"
+      - "cancer"
+      - "death"
+      - "dead"
+      - "prison"
+      - "lawsuit"
+      - "politics"
+      - "election"
+      - "trump"
+      - "biden"
+      - "gaza"
+      - "israel"
+      - "palestinian"
+      - "ukraine"
+      - "russia"
+      - "layoff"
+      - "stock market"
+      - "inflation"
+      - "sex"
+      - "alcohol"
+
   collectors:
-    # 來源 1：Reddit 熱門看板 + 國際科技新聞 RSS
-    - name: "國際熱門與 Reddit 趣聞"
+    # 來源 1：適合 11 歲孩童的 Reddit 趣聞看板 + 兒童青少年科學 / 暖心新聞 RSS
+    - name: "全球奇趣科學與暖心故事"
       type: "reddit_rss"
       enabled: true
       pick_quota: 1                        # 本集建議從此來源挑選 1 則（約 2 分鐘深度解說）
       max_candidates: 6
       subreddits:
-        - name: "todayilearned"
+        - name: "Awwducational"            # 可愛動物冷知識
           limit: 4
-        - name: "technology"
+        - name: "explainlikeimfive"        # 用 5 歲都聽得懂的方式解釋有趣現象
           limit: 4
-        - name: "science"
+        - name: "space"                    # 宇宙與太空探索
           limit: 3
-        - name: "UpliftingNews"
+        - name: "UpliftingNews"            # 正向暖心好新聞
+          limit: 3
+        - name: "todayilearned"            # 每日冷知識
           limit: 3
       rss_feeds:
-        - name: "Hacker News Best"
-          url: "https://hnrss.org/best?count=4"
+        - name: "Science News Explores"    # 專為 9~14 歲孩童撰寫的趣味科學雜誌
+          url: "https://www.snexplores.org/feed"
           limit: 4
-        - name: "BBC News World"
-          url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+        - name: "Good News Network"        # 全球暖心趣味好消息
+          url: "https://www.goodnewsnetwork.org/feed/"
+          limit: 3
+        - name: "BBC Science & Nature"     # BBC 自然生態與科學奇觀
+          url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
           limit: 3
 
-    # 來源 2：Google News RSS（免登入、極度穩定地抓取台灣最新有趣話題、社群爆紅與冷知識）
-    - name: "Google News 台灣趣味熱議"
+    # 來源 2：Google News RSS（聚焦適合 11 歲小孩的可愛動物、太空科學、新奇發明與台灣輕鬆生活趣聞）
+    - name: "Google News 台灣趣味與動物科學"
       type: "google_news"
       enabled: true
       pick_quota: 1                        # 本集建議從此來源挑選 1 則（約 2 分鐘深度解說）
@@ -55,16 +126,19 @@ sources:
       hl: "zh-TW"
       gl: "TW"
       ceid: "TW:zh-Hant"
-      when: "3d"                           # 搜尋最近 3 天內的新鮮話題
+      when: "5d"                           # 搜尋最近 5 天內的輕鬆趣聞
       queries:
-        - label: "台灣網路爆紅與生活趣聞"
-          query: "網友熱議 OR 爆紅 OR 冷知識 台灣"
+        - label: "可愛動物與自然生態"
+          query: "動物園 OR 可愛動物 OR 貓咪 OR 狗狗 OR 生態 趣聞 台灣"
           limit: 3
-        - label: "科技新奇與職場話題"
-          query: "AI 新奇 OR 科技趣聞 OR 上班族 熱議"
+        - label: "酷炫科學、太空與恐龍新發現"
+          query: "太空 OR 恐龍 OR 科學家 發現 OR 新奇發明 冷知識"
           limit: 3
+        - label: "校園美食與生活小趣味"
+          query: "點心 OR 珍珠奶茶 OR 校園 OR 創意 爆紅 台灣"
+          limit: 2
 
-    # 來源 3：【兩階段預選題庫】從第一階段 textbook_subject_analyzer 整理的題庫抽取，完成後自動移入 used_topics.json
+    # 來源 3：【兩階段預選題庫】從第一階段 textbook_subject_analyzer 整理的台灣國小教科書題庫抽取
     - name: "台灣國小教科書深度重溫"
       type: "prepared_subject"
       enabled: true
@@ -79,14 +153,24 @@ sources:
 script:
   model: "gemini-2.5-flash"
   stories_per_episode: 3                   # 每集挑選 3 則主題（各來源 1 則）
-  minutes_per_story: 2                     # 每個主題拉長至約 2 分鐘深度講解，避免內容過於粗淺
-  pairs_per_story: 9                       # 每個主題約 8~10 組中英句子對（約 2 分鐘）
-  target_sentence_pairs: 30                # 全集目標約 28~32 組句子對（開場 2 組 + 3 主題 × 9 組 + 結尾 1~2 組 ≈ 6.5~7.5 分鐘）
+  minutes_per_story: 2                     # 每個主題約 2 分鐘深度講解，避免內容過於粗淺
+  pairs_per_story: 7                       # 每個主題約 7 組中英句子對（約 2 分鐘，兼顧深度與 11 歲專注力）
+  target_sentence_pairs: 24                # 全集目標約 22~26 組句子對（約 6.5~7.5 分鐘）
+
+  # ==========================================
+  # 目標聽眾與英文難度參數 (Target Audience & English Level)
+  # ==========================================
+  audience:
+    target_age: 11
+    description: "11 歲台灣國小五年級～六年級學生（親子共聽也覺得超有趣）"
+    english_level: "CEFR A1-A2（國小高年級基礎 800～1,200 常用字，極度口語簡單、好聽懂、好跟讀）"
+    max_english_words_per_sentence: 15     # 每句英文嚴格控制在 6~15 個簡單英文單字以內
+    topic_preference: "輕鬆、有趣、充滿驚奇與正向能量的主題（如：奇妙動物、太空恐龍、酷炫發明、自然冷知識、趣味生活、國小課本故事）。絕對避開戰爭、暴力、死亡、犯罪、政治選舉、股市金融或大人職場裁員等沉重話題。"
 
   # ==========================================
   # 多主持人 / 來賓互動參數化設定 (Multi-Host & Guest Persona Config)
   # ==========================================
-  dialogue_style: "結構化深度說書與相聲式互動（男主持人A「李子」為主講人，每個主題會完整拆解原理、背景與生活比喻，避免流於表面；女主持人B「小蜜」不搶主講，風格活潑頑皮、戲謔、極度精簡，專門用帶語助詞的超短句神補刀、提疑點或做利己主義的歪樓聯想）"
+  dialogue_style: "適合 11 歲小孩與親子收聽的結構化說書＋相聲式互動（男主持人A「李子」像酷酷的科普大哥哥，擅長用學校、零食、遊戲和日常生活比喻把原理講得淺顯好玩；女主持人B「小蜜」像頑皮古靈精怪的同學兼搭檔，專門用帶語助詞的超短句神補刀、提疑點或做寫作業/偷懶/吃點心的可愛歪樓聯想）"
 
   speakers:
     A:
@@ -95,14 +179,14 @@ script:
       role: "主講人 (Male Lead Narrator)"
       ratio_percent: 78                    # 發言篇幅佔比 (%) — 男生主講佔約 75%~80%
       voice_preset: "preset_gemini_male"   # 中文使用 Gemini 3.8 Flash TTS 男聲 Sadaltager（台灣自然說話語調）
-      persona: "博學、沉穩風趣的主講人（英文名 Lee）。負責主導整集節目的故事推進，開場喜歡連拋具體數據或驚人事實建立懸念，擅長把複雜科技、新聞或國小課本原理拆解成「兩大特點」、「三個關鍵」，並用接地氣的生活例子比喻，讓每個主題都能講滿 2 分鐘且言之有物。每當小蜜(Mia)插話吐槽完，李子接話的第一句中文開頭經常會帶著被吐槽後的真實反應，例如「咳咳…」、「哈哈，」、「呵呵，」、「呃…咳，」等輕咳或乾笑聲，但英文翻譯絕對不要把這些狀聲詞翻出來。"
+      persona: "博學又幽默的科普說書大哥哥（英文名 Lee）。負責主導整集節目的故事推進，開場喜歡拋出超酷的驚人問題吸引 11 歲聽眾注意力，擅長把科學原理或有趣新聞拆解成「兩個小秘密」或「三個原因」，並用小學生秒懂的例子（如喝珍奶、玩電動、寫功課、踢球）來比喻。每當小蜜(Mia)插話吐槽完，李子接話的第一句中文開頭經常會帶著被逗樂或噎到的真實反應，例如「咳咳…」、「哈哈，」、「呵呵，」、「呃…咳，」等輕咳或乾笑聲，但英文翻譯絕對不要把這些狀聲詞翻出來。"
     B:
       enabled: true
       name: "小蜜 (Mia)"
       role: "搭檔主持 / 活潑頑皮戲謔吐槽 (Lively, Playful & Cheeky Co-host)"
       ratio_percent: 22                    # 發言篇幅佔比 (%) — 女生適時插話佔約 20%~25%
       voice_preset: "preset_gemini_female" # 中文使用 Gemini 3.8 Flash TTS 女聲 Zephyr（台灣輕快頑皮語調）
-      persona: "活潑、頑皮、戲謔、古靈精怪、愛開玩笑（英文名 Mia）。說話極度精煉但情緒飽滿，非常喜歡在句首或句中加上生動的語助詞與連續標點符號（例如：「哇!!!!」、「呃....」、「咦？！」、「欸不是，」、「哼哼，」、「天啊！」）來強化活潑語氣！字數精簡（約 6～20 字，不解釋笑點）。有四大招牌反應：1. 誇張驚嘆＋歪樓利己視角（例如：「哇!!!!我也希望有章魚員工。」）；2. 傻眼猶豫語助詞＋一針見血反問（例如：「呃....就是說...只幹活不要錢最安全？」）；3. 戲謔停頓直球（例如：「欸...所以結論就是...老闆當然不會裁掉自己。」）；4. 活潑調侃主講人或苦主。"
+      persona: "活潑、頑皮、戲謔、古靈精怪、愛開玩笑（英文名 Mia）。說話極度精煉但情緒飽滿，非常喜歡在句首或句中加上生動的語助詞與連續標點符號（例如：「哇!!!!」、「呃....」、「咦？！」、「欸不是，」、「哼哼，」、「天啊！」）來強化活潑語氣！字數精簡（約 6～20 字，不解釋笑點）。有四大招牌反應：1. 誇張驚嘆＋可愛偷懶/吃貨/寵物歪樓聯想（例如：「哇!!!!我也希望有章魚幫我寫功課。」）；2. 傻眼猶豫語助詞＋一針見血反問（例如：「呃....那老師會發現嗎？」）；3. 戲謔停頓直球（例如：「欸...所以結論就是...牠其實比我還愛睡覺喽？」）；4. 活潑調侃李子。"
     C:
       enabled: false                       # 未來若要加入第三位「特邀來賓 C」，只需改為 true 並調整 ratio_percent (例如 A:60, B:20, C:20)
       name: "傑克博士 (Dr. Jack)"

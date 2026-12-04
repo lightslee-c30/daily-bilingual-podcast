@@ -108,8 +108,22 @@ def build_prompt(
     script_cfg = script_cfg or {}
     active_speakers = get_active_speakers(script_cfg)
     minutes_per_story = int(script_cfg.get("minutes_per_story", 2))
-    pairs_per_story = int(script_cfg.get("pairs_per_story", max(8, round((target_pairs - 4) / max(1, stories_count)))))
+    pairs_per_story = int(script_cfg.get("pairs_per_story", max(6, round((target_pairs - 3) / max(1, stories_count)))))
     total_minutes = max(5, stories_count * minutes_per_story + 1)
+
+    audience_cfg = script_cfg.get("audience", {})
+    target_age = audience_cfg.get("target_age", 11)
+    audience_desc = audience_cfg.get(
+        "description", f"{target_age} 歲台灣國小五年級～六年級學生（親子共聽也覺得超有趣）"
+    )
+    english_level = audience_cfg.get(
+        "english_level", "CEFR A1-A2（國小高年級基礎 800～1,200 常用字，極度口語簡單、好聽懂、好跟讀）"
+    )
+    max_en_words = int(audience_cfg.get("max_english_words_per_sentence", 15))
+    topic_preference = audience_cfg.get(
+        "topic_preference",
+        "輕鬆、有趣、充滿驚奇與正向能量的主題（如：奇妙動物、太空恐龍、酷炫發明、自然冷知識、趣味生活、國小課本故事）。絕對避開戰爭、暴力、死亡、犯罪、政治選舉、股市金融或大人職場裁員等沉重話題。",
+    )
 
     dialogue_style = script_cfg.get(
         "dialogue_style",
@@ -160,15 +174,33 @@ def build_prompt(
     speakers_block = "\n".join(speaker_lines)
     valid_ids_str = " / ".join(f'"{sid}"' for sid in valid_speaker_ids)
 
-    return f"""你是一位頂尖的中英雙語 Podcast 編劇，請為今日（{date_str}）的節目撰寫一集約 {total_minutes} 分鐘的多人深度對談雙語講稿。
-請從以下今日各來源蒐集到的候選題材清單中，挑選最有趣、最有話題性與知識含金量的 {stories_count} 則主題。
+    return f"""你是一位專為 **{audience_desc}** 打造節目的頂尖中英雙語 Podcast 編劇！
+請為今日（{date_str}）的節目撰寫一集約 {total_minutes} 分鐘的輕鬆有趣、充滿知識亮點的雙人互動講稿。
+請從以下今日各來源蒐集到的候選題材清單中，挑選最能吸引 **{target_age} 歲小孩**、最輕鬆有趣又有知識價值的 {stories_count} 則主題。
 {quota_rules}
-【每則主題深度企劃：單一主題約 {minutes_per_story} 分鐘（約 {pairs_per_story} 組中英句子對），絕不走馬看花！】
-為了避免內容過於粗淺，每一個主題都必須有完整起承轉合，請分配約 {pairs_per_story - 1}～{pairs_per_story + 1} 組句子對深入探討：
-1. **懸念與事實開場（2 組）**：李子直接拋出反常識現象、具體數據或懷舊共鳴（例如國小課本背過的謎題）。
-2. **核心原理解析與生活比喻（3～4 組）**：李子把背後的科學原理、歷史脈絡或事件原因拆解成「兩個關鍵」或「接地氣比喻」，讓聽眾真的學到東西而非只聽標題。
-3. **小蜜頑皮吐槽 / 疑點反問 + 李子接招（2～3 組）**：小蜜在關鍵處插話破盲點或歪樓聯想，李子先發出輕咳或乾笑再順勢延伸解釋。
-4. **延伸彩蛋與道地英文亮點收尾（1 組）**：補充一個驚人延伸冷知識（或把該主題核心英文詞彙自然融進英文句裡），漂亮收束轉場到下一個主題。
+【目標聽眾與選題嚴格把關（專為 {target_age} 歲小孩設計！）】
+- 選題原則：{topic_preference}
+- 如果候選清單中混入任何沉重、暴力、戰爭、政治、股市投資或大人職場焦慮的話題，請**直接跳過不要選**，改選清單裡最輕鬆好玩、充滿好奇心的動物、太空、科學、生活或國小課本題目！
+- 中文解說請用 11 歲小孩一聽就懂、覺得超酷的說法（善用學校、零食、寵物、卡通、電動等生活比喻），不要講枯燥的大人術語。
+
+【★ 英文難度核心要求：{english_level} ★】
+為了讓 {target_age} 歲小孩「一聽就懂、而且敢開口跟著唸」，每一句 `"en"` 必須嚴格遵守以下「超簡單英文」原則：
+1. **短句原則**：每句英文請控制在 **6～{max_en_words} 個英文單字**（盡量拆成簡單的主詞＋動詞＋受詞短句，不要寫又長又繞的多重子句！）。
+2. **基礎常用字原則**：優先使用國小到國一常見的日常單字（如 `smart`, `fast`, `cool`, `help`, `move`, `make`, `find`, `push`, `fly`, `amazing`, `fun`, `secret`）。**嚴禁使用艱澀學術字或大人新聞字**（例如：不要用 `algorithmic`, `optimization`, `aerodynamic`, `phenomenon`, `consequently`, `unprecedented`, `infrastructure`）。
+3. **白話改寫示範（務必比照這個難度寫英文！）**：
+   - ❌ 太難（大人新聞英文）：*"Aerodynamic lift force overcomes gravity, enabling massive aircraft to soar."*
+   - ✅ 11歲超好懂版：*"The air pushes the wing up, so the big plane can fly!"*
+   - ❌ 太難：*"Scientists discovered a fascinating biological adaptation in marine creatures."*
+   - ✅ 11歲超好懂版：*"Scientists found a very cool trick in sea animals."*
+   - ❌ 太難：*"Consequently, this phenomenon drastically reduces your energy consumption."*
+   - ✅ 11歲超好懂版：*"So this cool trick helps you save a lot of energy!"*
+
+【每則主題深度企劃：單一主題約 {minutes_per_story} 分鐘（約 {pairs_per_story} 組中英句子對），淺顯但不粗淺！】
+每一個主題都要讓小朋友聽完覺得「哇！我明天去學校一定要跟同學分享這個！」，請分配約 {pairs_per_story - 1}～{pairs_per_story + 1} 組句子對：
+1. **超酷提問／驚奇開場（1～2 組）**：李子直接拋出小朋友一定會好奇的問題或驚人數字。
+2. **淺顯原理解析＋生活比喻（2～3 組）**：李子把背後的科學或故事拆解成「兩個小秘密」，用生活例子講得活靈活現。
+3. **小蜜活潑頑皮吐槽／歪樓聯想 + 李子「咳咳／哈哈」接招（2 組）**：小蜜站在小朋友角度開可愛的玩笑（如偷懶、寫功課、吃點心），李子輕咳或乾笑後幽默回應。
+4. **延伸彩蛋與簡單英文金句收尾（1 組）**：留下一個好記又好玩的延伸冷知識，順暢轉到下一個主題。
 
 【整體對談互動風格】
 {dialogue_style}
@@ -177,29 +209,28 @@ def build_prompt(
 {speakers_block}
 
 【互動節奏精髓（男主講「李子 Lee」說書 + 女搭檔「小蜜 Mia」活潑頑皮戲謔神補刀）】
-1. **男生主導敘事（"A" 李子 / 英文名 Lee，佔約 75%~80%）**：所有新聞背景、數據拆解、原理解析與故事推進都由男主持人（"A"）負責主講。開場不要空泛寒暄，直接拋出今天最驚人的亮點。
+1. **男生主導敘事（"A" 李子 / 英文名 Lee，佔約 75%~80%）**：所有故事背景、驚人數據與原理解析都由李子負責主講。單句中文長度也配合簡單英文控制得輕快好吸收（約 18～38 字），這樣對應的英文就能保持簡短好懂（6～{max_en_words} 字）！
 2. **女生活潑頑皮戲謔插話（"B" 小蜜 / 英文名 Mia，佔約 20%~25%，極度精簡、滿滿語助詞與情緒張力）**：
-   - **黃金法則一：字數精簡（每句中文僅 6～20 字，英文僅 4～14 字），絕對不要解釋笑點**！
-   - **黃金法則二：善用活潑語助詞與連續標點符號（`哇!!!!`、`呃....`、`咦？！`、`欸不是...`、`吼，`、`哈哈！`）**，讓 Gemini 語音引擎（`Zephyr`）讀出超有活力的抑揚頓挫與表情感！
-   - **技巧一：誇張驚嘆（`哇!!!!`）＋ 歪樓的「慣老闆/小財迷」利己聯想**：
-     * ✅ 小蜜活潑版：「哇!!!!我也希望有章魚員工。」(Wow! I wish I had octopus employees too!)
-   - **技巧二：猶豫傻眼語助詞（`呃....` / `咦...`）＋ 冷不防的一針見血反問**：
-     * ✅ 小蜜活潑版：「呃....就是說...只幹活不要錢最安全？」(Uh... meaning... working for free is the safest?)
-   - **技巧三：戲謔語助詞（`欸...` / `哼哼，`）＋ 停頓（`...`）＋ 戳破大道理的大白話（句尾語助詞請用「噢」或「喽」，不要用「耶」或「囉」）**：
-     * ✅ 小蜜活潑版：「欸...所以結論就是...老闆當然不會裁掉自己。」(Wait... so the conclusion is... bosses obviously won't fire themselves.)
-     * ✅ 小蜜活潑版：「哇...現在連找藉口都省了噢！」(Wow... now they don't even bother making excuses!)
-     * ✅ 小蜜活潑版：「咦？坐著不動的人...果然最貴喽？」(Huh? People who just sit still... are indeed the most expensive?)
+   - **黃金法則一：字數精簡（每句中文僅 6～18 字，英文僅 4～11 字），絕對不要解釋笑點**！
+   - **黃金法則二：善用活潑語助詞與連續標點符號（`哇!!!!`、`呃....`、`咦？！`、`欸不是...`、`吼，`、`哈哈！`）**，句尾語助詞請用「噢」或「喽」，不要用「耶」或「囉」！
+   - **技巧一：誇張驚嘆（`哇!!!!`）＋ 可愛偷懶／吃貨歪樓聯想**：
+     * ✅ 小蜜活潑版：「哇!!!!我也希望有章魚幫我寫功課。」(Wow! I want an octopus to do my homework too!)
+   - **技巧二：猶豫傻眼語助詞（`呃....` / `咦...`）＋ 頑皮反問**：
+     * ✅ 小蜜活潑版：「呃....那老師會發現嗎？」(Uh... will the teacher find out?)
+   - **技巧三：戲謔停頓（`...`）＋ 可愛大白話總結**：
+     * ✅ 小蜜活潑版：「哇...牠聽起來比我還愛睡覺噢！」(Wow... it sounds even sleepier than me!)
+     * ✅ 小蜜活潑版：「咦？所以我吹一口氣就能飛起來喽？」(Huh? So I can fly just by blowing air?)
 3. **【關鍵細節】李子在小蜜發言後的「輕咳 / 乾笑」真實反應（僅限中文，英文不翻！）**：
-   - 每當小蜜（"B"）吐槽或插話完，下一句輪到李子（"A"）接話時，李子的 `"zh"` 開頭**必須**加上自然的輕咳、清嗓或乾笑狀聲詞（例如：`"咳咳，沒錯，"`、`"哈哈，說到點子上了，"`、`"呵呵…除了當老闆之外，"`、`"呃…咳咳，這總結得太狠了，"`），展現被小蜜噎到或逗樂的真實對話感！
-   - **但是李子該句的 `"en"` 英文翻譯中，絕對不要翻譯出這些輕咳或乾笑聲**（不要出現 `Ahem`、`Haha`、`Hehe`、`Cough`），直接翻譯後面的正式語意內容即可！
+   - 每當小蜜（"B"）吐槽或插話完，下一句輪到李子（"A"）接話時，李子的 `"zh"` 開頭**必須**加上自然的輕咳、清嗓或乾笑狀聲詞（例如：`"咳咳，沒錯，"`、`"哈哈，想得美喔，"`、`"呵呵…其實沒那麼簡單，"`、`"呃…咳咳，這想法太酷了，"`），展現被小蜜逗樂的真實對話感！
+   - **但是李子該句的 `"en"` 英文翻譯中，絕對不要翻譯出這些輕咳或乾笑聲**（不要出現 `Ahem`、`Haha`、`Hehe`、`Cough`），直接用超簡單英文翻譯後面的正式意思即可！
 
 【節目核心規則：每個發言段落皆為「一句中文、再一句英文」】
 1. 整集講稿由多個「句子對 (segments)」組成，每個 segment 包含：
    - `"speaker"`: 發言者代號（必須是 {valid_ids_str} 之一）。
-   - `"zh"`: 該主持人說的一句自然繁體中文（台灣習慣用語，口語生動、適合直接朗讀；主講人約 25～50 字，小蜜吐槽句精簡至 6～20 字）。
-   - `"en"`: 對應同一句語氣與意思的自然道地口語英文（長度約 6～28 個英文單字，保留吐槽或驚嘆的語氣，適合英語學習者邊聽邊學道地口語表達）。
-2. 請確保每個 segment 的 `"zh"` 與 `"en"` 語意與情緒完全對應，因為系統會先用該名主持人的中文聲音唸完 `"zh"`，接著立刻用英文唸出 `"en"`！
-3. 總共請產出約 {target_pairs} 組句子對（範圍 {max(24, target_pairs - 2)}～{target_pairs + 4} 組），確保每個主題都能紮實聊滿約 {minutes_per_story} 分鐘，且各個 `"speaker"` 的篇幅符合設定比例（{", ".join(f"{s['id']}:{s['normalized_percent']}%" for s in active_speakers)}）。
+   - `"zh"`: 該主持人說的一句自然繁體中文（台灣口語、親切生動；李子每句約 18～38 字，小蜜吐槽句精簡至 6～18 字）。
+   - `"en"`: 對應同一句意思的 **11歲簡單英文**（長度嚴格控制在 **6～{max_en_words} 個簡單單字**，用最直覺的日常詞彙表達相同意思與語氣）。
+2. 請確保每個 segment 的 `"zh"` 與 `"en"` 語意完全對應，因為系統會先用該名主持人的中文聲音唸完 `"zh"`，接著立刻用慢速清晰的英文唸出 `"en"`！
+3. 總共請產出約 {target_pairs} 組句子對（範圍 {max(20, target_pairs - 2)}～{target_pairs + 3} 組），確保每個主題都能紮實有趣地聊滿約 {minutes_per_story} 分鐘，且各個 `"speaker"` 的篇幅符合設定比例（{", ".join(f"{s['id']}:{s['normalized_percent']}%" for s in active_speakers)}）。
 4. 注意事項：
    - 嚴禁在 `"zh"` 或 `"en"` 句子中出現 Markdown 符號（如 `*`, `#`, `-`）、括號註解、角色名稱前綴或網址，所有數字與縮寫請寫成適合語音合成 (TTS) 直接唸出來的文字。
    - `"zh"` 內請勿夾雜英文單字（專有名詞可音譯或直接用中文表達），讓中文發音純粹自然；英文則放在 `"en"`。
@@ -207,7 +238,7 @@ def build_prompt(
 
 請嚴格輸出符合以下格式的 JSON 物件：
 {{
-  "episode_title": "今日雙語精華：...(吸引人的中英或中文標題)",
+  "episode_title": "今日雙語知識秀：...(讓小朋友一看就想聽的活潑中文標題)",
   "episode_summary": "本集收錄：1. ... 2. ... 3. ... (約 120 字內的節目簡介，會顯示在 Podcast App 中)",
   "used_topic_ids": ["候選清單中實際採用的 TopicID 1", "TopicID 2", "TopicID 3"],
   "selected_links": [
@@ -216,18 +247,18 @@ def build_prompt(
   "segments": [
     {{
       "speaker": "A",
-      "zh": "大家好，我是李子，歡迎回到我和小蜜的每日雙語知識精華，今天我們有三個超精彩的主題要深入聊。",
-      "en": "Hello everyone, I'm Lee, welcome back to my daily bilingual podcast with Mia; today we have three fascinating topics to dive deep into."
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的秘密要告訴大家！",
+      "en": "Hi everyone, I'm Lee! Today Mia and I have three super cool secrets for you!"
     }},
     {{
       "speaker": "B",
-      "zh": "哇...聽起來今天又有好多八卦跟冷知識噢！",
-      "en": "Wow... sounds like we have plenty of juicy stories and fun facts today!"
+      "zh": "哇...聽起來今天又有好多好玩的故事噢！",
+      "en": "Wow! It sounds like we have lots of fun stories today!"
     }}
   ]
 }}
 
-【今日候選熱門話題、台灣熱議與預選知識庫清單】：
+【今日候選輕鬆科學、可愛動物、台灣趣聞與國小課本清單】：
 {joined_candidates}
 """
 

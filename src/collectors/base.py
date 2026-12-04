@@ -13,6 +13,32 @@ def clean_html(raw_html: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def is_topic_safe_for_audience(
+    title: str,
+    summary: str,
+    exclude_keywords: List[str] | None = None,
+) -> bool:
+    """
+    依 config.yaml 的 sources.safety_filter.exclude_keywords 過濾不適合 11 歲孩童的沉重、暴力、政治或成人話題。
+    若包含任一排除關鍵字則回傳 False。
+    """
+    if not exclude_keywords:
+        return True
+    combined = f"{title} {summary}".lower()
+    for kw in exclude_keywords:
+        kw_clean = str(kw).strip().lower()
+        if not kw_clean:
+            continue
+        # 英文單字採用詞邊界比對，避免誤殺 (例如 "war" 不誤殺 "warm" / "award")
+        if re.fullmatch(r"[a-z0-9\s\-]+", kw_clean):
+            if re.search(rf"\b{re.escape(kw_clean)}\b", combined):
+                return False
+        else:
+            if kw_clean in combined:
+                return False
+    return True
+
+
 class BaseCollector(ABC):
     """
     所有資料蒐集外掛（Collector）的統一基底類別。

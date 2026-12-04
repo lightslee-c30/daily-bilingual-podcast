@@ -5,7 +5,7 @@ from typing import Any, Dict, List
 from urllib.parse import quote_plus
 import feedparser
 import requests
-from src.collectors.base import BaseCollector, clean_html
+from src.collectors.base import BaseCollector, clean_html, is_topic_safe_for_audience
 
 logger = logging.getLogger(__name__)
 
@@ -59,8 +59,15 @@ class GoogleNewsCollector(BaseCollector):
                 {"label": "科技與冷知識", "query": "AI 趣聞 OR 科學發現 OR 冷知識", "limit": 3},
             ]
 
+        exclude_kws = (
+            self.global_config.get("sources", {})
+            .get("safety_filter", {})
+            .get("exclude_keywords", [])
+        )
+
         collected: List[Dict[str, Any]] = []
         seen_titles: set[str] = set()
+        filtered_count = 0
 
         for q_item in queries:
             if isinstance(q_item, str):
@@ -100,6 +107,11 @@ class GoogleNewsCollector(BaseCollector):
                     summary = clean_html(entry.get("summary", "") or entry.get("description", ""))
                     if len(summary) > 450:
                         summary = summary[:450] + "..."
+
+                    if not is_topic_safe_for_audience(pure_title, summary, exclude_kws):
+                        filtered_count += 1
+                        continue
+
                     link = entry.get("link", "")
                     published = entry.get("published", "")
 
@@ -132,5 +144,7 @@ class GoogleNewsCollector(BaseCollector):
             time.sleep(0.4)
 
         selected = collected[:max_candidates]
-        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則 Google News 熱門話題候選。")
+        if filtered_count > 0:
+            logger.info(f"[{self.name}] 已自動過濾 {filtered_count} 則不適合 11 歲聽眾的沉重或敏感新聞。")
+        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則輕鬆有趣的 Google News 話題候選。")
         return selected

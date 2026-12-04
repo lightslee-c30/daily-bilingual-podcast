@@ -98,5 +98,30 @@
     "episode_title": "今日雙語精華：黃仁勳聽證會風波、台灣國語「有沒有想偶」鬧鐘，以及古老「0」的數學祕密！",
     "moved_at_utc": "2026-12-03T22:06:34.722333+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_0954f2ba",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "大腦與記憶力：為什麼「睡一覺」竟然能讓背單字跟解題變厲害？",
+    "summary": "健康課強調小學生要睡滿九小時，不只是為了長高（生長激素主要在深層睡眠分泌），睡眠時大腦海馬迴還會像檔案整理員一樣，把白天學到的短期記憶打包存進長期記憶區，順便幫大腦清洗代謝廢物！",
+    "talking_points": [
+      "熬夜臨時抱佛腳最虧的地方：少了睡眠存檔，隔天考完瞬間全忘光",
+      "大腦只佔體重 2%，卻消耗了人體 20% 的能量"
+    ],
+    "english_keywords": [
+      "deep sleep",
+      "memory consolidation",
+      "hippocampus"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-04",
+    "episode_title": "今日雙語知識秀：古老昆蟲的24隻腳、貓咪的快遞大冒險，以及為什麼睡覺能讓大腦變聰明！",
+    "moved_at_utc": "2026-12-04T01:03:30.804434+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]

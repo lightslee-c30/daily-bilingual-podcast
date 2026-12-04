@@ -3,7 +3,7 @@ import time
 from typing import Any, Dict, List
 import feedparser
 import requests
-from src.collectors.base import BaseCollector, clean_html
+from src.collectors.base import BaseCollector, clean_html, is_topic_safe_for_audience
 
 logger = logging.getLogger(__name__)
 
@@ -248,14 +248,31 @@ class RedditRssCollector(BaseCollector):
             if not url:
                 continue
             logger.info(f"[{self.name}] 正在抓取新聞來源: {rss_name}...")
-            items = fetch_rss_feed(rss_name, url, limit=limit)
+            items = fetch_rss_feed(rss_name, url, limit=limit + 4)
             all_posts.extend(items)
 
-        selected = all_posts[:max_items]
+        # 套用兒少友善關鍵字過濾 (排除暴力、戰爭、政治、成人或沉重話題)
+        exclude_kws = (
+            self.global_config.get("sources", {})
+            .get("safety_filter", {})
+            .get("exclude_keywords", [])
+        )
+        safe_posts = [
+            p
+            for p in all_posts
+            if is_topic_safe_for_audience(
+                p.get("title", ""), p.get("summary", ""), exclude_kws
+            )
+        ]
+        filtered_out = len(all_posts) - len(safe_posts)
+        if filtered_out > 0:
+            logger.info(f"[{self.name}] 已自動過濾 {filtered_out} 則不適合 11 歲聽眾的沉重或成人話題。")
+
+        selected = safe_posts[:max_items]
         for item in selected:
             item["collector_type"] = self.collector_type
             item["collector_name"] = self.name
             item["pick_quota"] = self.pick_quota
 
-        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則國際熱門話題候選。")
+        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則輕鬆有趣的國際話題候選。")
         return selected
