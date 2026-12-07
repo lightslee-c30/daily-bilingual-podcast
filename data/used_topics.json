@@ -198,5 +198,30 @@
     "episode_title": "今日雙語知識秀：蠍子毛髮超強呼吸感、貓咪旅行大冒險與神奇磁鐵的秘密！",
     "moved_at_utc": "2026-12-05T04:12:38.108961+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_39418801",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小中年級",
+    "title": "為什麼手泡水太久會「皺巴巴」？科學家發現這竟然是人體防滑胎紋！",
+    "summary": "泡澡或游泳太久，手指跟腳趾皮膚會起皺，以前以為只是皮膚吸水膨脹，但後來發現如果手指神經受損竟然就不會起皺！原來這是自律神經刻意啟動的演化功能，像雨天輪胎排水紋一樣，讓你在水裡抓東西更不易滑手！",
+    "talking_points": [
+      "身體內建的「雨胎模式」，泡水幾分鐘自動切換",
+      "為什麼只有手掌跟腳底會起皺，肚子跟手臂卻不會？"
+    ],
+    "english_keywords": [
+      "wrinkled fingers",
+      "evolution",
+      "grip"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-07",
+    "episode_title": "今日雙語知識秀：蠍子毛髮超神呼吸感應、貓咪紙箱驚奇旅行與手指泡水皺巴巴的秘密！",
+    "moved_at_utc": "2026-12-07T00:57:57.068646+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
