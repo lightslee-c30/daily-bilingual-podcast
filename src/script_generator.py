@@ -3,11 +3,85 @@ import json
 import logging
 import os
 import re
+import time
 from typing import Any, Dict, List
 import requests
 from src.audio_generator import get_gemini_api_keys
 
 logger = logging.getLogger(__name__)
+
+
+def build_script_response_schema(valid_speaker_ids: List[str]) -> Dict[str, Any]:
+    """
+    定義 Gemini API 原生 Structured Outputs 的 responseSchema，
+    在 Token 解碼階段就強制約束合法 JSON 語法，徹底杜絕 JSONDecodeError (Expecting ':' delimiter 等錯誤)。
+    """
+    speaker_schema: Dict[str, Any] = {"type": "STRING"}
+    if valid_speaker_ids:
+        speaker_schema["enum"] = valid_speaker_ids
+
+    return {
+        "type": "OBJECT",
+        "properties": {
+            "episode_title": {"type": "STRING"},
+            "episode_summary": {"type": "STRING"},
+            "used_topic_ids": {
+                "type": "ARRAY",
+                "items": {"type": "STRING"},
+            },
+            "selected_links": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "title": {"type": "STRING"},
+                        "url": {"type": "STRING"},
+                    },
+                    "required": ["title", "url"],
+                },
+            },
+            "segments": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "speaker": speaker_schema,
+                        "zh": {"type": "STRING"},
+                        "en": {"type": "STRING"},
+                    },
+                    "required": ["speaker", "zh", "en"],
+                },
+            },
+        },
+        "required": [
+            "episode_title",
+            "episode_summary",
+            "used_topic_ids",
+            "selected_links",
+            "segments",
+        ],
+    }
+
+
+def parse_json_safely(raw_text: str) -> Dict[str, Any]:
+    """容錯解析 Gemini 回傳的 JSON 文字（自動清理 Markdown 圍欄與尾端多餘逗號）。"""
+    cleaned = raw_text.strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+    cleaned = cleaned.strip()
+
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        # 擷取最外層 { ... } 並移除尾端多餘逗號 (trailing commas) 後再嘗試一次
+        start = cleaned.find("{")
+        end = cleaned.rfind("}")
+        if start != -1 and end > start:
+            candidate = cleaned[start : end + 1]
+            candidate = re.sub(r",\s*([}\]])", r"\1", candidate)
+            return json.loads(candidate)
+        raise
 
 
 def clean_zh_transcript_text(text: str, script_cfg: Dict[str, Any] | None = None) -> str:
@@ -304,42 +378,89 @@ def generate_bilingual_script(
         speakers_desc = ", ".join(
             f"{s['id']}:{s['name']}({s['normalized_percent']}%)" for s in active_speakers
         )
+        valid_speaker_ids = [s["id"] for s in active_speakers]
+        response_schema = build_script_response_schema(valid_speaker_ids)
+
         logger.info(
             f"正在使用 Gemini ({model_name}) 撰寫雙語對談講稿 [陣容: {speakers_desc}, 可用 Keys: {len(api_keys)} 把]..."
         )
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "temperature": 0.75,
-            },
-        }
-        resp = None
-        for k_idx, api_key in enumerate(api_keys):
-            resp = requests.post(
-                url,
-                headers={"x-goog-api-key": api_key},
-                json=payload,
-                timeout=90,
-            )
-            if resp.status_code == 200:
-                break
-            logger.warning(
-                f"Gemini 講稿生成 Key#{k_idx + 1} 回傳 HTTP {resp.status_code}，嘗試下一把 Key..."
-            )
-        if not resp or resp.status_code != 200:
-            raise RuntimeError(
-                f"Gemini API 呼叫失敗 (HTTP {resp.status_code if resp else 'N/A'}): {resp.text[:400] if resp else ''}"
-            )
 
-        resp_json = resp.json()
-        try:
-            raw_text = resp_json["candidates"][0]["content"]["parts"][0]["text"]
-        except (KeyError, IndexError) as e:
-            raise RuntimeError(f"無法解析 Gemini 回應結構: {resp_json}") from e
+        max_gen_attempts = 3
+        data = None
+        last_err: Exception | None = None
 
-        data = json.loads(raw_text)
+        for gen_attempt in range(1, max_gen_attempts + 1):
+            # 若發生重試，逐步降低 temperature 提高輸出穩定性
+            temp = max(0.35, 0.72 - (gen_attempt - 1) * 0.15)
+            payload = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {
+                    "responseMimeType": "application/json",
+                    "responseSchema": response_schema,
+                    "temperature": temp,
+                    "maxOutputTokens": 8192,
+                },
+            }
+
+            resp = None
+            for k_idx, api_key in enumerate(api_keys):
+                try:
+                    resp = requests.post(
+                        url,
+                        headers={"x-goog-api-key": api_key},
+                        json=payload,
+                        timeout=90,
+                    )
+                    if resp.status_code == 200:
+                        break
+                    logger.warning(
+                        f"Gemini 講稿生成 Key#{k_idx + 1} 回傳 HTTP {resp.status_code}，嘗試下一把 Key..."
+                    )
+                except requests.RequestException as req_err:
+                    logger.warning(
+                        f"Gemini 講稿生成 Key#{k_idx + 1} 連線異常 ({req_err})，嘗試下一把 Key..."
+                    )
+
+            if not resp or resp.status_code != 200:
+                last_err = RuntimeError(
+                    f"Gemini API 呼叫失敗 (HTTP {resp.status_code if resp else 'N/A'}): {resp.text[:400] if resp else ''}"
+                )
+                if gen_attempt < max_gen_attempts:
+                    time.sleep(3)
+                    continue
+                raise last_err
+
+            resp_json = resp.json()
+            try:
+                raw_text = resp_json["candidates"][0]["content"]["parts"][0]["text"]
+            except (KeyError, IndexError) as e:
+                last_err = RuntimeError(f"無法解析 Gemini 回應結構: {resp_json}")
+                logger.warning(f"第 {gen_attempt}/{max_gen_attempts} 次取得文字失敗: {e}")
+                if gen_attempt < max_gen_attempts:
+                    time.sleep(2)
+                    continue
+                raise last_err from e
+
+            try:
+                parsed = parse_json_safely(raw_text)
+                if isinstance(parsed, dict) and parsed.get("segments"):
+                    data = parsed
+                    break
+                last_err = RuntimeError("Gemini 回傳的 JSON 中沒有 segments 內容！")
+                logger.warning(f"第 {gen_attempt}/{max_gen_attempts} 次講稿缺少 segments，準備重試...")
+            except json.JSONDecodeError as je:
+                last_err = je
+                logger.warning(
+                    f"第 {gen_attempt}/{max_gen_attempts} 次解析 Gemini JSON 失敗 ({je})，"
+                    f"已自動重新請求更穩定的結構化講稿..."
+                )
+
+            if gen_attempt < max_gen_attempts:
+                time.sleep(2)
+
+        if not data:
+            raise last_err or RuntimeError("多次嘗試後仍無法取得有效的 Gemini 講稿 JSON。")
 
     segments = data.get("segments", [])
     if not segments:
