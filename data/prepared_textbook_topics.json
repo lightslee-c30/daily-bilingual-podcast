@@ -651,27 +651,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_b4a95f0b",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "自然科學",
-    "grade": "國小高年級",
-    "title": "微生物、酵母菌與黴菌：麵包蓬鬆跟臭豆腐竟然全靠它們！",
-    "summary": "國小課本教食物放久發霉長菌絲，但微生物不全是壞蛋：酵母菌吃糖吐出二氧化碳讓麵包鬆軟蓬鬆，乳酸菌把牛奶變優格，甚至連台灣國民美食臭豆腐、醬油和味噌都是發酵微生物的傑作。",
-    "talking_points": [
-      "麵包上的小洞其實是酵母菌打嗝放出的二氧化碳氣泡",
-      "發霉吐司把發霉那角切掉還能吃嗎？千萬別吃，看不見的菌絲早長滿了"
-    ],
-    "english_keywords": [
-      "microorganism",
-      "fermentation",
-      "yeast"
-    ],
-    "priority": 90,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_e3d75fab",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
