@@ -248,5 +248,30 @@
     "episode_title": "今日雙語知識秀：蠍子超敏銳毛髮、貓咪開車趣聞與神奇發酵好朋友！",
     "moved_at_utc": "2026-12-07T04:08:58.442199+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_183d9733",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "動物的育兒方式：胎生、卵生與海馬「爸爸生小孩」！",
+    "summary": "自然課把動物分成卵生、胎生跟卵胎生（如大肚魚、部分鯊魚）。最顛覆三觀的是海馬跟海龍，是由媽媽把卵產進爸爸肚子的育兒袋裡，由海馬爸爸負責懷孕並辛苦把上百隻小海馬生出來！",
+    "talking_points": [
+      "動物界模範神隊友：海馬爸爸親自懷孕生產",
+      "鴨嘴獸是哺乳類會餵奶，卻偏偏是下蛋的！"
+    ],
+    "english_keywords": [
+      "oviparous",
+      "viviparous",
+      "seahorse"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-08",
+    "episode_title": "今日雙語知識秀：科摩多巨蜥爽到眼神迷茫、AI打敗Minecraft終界龍與海馬爸爸生小孩！",
+    "moved_at_utc": "2026-12-08T08:06:41.072906+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
