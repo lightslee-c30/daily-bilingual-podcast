@@ -5,7 +5,14 @@ from typing import Any, Dict, List
 from urllib.parse import quote_plus
 import feedparser
 import requests
-from src.collectors.base import BaseCollector, clean_html, is_topic_safe_for_audience
+from src.collectors.base import (
+    BaseCollector,
+    clean_html,
+    is_topic_already_covered,
+    is_topic_safe_for_audience,
+    load_recent_episode_history,
+    titles_are_too_similar,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -64,10 +71,15 @@ class GoogleNewsCollector(BaseCollector):
             .get("safety_filter", {})
             .get("exclude_keywords", [])
         )
+        lookback = int(self.global_config.get("sources", {}).get("dedup_lookback_episodes", 21))
+        history = self.global_config.get("_recent_history") or load_recent_episode_history(
+            lookback_episodes=lookback
+        )
 
         collected: List[Dict[str, Any]] = []
-        seen_titles: set[str] = set()
+        seen_titles: List[str] = []
         filtered_count = 0
+        repeat_count = 0
 
         for q_item in queries:
             if isinstance(q_item, str):
@@ -98,16 +110,19 @@ class GoogleNewsCollector(BaseCollector):
                     if not raw_title:
                         continue
                     pure_title, publisher = strip_publisher_suffix(raw_title)
-                    # 去重（忽略空白與標點比對前 16 字）
                     norm_key = re.sub(r"\W+", "", pure_title)[:16].lower()
-                    if not norm_key or norm_key in seen_titles:
+                    if not norm_key:
                         continue
-                    seen_titles.add(norm_key)
+
+                    # 1. 與本次已收入的其他新聞比對語意相似度（避免不同媒體報導同一件事重複出現）
+                    if any(titles_are_too_similar(pure_title, st) for st in seen_titles):
+                        continue
 
                     summary = clean_html(entry.get("summary", "") or entry.get("description", ""))
                     if len(summary) > 450:
                         summary = summary[:450] + "..."
 
+                    # 2. 兒少安全濾網
                     if not is_topic_safe_for_audience(pure_title, summary, exclude_kws):
                         filtered_count += 1
                         continue
@@ -120,31 +135,39 @@ class GoogleNewsCollector(BaseCollector):
                         if publisher
                         else f"Google News｜{label}"
                     )
-                    collected.append(
-                        {
-                            "topic_id": f"gnews:{norm_key}",
-                            "collector_type": self.collector_type,
-                            "collector_name": self.name,
-                            "pick_quota": self.pick_quota,
-                            "source": source_label,
-                            "title": pure_title,
-                            "summary": f"{summary} (發布時間: {published})" if published else summary,
-                            "url": link,
-                            "permalink": "",
-                            "score": 800 - idx * 30,
-                            "num_comments": 100 - idx * 5,
-                            "top_comments": [],
-                        }
-                    )
+                    candidate = {
+                        "topic_id": f"gnews:{norm_key}",
+                        "collector_type": self.collector_type,
+                        "collector_name": self.name,
+                        "pick_quota": self.pick_quota,
+                        "source": source_label,
+                        "title": pure_title,
+                        "summary": f"{summary} (發布時間: {published})" if published else summary,
+                        "url": link,
+                        "permalink": "",
+                        "score": 800 - idx * 30,
+                        "num_comments": 100 - idx * 5,
+                        "top_comments": [],
+                    }
+
+                    # 3. 跨日防重複檢查：比對過去 21 集的 URL、topic_id 與中英文標題相似度
+                    if is_topic_already_covered(candidate, history):
+                        repeat_count += 1
+                        continue
+
+                    seen_titles.append(pure_title)
+                    collected.append(candidate)
                     added_for_query += 1
                     if added_for_query >= limit:
                         break
             except Exception as e:
                 logger.warning(f"抓取 Google News RSS ({label}) 失敗: {e}")
-            time.sleep(0.4)
+            time.sleep(1.0)
 
         selected = collected[:max_candidates]
         if filtered_count > 0:
             logger.info(f"[{self.name}] 已自動過濾 {filtered_count} 則不適合 11 歲聽眾的沉重或敏感新聞。")
-        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則輕鬆有趣的 Google News 話題候選。")
+        if repeat_count > 0:
+            logger.info(f"[{self.name}] 已自動跳過 {repeat_count} 則近期已經播報過的重複舊聞。")
+        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則全新、輕鬆有趣的 Google News 話題候選。")
         return selected

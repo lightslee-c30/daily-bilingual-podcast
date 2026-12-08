@@ -7,6 +7,7 @@ import time
 from typing import Any, Dict, List
 import requests
 from src.audio_generator import get_gemini_api_keys
+from src.collectors.base import load_recent_episode_history
 
 logger = logging.getLogger(__name__)
 
@@ -177,6 +178,7 @@ def build_prompt(
     stories_count: int = 3,
     target_pairs: int = 30,
     script_cfg: Dict[str, Any] | None = None,
+    recent_summaries: List[str] | None = None,
 ) -> str:
     """組合提供給 Gemini 的提示詞，支援多來源配額、每則約 2 分鐘深度解析與參數化雙主持人比例人設。"""
     script_cfg = script_cfg or {}
@@ -248,10 +250,19 @@ def build_prompt(
     speakers_block = "\n".join(speaker_lines)
     valid_ids_str = " / ".join(f'"{sid}"' for sid in valid_speaker_ids)
 
+    recent_block = ""
+    if recent_summaries:
+        joined_recent = "\n".join(recent_summaries[:12])
+        recent_block = (
+            "\n【⚠️ 近期已播過主題禁區（絕對禁止重複或挑選高度相似題材！）】：\n"
+            "以下主題在過去幾天已經講過了，請**絕對不要**再選相同的故事、也不要連續兩天挑同樣的動物或主角（例如昨天剛講過貓咪或蠍子，今天就換太空、恐龍、海洋、發明或其他動物！）：\n"
+            f"{joined_recent}\n"
+        )
+
     return f"""你是一位專為 **{audience_desc}** 打造節目的頂尖中英雙語 Podcast 編劇！
 請為今日（{date_str}）的節目撰寫一集約 {total_minutes} 分鐘的輕鬆有趣、充滿知識亮點的雙人互動講稿。
-請從以下今日各來源蒐集到的候選題材清單中，挑選最能吸引 **{target_age} 歲小孩**、最輕鬆有趣又有知識價值的 {stories_count} 則主題。
-{quota_rules}
+請從以下今日各來源蒐集到的候選題材清單中，挑選最能吸引 **{target_age} 歲小孩**、最輕鬆有趣又有知識價值的 {stories_count} 則**全新不重複**主題。
+{quota_rules}{recent_block}
 【目標聽眾與選題嚴格把關（專為 {target_age} 歲小孩設計！）】
 - 選題原則：{topic_preference}
 - 如果候選清單中混入任何沉重、暴力、戰爭、政治、股市投資或大人職場焦慮的話題，請**直接跳過不要選**，改選清單裡最輕鬆好玩、充滿好奇心的動物、太空、科學、生活或國小課本題目！
@@ -367,12 +378,14 @@ def generate_bilingual_script(
         stories_count = int(script_cfg.get("stories_per_episode", 3))
         target_pairs = int(script_cfg.get("target_sentence_pairs", 30))
 
+        recent_history = config.get("_recent_history") or load_recent_episode_history()
         prompt = build_prompt(
             topics=topics,
             date_str=date_str,
             stories_count=stories_count,
             target_pairs=target_pairs,
             script_cfg=script_cfg,
+            recent_summaries=recent_history.get("recent_summaries", []),
         )
 
         speakers_desc = ", ".join(

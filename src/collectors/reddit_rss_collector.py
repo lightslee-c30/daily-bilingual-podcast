@@ -3,7 +3,14 @@ import time
 from typing import Any, Dict, List
 import feedparser
 import requests
-from src.collectors.base import BaseCollector, clean_html, is_topic_safe_for_audience
+from src.collectors.base import (
+    BaseCollector,
+    clean_html,
+    is_topic_already_covered,
+    is_topic_safe_for_audience,
+    load_recent_episode_history,
+    titles_are_too_similar,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -204,7 +211,7 @@ def fetch_rss_feed(name: str, url: str, limit: int = 5) -> List[Dict[str, Any]]:
 
 
 class RedditRssCollector(BaseCollector):
-    """抓取 Reddit 熱門看板與國際科技新聞 RSS（Hacker News / BBC 等）。"""
+    """抓取 Reddit 熱門看板與國際趣味科學/暖心新聞 RSS，具備跨日去重與多來源輪流抽樣機制。"""
 
     collector_type = "reddit_rss"
 
@@ -213,66 +220,109 @@ class RedditRssCollector(BaseCollector):
         rss_feeds = self.cfg.get("rss_feeds", [])
         max_items = int(self.cfg.get("max_candidates", 8))
 
-        all_posts: List[Dict[str, Any]] = []
+        exclude_kws = (
+            self.global_config.get("sources", {})
+            .get("safety_filter", {})
+            .get("exclude_keywords", [])
+        )
+        lookback = int(self.global_config.get("sources", {}).get("dedup_lookback_episodes", 21))
+        history = self.global_config.get("_recent_history") or load_recent_episode_history(
+            lookback_episodes=lookback
+        )
 
+        # 按個別來源分桶收集，稍後採用 Round-Robin 交錯挑選，避免單一來源佔滿所有候選名額
+        source_buckets: List[List[Dict[str, Any]]] = []
+        filtered_unsafe = 0
+        filtered_repeat = 0
+
+        reddit_posts: List[Dict[str, Any]] = []
         for sub in subreddits:
             sub_name = sub.get("name")
             limit = int(sub.get("limit", 4))
             if not sub_name:
                 continue
             logger.info(f"[{self.name}] 正在抓取 Reddit r/{sub_name} 熱門討論...")
-            posts = fetch_subreddit_json(sub_name, limit=limit)
+            posts = fetch_subreddit_json(sub_name, limit=limit + 4)
             if not posts:
-                posts = fetch_subreddit_rss(sub_name, limit=limit)
-            all_posts.extend(posts)
-            time.sleep(0.5)
+                posts = fetch_subreddit_rss(sub_name, limit=limit + 4)
+            reddit_posts.extend(posts)
+            time.sleep(0.4)
 
-        all_posts.sort(
+        reddit_posts.sort(
             key=lambda x: x.get("score", 0) + x.get("num_comments", 0) * 3,
             reverse=True,
         )
 
+        fresh_reddit: List[Dict[str, Any]] = []
+        for p in reddit_posts:
+            if not is_topic_safe_for_audience(p.get("title", ""), p.get("summary", ""), exclude_kws):
+                filtered_unsafe += 1
+                continue
+            if is_topic_already_covered(p, history):
+                filtered_repeat += 1
+                continue
+            fresh_reddit.append(p)
+
         comment_fetched = 0
         if not _REDDIT_JSON_BLOCKED:
-            for post in all_posts:
+            for post in fresh_reddit:
                 permalink = post.get("permalink")
-                if permalink and comment_fetched < 5:
+                if permalink and comment_fetched < 4:
                     post["top_comments"] = fetch_top_comments(permalink, max_comments=3)
                     comment_fetched += 1
-                    time.sleep(0.4)
+                    time.sleep(0.3)
+        if fresh_reddit:
+            source_buckets.append(fresh_reddit)
 
+        # 針對每個 RSS 來源往後深挖 (最多掃描前 20 則)，自動略過過去已播過的舊文章
         for rss in rss_feeds:
             rss_name = rss.get("name", "News RSS")
             url = rss.get("url", "")
-            limit = int(rss.get("limit", 4))
             if not url:
                 continue
             logger.info(f"[{self.name}] 正在抓取新聞來源: {rss_name}...")
-            items = fetch_rss_feed(rss_name, url, limit=limit + 4)
-            all_posts.extend(items)
+            items = fetch_rss_feed(rss_name, url, limit=20)
+            fresh_items: List[Dict[str, Any]] = []
+            for p in items:
+                if not is_topic_safe_for_audience(p.get("title", ""), p.get("summary", ""), exclude_kws):
+                    filtered_unsafe += 1
+                    continue
+                if is_topic_already_covered(p, history):
+                    filtered_repeat += 1
+                    continue
+                fresh_items.append(p)
+            if fresh_items:
+                source_buckets.append(fresh_items)
 
-        # 套用兒少友善關鍵字過濾 (排除暴力、戰爭、政治、成人或沉重話題)
-        exclude_kws = (
-            self.global_config.get("sources", {})
-            .get("safety_filter", {})
-            .get("exclude_keywords", [])
-        )
-        safe_posts = [
-            p
-            for p in all_posts
-            if is_topic_safe_for_audience(
-                p.get("title", ""), p.get("summary", ""), exclude_kws
-            )
-        ]
-        filtered_out = len(all_posts) - len(safe_posts)
-        if filtered_out > 0:
-            logger.info(f"[{self.name}] 已自動過濾 {filtered_out} 則不適合 11 歲聽眾的沉重或成人話題。")
+        # Round-Robin 交錯挑選（確保 Science News Explores / Good News Network / BBC Science / Reddit 都能輪流登場）
+        selected: List[Dict[str, Any]] = []
+        bucket_ptrs = [0] * len(source_buckets)
+        while len(selected) < max_items and source_buckets:
+            progressed = False
+            for b_idx, bucket in enumerate(source_buckets):
+                while bucket_ptrs[b_idx] < len(bucket):
+                    cand = bucket[bucket_ptrs[b_idx]]
+                    bucket_ptrs[b_idx] += 1
+                    # 本次候選清單內也做相似度去重
+                    if any(titles_are_too_similar(cand.get("title", ""), s.get("title", "")) for s in selected):
+                        continue
+                    selected.append(cand)
+                    progressed = True
+                    break
+                if len(selected) >= max_items:
+                    break
+            if not progressed:
+                break
 
-        selected = safe_posts[:max_items]
+        if filtered_unsafe > 0:
+            logger.info(f"[{self.name}] 已自動過濾 {filtered_unsafe} 則不適合 11 歲聽眾的沉重或成人話題。")
+        if filtered_repeat > 0:
+            logger.info(f"[{self.name}] 已自動跳過 {filtered_repeat} 則近期已經播報過的重複舊聞。")
+
         for item in selected:
             item["collector_type"] = self.collector_type
             item["collector_name"] = self.name
             item["pick_quota"] = self.pick_quota
 
-        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則輕鬆有趣的國際話題候選。")
+        logger.info(f"[{self.name}] 共蒐集到 {len(selected)} 則全新、輕鬆有趣的國際話題候選。")
         return selected

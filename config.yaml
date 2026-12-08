@@ -22,12 +22,16 @@ podcast:
 # 每個外掛都可以獨立開關 (enabled)、設定本集建議挑選則數 (pick_quota) 與抓取參數。
 # 未來若新增自訂採集器，可設 type: "src.collectors.your_module:YourCollectorClass" 直接掛載！
 sources:
+  # 全來源跨日防重複回溯集數（自動掃描最近 21 集的 docs/episodes/*.json 與 data/used_topics.json，跳過所有已播過的舊聞與相似標題）
+  dedup_lookback_episodes: 21
+
   # 兒少安全濾網：自動排除戰爭、暴力、犯罪、政治選舉、股市裁員、成人藥物等不適合 11 歲孩童的話題
   safety_filter:
     exclude_keywords:
       - "戰爭"
       - "砲火"
       - "飛彈"
+      - "炸彈"
       - "槍擊"
       - "命案"
       - "兇殺"
@@ -63,6 +67,9 @@ sources:
       - "execution"
       - "firing squad"
       - "attack"
+      - "bomb"
+      - "detonate"
+      - "weapon"
       - "terror"
       - "suicide"
       - "abuse"
@@ -128,14 +135,14 @@ sources:
       ceid: "TW:zh-Hant"
       when: "5d"                           # 搜尋最近 5 天內的輕鬆趣聞
       queries:
-        - label: "可愛動物與自然生態"
-          query: "動物園 OR 可愛動物 OR 貓咪 OR 狗狗 OR 生態 趣聞 台灣"
+        - label: "可愛動物與自然奇觀"
+          query: "動物園 OR 可愛動物 OR 野生動物 OR 海洋生物 趣聞"
           limit: 3
         - label: "酷炫科學、太空與恐龍新發現"
           query: "太空 OR 恐龍 OR 科學家 發現 OR 新奇發明 冷知識"
           limit: 3
         - label: "校園美食與生活小趣味"
-          query: "點心 OR 珍珠奶茶 OR 校園 OR 創意 爆紅 台灣"
+          query: "點心 OR 珍珠奶茶 OR 校園 OR 趣味挑戰 台灣"
           limit: 2
 
     # 來源 3：【兩階段預選題庫】從第一階段 textbook_subject_analyzer 整理的台灣國小教科書題庫抽取

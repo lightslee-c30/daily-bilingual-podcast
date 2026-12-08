@@ -3,6 +3,7 @@ import logging
 from pathlib import Path
 from typing import Any, Dict, List, Type
 from src.collectors import COLLECTOR_REGISTRY, BaseCollector
+from src.collectors.base import load_recent_episode_history, titles_are_too_similar
 from src.collectors.prepared_subject_collector import move_topics_to_used
 
 logger = logging.getLogger(__name__)
@@ -37,6 +38,14 @@ def collect_daily_topics(config: Dict[str, Any]) -> List[Dict[str, Any]]:
     亦完整向下相容舊版僅設定 `sources.subreddits` / `sources.rss_feeds` 的設定檔。
     """
     sources_cfg = config.get("sources", {})
+    lookback = int(sources_cfg.get("dedup_lookback_episodes", 21))
+    recent_history = load_recent_episode_history(lookback_episodes=lookback)
+    config["_recent_history"] = recent_history
+    logger.info(
+        f"已載入近期 {len(recent_history.get('recent_summaries', []))} 集播報歷史索引"
+        f"（已記錄 {len(recent_history.get('used_urls', set()))} 筆連結、{len(recent_history.get('used_titles', []))} 則標題，將自動過濾重複舊聞）。"
+    )
+
     collectors_cfg = sources_cfg.get("collectors")
 
     # 向下相容舊版設定檔格式
@@ -65,11 +74,17 @@ def collect_daily_topics(config: Dict[str, Any]) -> List[Dict[str, Any]]:
             collector_cls = resolve_collector_class(c_type)
             collector = collector_cls(collector_cfg=c_cfg, global_config=config)
             items = collector.collect()
-            all_topics.extend(items)
+            # 跨來源再去重（防止 Reddit/RSS 與 Google News 同時抓到同一則爆紅新聞）
+            for it in items:
+                if not any(
+                    titles_are_too_similar(it.get("title", ""), prev.get("title", ""))
+                    for prev in all_topics
+                ):
+                    all_topics.append(it)
         except Exception as e:
             logger.error(f"執行資料蒐集外掛 [{c_name}] ({c_type}) 時發生錯誤: {e}")
 
-    logger.info(f"所有已啟用的資料蒐集外掛執行完畢，合計彙整 {len(all_topics)} 則候選題材。")
+    logger.info(f"所有已啟用的資料蒐集外掛執行完畢，合計彙整 {len(all_topics)} 則全新候選題材。")
     return all_topics
 
 
