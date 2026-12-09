@@ -2205,27 +2205,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_cdc16891",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "自然科學",
-    "grade": "國小高年級",
-    "title": "超神奇的非牛頓流體：國小園遊會的「太白粉加水上輕功」！",
-    "summary": "把太白粉跟水以 2:1 拌勻，慢慢把手伸進去像液體一樣滑順，但如果用力猛捶它或快速跑過去，它瞬間就會變成像水泥一樣堅硬的固體！這種遇強則強、遇弱則弱的物質叫非牛頓流體，甚至被拿來研發軟性防彈衣。",
-    "talking_points": [
-      "跟現實中某些人一樣「吃軟不吃硬」的神奇物理現象",
-      "番茄醬則是相反的類型：越用力搖越稀才倒得出來"
-    ],
-    "english_keywords": [
-      "non-Newtonian fluid",
-      "cornstarch",
-      "viscosity"
-    ],
-    "priority": 88,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_e691b342",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
