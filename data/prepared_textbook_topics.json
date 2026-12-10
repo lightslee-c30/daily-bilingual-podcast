@@ -1617,27 +1617,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_b9e05f2c",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "數學與生活",
-    "grade": "國小高年級",
-    "title": "圓周率 π（3.14159...）：為什麼 3 月 14 日是全球「圓周率日」？",
-    "summary": "國小六年級算圓面積跟圓周長必背 3.14，它其實是一個永遠算不完、也永不重複的無理數！目前人類用超級電腦已經算到超過 100 兆位數，但其實 NASA 計算太陽系航行軌道，只用到小數點後 15 位就夠精準了。",
-    "talking_points": [
-      "3 月 14 日剛好也是物理大師愛因斯坦的生日，大家還會一起吃派（Pie）慶祝",
-      "算完圓周長最怕題目要求算「複合圖形陰影面積」，根本國小惡夢"
-    ],
-    "english_keywords": [
-      "Pi",
-      "irrational number",
-      "circumference"
-    ],
-    "priority": 90,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_ef40bdb5",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
