@@ -323,5 +323,30 @@
     "episode_title": "今日雙語知識秀：會翻滾逃跑的小蛇、征服日本的紅龍果，以及算不完的圓周率大秘密！",
     "moved_at_utc": "2026-12-10T11:11:21.765589+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_8dd63d97",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "板塊運動與地震：台灣其實每年都在長高而且往西北移動！",
+    "summary": "台灣位於歐亞板塊與菲律賓海板塊的強烈擠壓帶，中央山脈跟玉山每年仍在緩慢隆起，也造就台灣溫泉密集與頻繁地震。了解震度與規模的差別，就能看懂氣象署的地震報告。",
+    "talking_points": [
+      "地震「規模」只有一個數字，「震度」每個縣市不同",
+      "台灣是全世界少數能在幾小時內從海邊開上三千公尺高山的島嶼"
+    ],
+    "english_keywords": [
+      "plate tectonics",
+      "earthquake magnitude",
+      "fault line"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-11",
+    "episode_title": "今日雙語知識秀：侏羅紀古昆蟲交響樂、泰國小象迷路奇遇，以及台灣板塊每年都在偷偷長高！",
+    "moved_at_utc": "2026-12-11T12:00:26.570414+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
