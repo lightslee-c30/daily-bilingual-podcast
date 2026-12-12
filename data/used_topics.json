@@ -348,5 +348,30 @@
     "episode_title": "今日雙語知識秀：侏羅紀古昆蟲交響樂、泰國小象迷路奇遇，以及台灣板塊每年都在偷偷長高！",
     "moved_at_utc": "2026-12-11T12:00:26.570414+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_ef40bdb5",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小中年級",
+    "title": "為什麼人孔蓋幾乎都是「圓形」而不是正方形？",
+    "summary": "國小幾何課學過圓的每條直徑都一樣長！如果下水道人孔蓋做成正方形，只要把蓋子斜著沿對角線轉一下，蓋子就會掉進洞裡砸傷底下的維修工人；做成圓形則不管怎麼轉都絕對不會掉下去，還能用滾的搬運。",
+    "talking_points": [
+      "這題甚至曾經是微軟跟 Google 面試工程師的經典考題，其實原理就在國小幾何裡",
+      "另外一種也不會掉下去的神奇形狀叫「勒洛三角形」"
+    ],
+    "english_keywords": [
+      "manhole cover",
+      "diameter",
+      "geometry"
+    ],
+    "priority": 94,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-12",
+    "episode_title": "今日雙語知識秀：流星雨閃耀夜空、蝙蝠住豪宅，以及人孔蓋為什麼都是圓的！",
+    "moved_at_utc": "2026-12-12T12:15:44.845519+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
