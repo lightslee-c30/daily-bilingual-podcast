@@ -373,5 +373,30 @@
     "episode_title": "今日雙語知識秀：流星雨閃耀夜空、蝙蝠住豪宅，以及人孔蓋為什麼都是圓的！",
     "moved_at_utc": "2026-12-12T12:15:44.845519+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_04c7fba2",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "清代台灣「一府二鹿三艋舺」：為什麼港口繁榮最後都轉移了？",
+    "summary": "國小社會必背口訣「一府（台南）二鹿（鹿港）三艋舺（萬華）」，見證台灣由南向北的開發與兩岸貿易黃金時代。後來因河川泥沙淤積港口變淺，加上火車鐵路改道，商貿重心才逐步轉移到現代大都會。",
+    "talking_points": [
+      "古早台灣人去艋舺做生意有多熱鬧，電影與歷史課本都提過",
+      "地理泥沙淤積竟然能直接改寫一座城市的命運"
+    ],
+    "english_keywords": [
+      "port city",
+      "siltation",
+      "trade hub"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-13",
+    "episode_title": "今日雙語知識秀：河川小魚變多啦、盲人男孩破紀錄，以及古老港口城市的大秘密！",
+    "moved_at_utc": "2026-12-13T09:57:47.660787+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
