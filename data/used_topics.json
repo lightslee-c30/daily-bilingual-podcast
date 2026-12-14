@@ -398,5 +398,30 @@
     "episode_title": "今日雙語知識秀：河川小魚變多啦、盲人男孩破紀錄，以及古老港口城市的大秘密！",
     "moved_at_utc": "2026-12-13T09:57:47.660787+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_a09cd2bb",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "植物散播種子的四大奇招：靠風、靠水、靠動物，還會自己「爆炸」！",
+    "summary": "植物不能走路卻能開疆闢土：蒲公英做降落傘靠風、椰子穿救生衣靠海流漂流、鬼針草黏在人類褲管上搭便車，最狠的是鳳仙花跟非洲鳳仙，果實成熟一碰就「炸裂」把種子噴射出去！",
+    "talking_points": [
+      "去郊外爬山褲腳黏滿鬼針草（大花咸豐草），其實你正在幫它免費快遞",
+      "人類發明「魔鬼氈」的靈感正是來自會黏衣服的牛蒡果實"
+    ],
+    "english_keywords": [
+      "seed dispersal",
+      "Velcro",
+      "bionics"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-14",
+    "episode_title": "今日雙語知識秀：大腦過載的網路迷因、溪邊神祕巨獸腳印，以及會自己爆炸的神奇植物大冒險！",
+    "moved_at_utc": "2026-12-14T10:35:42.885326+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
