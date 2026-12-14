@@ -3400,5 +3400,33 @@
     "priority": 94,
     "origin": "ai_brainstorm",
     "created_at_utc": "2026-12-03T01:30:06.649494+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4b3a8afc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "",
+    "title": "為什麼手機和AirTag可以定位?",
+    "summary": "手機與AirTag是如何定位的，到底有多可靠呢...",
+    "talking_points": [],
+    "english_keywords": [],
+    "priority": 100,
+    "origin": "manual",
+    "created_at_utc": "2026-12-09T06:15:42.245209+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_79af76b8",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "人文社會",
+    "grade": "",
+    "title": "台灣宗教的宮、廟、寺有甚麼差別?",
+    "summary": "為什麼台灣有這麼多寺廟，到底宮、廟、寺有甚麼不一樣?",
+    "talking_points": [],
+    "english_keywords": [],
+    "priority": 100,
+    "origin": "manual",
+    "created_at_utc": "2026-12-11T00:56:54.312317+00:00"
   }
 ]
