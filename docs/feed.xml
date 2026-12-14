@@ -5,8 +5,9 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>李子與小蜜的每日雙語知識秀</title>
-    <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
-    <atom:link href="https://lightslee-c30.github.io/daily-bilingual-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://daily-bilingual-podcast.pages.dev/</link>
+    <atom:link href="https://daily-bilingual-podcast.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:new-feed-url>https://daily-bilingual-podcast.pages.dev/feed.xml</itunes:new-feed-url>
     <description>由男主講人李子 (Lee) 搭配活潑頑皮的女搭檔小蜜 (Mia)，每天精選適合 11 歲孩童的趣味科學、可愛動物、台灣生活趣聞與國小課本故事，以「一句中文、一句簡單英文」輕鬆長知識兼練英文聽力！</description>
     <itunes:subtitle>專為小學生與親子設計！李子 &amp; 小蜜一搭一唱，用超簡單英文＋台灣口語聊奇妙動物、太空科學、趣味新聞與國小課本冷知識</itunes:subtitle>
     <itunes:summary>由男主講人李子 (Lee) 搭配活潑頑皮的女搭檔小蜜 (Mia)，每天精選適合 11 歲孩童的趣味科學、可愛動物、台灣生活趣聞與國小課本故事，以「一句中文、一句簡單英文」輕鬆長知識兼練英文聽力！</itunes:summary>
@@ -18,16 +19,16 @@
       <itunes:name>Daily Bilingual Podcast</itunes:name>
       <itunes:email>lightslee@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg"/>
+    <itunes:image href="https://daily-bilingual-podcast.pages.dev/cover.jpg"/>
     <image>
-      <url>https://lightslee-c30.github.io/daily-bilingual-podcast/cover.jpg</url>
+      <url>https://daily-bilingual-podcast.pages.dev/cover.jpg</url>
       <title>李子與小蜜的每日雙語知識秀</title>
-      <link>https://lightslee-c30.github.io/daily-bilingual-podcast/</link>
+      <link>https://daily-bilingual-podcast.pages.dev/</link>
     </image>
     <itunes:category text="Kids &amp; Family">
       <itunes:category text="Education for Kids"/>
     </itunes:category>
-    <lastBuildDate>Sun, 13 Dec 2026 09:57:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:16:12 +0000</lastBuildDate>
     <item>
       <title>今日雙語知識秀：河川小魚變多啦、盲人男孩破紀錄，以及古老港口城市的大秘密！</title>
       <itunes:title>今日雙語知識秀：河川小魚變多啦、盲人男孩破紀錄，以及古老港口城市的大秘密！</itunes:title>
@@ -65,7 +66,7 @@
 <p><strong>23. [李子 (Lee)] </strong>所以地理環境和交通改變，真的可以直接改變一座城市的命運呢！<br/><em>So geography and transportation can truly change the fate of a city.</em></p>
 <p><strong>24. [小蜜 (Mia)] </strong>哇...原來泥沙的力量這麼大，下次我去河邊玩沙要小心一點喽！<br/><em>Wow... sand and mud are so powerful. I will be careful next time!</em></p>
 <p><strong>25. [李子 (Lee)] </strong>哈哈，玩沙沒問題，記得保持好奇心。今天的雙語知識秀就到這裡，我們下次見喽！<br/><em>Haha, playing with sand is fine. Keep your curiosity, and see you next time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-13.mp3" length="2000252" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-13.mp3" length="2000252" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 09:57:47 +0000</pubDate>
       <itunes:duration>05:33</itunes:duration>
@@ -107,7 +108,7 @@
 <p><strong>21. [李子 (Lee)] </strong>對呀！這可是國小幾何課學過的超強生活智慧，連科技公司面試都愛考這個呢！<br/><em>This smart geometry idea is very useful in our daily life.</em></p>
 <p><strong>22. [小蜜 (Mia)] </strong>哇...數學果然到處都有用，下次走路我一定要好好觀察路上的蓋子！<br/><em>Math is everywhere! I will check the covers on my way home.</em></p>
 <p><strong>23. [李子 (Lee)] </strong>太棒了！只要用心觀察，生活處處都是好玩的科學噢，我們下次見喽！<br/><em>Keep exploring and see you next time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-12.mp3" length="1617844" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-12.mp3" length="1617844" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 12:15:44 +0000</pubDate>
       <itunes:duration>04:30</itunes:duration>
@@ -148,7 +149,7 @@
 <p><strong>20. [李子 (Lee)] </strong>呃…咳咳，這個比喻很有創意！讓我們用簡單英文複習這個地理知識：台灣的土地一直在移動。<br/><em>The land of Taiwan is always moving.</em></p>
 <p><strong>21. [李子 (Lee)] </strong>今天的三個超酷秘密大家都記住了嗎？我們下次見喽！<br/><em>Did you remember all three cool secrets today? See you next time!</em></p>
 <p><strong>22. [小蜜 (Mia)] </strong>拜拜喽！明天記得繼續收聽我們的雙語知識秀噢！<br/><em>Goodbye! Remember to listen to our show tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-11.mp3" length="1665320" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-11.mp3" length="1665320" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:26 +0000</pubDate>
       <itunes:duration>04:38</itunes:duration>
@@ -189,7 +190,7 @@
 <p><strong>20. [李子 (Lee)] </strong>數學的世界就是這麼神奇又有趣，今天的英文金句我們一起唸：Pi is a fun and endless math number.<br/><em>Pi is a fun and endless math number.</em></p>
 <p><strong>21. [李子 (Lee)] </strong>今天的故事是不是都超好玩呢？希望你們會喜歡今天的雙語知識秀，我們下次見喽！<br/><em>Did you enjoy today&#x27;s stories? We hope you liked our show. See you next time!</em></p>
 <p><strong>22. [小蜜 (Mia)] </strong>拜拜喽！記得明天也要準時收聽噢！<br/><em>Goodbye! Remember to listen again tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-10.mp3" length="1875560" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-10.mp3" length="1875560" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 11:11:21 +0000</pubDate>
       <itunes:duration>05:13</itunes:duration>
@@ -230,7 +231,7 @@
 <p><strong>20. [李子 (Lee)] </strong>呵呵，這主意不錯，但上課還是要乖乖聽老師的話啦！今天的三個秘密大家都記住了嗎？<br/><em>Hehe, that is a funny idea, but please listen to your teacher. Did you like our three secrets today?</em></p>
 <p><strong>21. [小蜜 (Mia)] </strong>超喜歡的！我們下次再一起探索更多好玩的科學秘密喽！<br/><em>We love them! Let us explore more fun science secrets next time!</em></p>
 <p><strong>22. [李子 (Lee)] </strong>太棒了，大家明天去學校記得跟好朋友分享這些酷知識，我們下次見喽，拜拜！<br/><em>Awesome! Share these cool facts with friends at school tomorrow. See you next time, bye!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-09.mp3" length="1862888" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-09.mp3" length="1862888" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 07:34:54 +0000</pubDate>
       <itunes:duration>05:10</itunes:duration>
@@ -270,7 +271,7 @@
 <p><strong>19. [小蜜 (Mia)] </strong>欸...那爸爸生完小孩是不是也需要吃大餐補一補？<br/><em>Does the dad need a big meal after that?</em></p>
 <p><strong>20. [李子 (Lee)] </strong>呵呵，這主意真不錯！今天我們聊了巨蜥抓癢、AI打電動和海馬爸爸，希望大家喜歡今天的雙語知識秀。<br/><em>That is a great idea! We hope you enjoyed our show today.</em></p>
 <p><strong>21. [小蜜 (Mia)] </strong>我們下次見喽，拜拜！<br/><em>See you next time. Bye bye!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-08.mp3" length="1729932" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-08.mp3" length="1729932" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 08:06:41 +0000</pubDate>
       <itunes:duration>04:48</itunes:duration>
@@ -312,7 +313,7 @@
 <p><strong>21. [李子 (Lee)] </strong>哈哈，說得對極了，科學其實就藏在我們的生活和食物裡面，只要多觀察就能發現很多寶藏。<br/><em>That is right! Science is all around us if you look closely.</em></p>
 <p><strong>22. [李子 (Lee)] </strong>今天的雙語知識秀就到這裡，喜歡的話記得跟爸爸媽媽一起分享給好朋友聽喔。<br/><em>That is all for today. If you like the show, please share it with friends!</em></p>
 <p><strong>23. [小蜜 (Mia)] </strong>大家下次見喽，拜拜！<br/><em>See you next time, bye bye!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-07.mp3" length="1720948" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-07.mp3" length="1720948" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 04:08:58 +0000</pubDate>
       <itunes:duration>04:47</itunes:duration>
@@ -355,7 +356,7 @@
 <p><strong>22. [小蜜 (Mia)] </strong>哇...原來磁鐵也有點像是我們房間亂糟糟的抽屜一樣噢！<br/><em>Wow... so magnets are just like my messy room!</em></p>
 <p><strong>23. [李子 (Lee)] </strong>咳咳，這個比喻真是太貼切了！所以大家一定要好好愛護文具裡的磁鐵喔！<br/><em>Ahem, that is a very funny and true comparison! So always take good care of your magnets!</em></p>
 <p><strong>24. [李子 (Lee)] </strong>今天的雙語知識秀就到這裡，大家明天去學校記得把這些酷知識分享給好朋友聽哦，我們下次見！<br/><em>That is all for today! Share these cool facts with your friends tomorrow, and see you next time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-05.mp3" length="1881552" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-05.mp3" length="1881552" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 04:12:38 +0000</pubDate>
       <itunes:duration>05:14</itunes:duration>
@@ -398,7 +399,7 @@
 <p><strong>22. [小蜜 (Mia)] </strong>今天的故事真的超好聽，大家快去跟同學分享這些冷知識喽！<br/><em>Today&#x27;s stories were so fun. Go share these cool facts with your friends!</em></p>
 <p><strong>23. [李子 (Lee)] </strong>太棒了，那我們下次的雙語知識秀再見喽，大家掰掰！<br/><em>That is all for today. See you next time, everyone, bye bye!</em></p>
 <p><strong>24. [小蜜 (Mia)] </strong>拜拜喽！<br/><em>Bye bye!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-04.mp3" length="1829280" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-04.mp3" length="1829280" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 11:31:21 +0000</pubDate>
       <itunes:duration>05:05</itunes:duration>
@@ -447,7 +448,7 @@
 <p><strong>28. [小蜜 (Mia)] </strong>欸...所以結論就是...數學裡最小的那個圓圈圈，才是掌控全人類世界的真正大佬噢？<br/><em>Wait... so the conclusion is... that tiny little circle in math is the real boss ruling the whole human world?</em></p>
 <p><strong>29. [李子 (Lee)] </strong>哈哈，說得太精闢了，希望大家今天聽完這三個主題，對科技、迷因與數字都有了全新的收穫。<br/><em>Haha, so brilliantly put. I hope everyone gained fresh insights into tech, memes, and numbers after listening today.</em></p>
 <p><strong>30. [李子 (Lee)] </strong>感謝大家的收聽，我們明天同一時間再見，掰拜！<br/><em>Thank you for listening, see you tomorrow at the same time, goodbye!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-03.mp3" length="3290856" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-03.mp3" length="3290856" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 22:06:34 +0000</pubDate>
       <itunes:duration>09:08</itunes:duration>
@@ -490,7 +491,7 @@
 <p><strong>22. [李子 (Lee)] </strong>哈哈，沒錯，可以說是高熱量的行動儲能站，而且牠們還擁有對抗風沙的秘密武器。<br/><em>Haha, exactly, you could call it a high-calorie mobile energy storage station, and they also have secret weapons against sandstorms.</em></p>
 <p><strong>23. [李子 (Lee)] </strong>駱駝不僅有三層眼皮，還有超長的雙排睫毛，能在沙塵暴中保護眼睛不受傷害。<br/><em>Camels not only have three eyelids but also extra-long double eyelashes to protect their eyes from harm during sandstorms.</em></p>
 <p><strong>24. [李子 (Lee)] </strong>我們用道地的自然科學英文句型來作為今天的完美結尾：駱駝的駝峰儲存的是脂肪而不是水，英文我們會說，The camel&#x27;s hump stores fat rather than water for desert survival.<br/><em>Let&#x27;s use a native science English sentence for today&#x27;s perfect wrap-up: The camel&#x27;s hump stores fat rather than water for desert survival.</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-02.mp3" length="2966448" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-02.mp3" length="2966448" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 18:08:36 +0000</pubDate>
       <itunes:duration>08:14</itunes:duration>
@@ -541,7 +542,7 @@
 <p><strong>30. [李子 (Lee)] </strong>像毒箭蛙跟虎頭蜂，牠們故意穿得鮮豔亮眼，是在警告天敵：「我有毒別吃我！」<br/><em>Like poison dart frogs and hornets, they deliberately wear bright, eye-catching colors to warn predators: &quot;I&#x27;m poisonous, don&#x27;t eat me!&quot;</em></p>
 <p><strong>31. [李子 (Lee)] </strong>這種策略其實是一種生物演化上的「軍備競賽」，英文稱作 &quot;evolutionary arms race&quot;，捕食者和獵物都在不斷進化，以求生存。<br/><em>This strategy is actually an &quot;evolutionary arms race&quot; in biological evolution, where both predators and prey are constantly evolving to survive.</em></p>
 <p><strong>32. [李子 (Lee)] </strong>昆蟲們的這些生存智慧，是不是比我們想像的還要豐富有趣呢？<br/><em>Aren&#x27;t these survival wisdoms of insects far richer and more interesting than we imagined?</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-12-01.mp3" length="3613648" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-01.mp3" length="3613648" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 11:41:17 +0000</pubDate>
       <itunes:duration>10:02</itunes:duration>
@@ -574,7 +575,7 @@
 <p><strong>14. [李子 (Lee)] </strong>更神奇的是，章魚有三分之二的神經元都不在腦袋裡，而是分布在八條觸手上，所以每條觸手都能獨立思考跟做決定。<br/><em>Even crazier, two-thirds of an octopus&#x27;s neurons are in its eight arms rather than its brain, so each arm can make decisions independently.</em></p>
 <p><strong>15. [小蜜 (Mia)] </strong>哇!!!!我也希望有章魚員工。<br/><em>Wow! I wish I had octopus employees too!</em></p>
 <p><strong>16. [李子 (Lee)] </strong>哈哈，你這老闆當得太稱職了，以上就是今天我和小蜜的五分鐘雙語精華，感謝大家收聽，我們明天見！<br/><em>You would make quite a boss; that wraps up today&#x27;s five-minute bilingual highlights with Mia, thanks for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-30.mp3" length="1657136" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 07:34:23 +0000</pubDate>
       <itunes:duration>04:36</itunes:duration>
@@ -623,7 +624,7 @@
 <p><strong>28. </strong>今天我們聊了舊金山機場的迷你模型、Gmail 的功能變革，以及 Google 在比利時遇到的環保挑戰。<br/><em>Today we discussed the tiny San Francisco Airport model, Gmail&#x27;s feature changes, and Google&#x27;s environmental challenges in Belgium.</em></p>
 <p><strong>29. </strong>希望這些話題讓你對今天發生的事情有更多了解與思考。<br/><em>We hope these topics have given you more insight and thoughts on today&#x27;s events.</em></p>
 <p><strong>30. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-29.mp3" length="2723328" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 03:42:43 +0000</pubDate>
       <itunes:duration>07:34</itunes:duration>
@@ -674,7 +675,7 @@
 <p><strong>30. </strong>我們希望這種對媒體的打壓能早日停止，讓不同的聲音都能被聽見。<br/><em>We hope this suppression of media ends soon, allowing diverse voices to be heard.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual highlights.</em></p>
 <p><strong>32. </strong>感謝收聽，別忘了訂閱我們的頻道，我們下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-28.mp3" length="2838096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 04:44:09 +0000</pubDate>
       <itunes:duration>07:53</itunes:duration>
@@ -725,7 +726,7 @@
 <p><strong>30. </strong>期待後續發展，看這場政治大戲如何收場。<br/><em>We look forward to further developments, to see how this political drama concludes.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that brings us to the end of today&#x27;s five-minute bilingual daily digest.</em></p>
 <p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們下次節目再見囉！<br/><em>Thank you for listening, don&#x27;t forget to subscribe to our channel, and we&#x27;ll catch you next time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-26.mp3" length="2532096" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 04:52:13 +0000</pubDate>
       <itunes:duration>07:02</itunes:duration>
@@ -774,7 +775,7 @@
 <p><strong>28. </strong>從科技巨頭的政治糾葛，到移民的艱辛旅程，再到離譜的政治綽號。<br/><em>From tech giants&#x27; political entanglements to immigrants&#x27; tough journeys, and absurd political nicknames.</em></p>
 <p><strong>29. </strong>希望這些精彩的故事，讓你的世界觀又多了一點點不一樣的色彩。<br/><em>I hope these exciting stories have added a little different color to your worldview.</em></p>
 <p><strong>30. </strong>別忘了訂閱我們的頻道，下週同一時間，我們空中再見！<br/><em>Don&#x27;t forget to subscribe to our channel, and we&#x27;ll see you next week at the same time!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-25.mp3" length="2431296" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 05:24:27 +0000</pubDate>
       <itunes:duration>06:45</itunes:duration>
@@ -825,7 +826,7 @@
 <p><strong>30. </strong>願和平早日降臨，也願所有受苦的人們都能得到安寧。<br/><em>May peace come soon, and may all who suffer find solace.</em></p>
 <p><strong>31. </strong>好的，今天的每日五分鐘雙語精華就到這裡告一段落。<br/><em>Alright, that concludes today&#x27;s five-minute bilingual news and Reddit highlights.</em></p>
 <p><strong>32. </strong>感謝您的收聽，別忘了訂閱我們的頻道，我們明天同一時間空中再會囉！<br/><em>Thank you for listening, remember to subscribe to our channel, and we&#x27;ll meet again tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-23.mp3" length="2784384" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 03:41:35 +0000</pubDate>
       <itunes:duration>07:44</itunes:duration>
@@ -876,7 +877,7 @@
 <p><strong>30. </strong>只能說，期待歸期待，但現實總是殘酷的，希望這次能有個好結果。<br/><em>All we can say is, hope is one thing, but reality is often harsh; let&#x27;s hope for a good outcome this time.</em></p>
 <p><strong>31. </strong>好的，今天的《每日五分鐘雙語精華》到這邊告一段落，感謝收聽。<br/><em>Alright, that brings us to the end of today&#x27;s &quot;Five-Minute Bilingual Bites.&quot; Thanks for tuning in!</em></p>
 <p><strong>32. </strong>別忘了訂閱頻道，下週同一時間，我們再用最有趣的方式，帶你掌握全球脈動！<br/><em>Don&#x27;t forget to subscribe to our channel! Next week, same time, we&#x27;ll bring you global updates in the most entertaining way!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-20.mp3" length="2962368" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 04:02:17 +0000</pubDate>
       <itunes:duration>08:14</itunes:duration>
@@ -921,7 +922,7 @@
 <p><strong>24. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新知識。<br/><em>That concludes today&#x27;s show. I hope you enjoyed it and learned something new.</em></p>
 <p><strong>25. </strong>別忘了訂閱我們的頻道，才不會錯過每天的雙語精華！<br/><em>Don&#x27;t forget to subscribe to our channel so you won&#x27;t miss our daily bilingual highlights!</em></p>
 <p><strong>26. </strong>我是你們的主持人，我們明天同一時間空中再會囉！<br/><em>I&#x27;m your host, and we&#x27;ll meet again on air at the same time tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-19.mp3" length="2191536" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:06:27 +0000</pubDate>
       <itunes:duration>06:05</itunes:duration>
@@ -969,7 +970,7 @@
 <p><strong>27. </strong>感謝收聽今天的『耳邊風雙語頻道』，希望大家喜歡今天的內容。<br/><em>Thanks for tuning into today&#x27;s &#x27;Earbud Breeze Bilingual Channel.&#x27; Hope you enjoyed today&#x27;s content.</em></p>
 <p><strong>28. </strong>別忘了訂閱我們的頻道，並且分享給你身邊的朋友喔！<br/><em>Don&#x27;t forget to subscribe to our channel and share it with your friends!</em></p>
 <p><strong>29. </strong>我們下週同一時間再見，祝你有美好的一天！<br/><em>We&#x27;ll see you next week at the same time. Have a wonderful day!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-18.mp3" length="2434176" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 04:11:21 +0000</pubDate>
       <itunes:duration>06:46</itunes:duration>
@@ -994,7 +995,7 @@
 <p><strong>6. </strong>接著在科技看板上，大家正熱烈討論人工智慧語音技術的最新進展。<br/><em>Next on the technology board, people are actively discussing the latest breakthroughs in artificial intelligence voice synthesis.</em></p>
 <p><strong>7. </strong>現在我們只需要簡單的腳本，就能每天自動把全球趣聞轉換成雙語廣播節目。<br/><em>Now with just a simple script, we can automatically turn global stories into a daily bilingual podcast.</em></p>
 <p><strong>8. </strong>以上就是今天的示範內容，感謝你的收聽，我們明天見！<br/><em>That wraps up today&#x27;s demo episode, thank you for listening, and see you tomorrow!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-16.mp3" length="657936" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 01:35:16 +0000</pubDate>
       <itunes:duration>01:50</itunes:duration>
@@ -1042,7 +1043,7 @@
 <p><strong>27. </strong>保護好自己的數位資產，才不會落入詐騙集團的陷阱喔。<br/><em>Protect your digital assets to avoid falling into scammers&#x27; traps.</em></p>
 <p><strong>28. </strong>今天的節目就到這裡告一段落，希望大家聽得開心也學到新東西。<br/><em>That&#x27;s all for today&#x27;s episode; I hope you enjoyed it and learned something new.</em></p>
 <p><strong>29. </strong>感謝收聽，別忘了訂閱我們的頻道，下週同一時間再見囉！<br/><em>Thanks for tuning in, don&#x27;t forget to subscribe to our channel, and see you next week!</em></p>]]></content:encoded>
-      <enclosure url="https://lightslee-c30.github.io/daily-bilingual-podcast/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
+      <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-11-13.mp3" length="3784320" type="audio/mpeg"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 05:13:36 +0000</pubDate>
       <itunes:duration>07:53</itunes:duration>

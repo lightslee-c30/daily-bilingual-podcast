@@ -171,6 +171,16 @@ def update_feed_and_website(
 
     feed_url = f"{base_url}/feed.xml"
     cover_url = f"{base_url}/cover.jpg"
+    new_feed_url = (
+        os.environ.get("PODCAST_NEW_FEED_URL")
+        or pod_cfg.get("new_feed_url")
+        or ""
+    ).strip()
+    new_feed_xml = (
+        f"    <itunes:new-feed-url>{escape(new_feed_url)}</itunes:new-feed-url>\n"
+        if new_feed_url
+        else ""
+    )
     now_rfc2822 = format_datetime(datetime.now(timezone.utc))
 
     items_xml: List[str] = []
@@ -212,7 +222,7 @@ def update_feed_and_website(
     <title>{escape(title)}</title>
     <link>{escape(base_url)}/</link>
     <atom:link href="{escape(feed_url)}" rel="self" type="application/rss+xml"/>
-    <description>{escape(description)}</description>
+{new_feed_xml}    <description>{escape(description)}</description>
     <itunes:subtitle>{escape(subtitle)}</itunes:subtitle>
     <itunes:summary>{escape(description)}</itunes:summary>
     <language>{escape(language)}</language>

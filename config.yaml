@@ -11,9 +11,11 @@ podcast:
   language: "zh-TW"
   category: "Kids & Family"
   subcategory: "Education for Kids"
-  # 部署到 GitHub Pages 後的網址（例如 https://<你的GitHub帳號>.github.io/<Repo名稱>）
+  # 部署到 Cloudflare Pages 後的公開網址（支援 Private GitHub Repo 免費發布）
   # 也可以在環境變數設定 PODCAST_BASE_URL 來覆蓋此設定
-  base_url: "https://YOUR_GITHUB_USERNAME.github.io/daily-bilingual-podcast"
+  base_url: "https://daily-bilingual-podcast.pages.dev"
+  # 國際標準 Podcast 搬家標籤 (<itunes:new-feed-url>)：讓 Spotify / Apple Podcasts 自動把訂閱來源切換至 Cloudflare Pages
+  new_feed_url: "https://daily-bilingual-podcast.pages.dev/feed.xml"
   max_episodes_to_keep: 30                 # 最多保留最近幾集音檔（避免 GitHub Repo 體積過大）
 
 # ==========================================
