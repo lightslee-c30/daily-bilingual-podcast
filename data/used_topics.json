@@ -423,5 +423,23 @@
     "episode_title": "今日雙語知識秀：大腦過載的網路迷因、溪邊神祕巨獸腳印，以及會自己爆炸的神奇植物大冒險！",
     "moved_at_utc": "2026-12-14T10:35:42.885326+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4b3a8afc",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "",
+    "title": "為什麼手機和AirTag可以定位?",
+    "summary": "手機與AirTag是如何定位的，到底有多可靠呢...",
+    "talking_points": [],
+    "english_keywords": [],
+    "priority": 100,
+    "origin": "manual",
+    "created_at_utc": "2026-12-09T06:15:42.245209+00:00",
+    "used_date": "2026-12-15",
+    "episode_title": "今日雙語知識秀：夜空流星雨浪漫閃爍、熱心農夫的大愛獎學金，以及手機跟AirTag的超神奇定位大秘密！",
+    "moved_at_utc": "2026-12-15T16:34:06.619224+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]

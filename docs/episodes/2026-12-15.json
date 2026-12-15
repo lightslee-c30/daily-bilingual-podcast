@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-15",
+  "episode_title": "今日雙語知識秀：夜空流星雨浪漫閃爍、熱心農夫的大愛獎學金，以及手機跟AirTag的超神奇定位大秘密！",
+  "episode_summary": "本集收錄：1. 熊座流星雨劃過夜空的觀星指南；2. 德州熱心居民免費耕田幫孩子圓大學夢的溫馨故事；3. 國小自然科學重溫手機與AirTag的精準定位原理。",
+  "cover_prompt": "2D cartoon storybook illustration of a bright shooting star streaking across a dark blue night sky with cute twinkling stars",
+  "cover_filename": "2026-12-15.jpg",
+  "used_topic_ids": [
+    "rss:BBC Science & Nature:0:Ursid meteor shower",
+    "rss:Good News Network:1:Texans Work for Free",
+    "textbook_subject_analyzer_4b3a8afc"
+  ],
+  "selected_links": [
+    {
+      "title": "Ursid meteor shower to light up night sky this week",
+      "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+      "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/"
+    },
+    {
+      "title": "為什麼手機和AirTag可以定位?",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天準備了三個超級酷的好玩話題要跟大家分享噢！",
+      "en": "Hi everyone, I am Lee. Welcome back to our bilingual show with Mia!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....我已經準備好聽故事啦，快告訴我今天第一個是什麼！",
+      "en": "Wow! I am ready to listen. Tell me the first story!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "第一個主題是大家最愛的星空，本週夜空即將迎來超漂亮的熊座流星雨，準備好許願了嗎！",
+      "en": "The first topic is about stars. The Ursid meteor shower will light up the night sky!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！流星雨是不是只要閉上眼睛許願，願望就會全部實現喽？",
+      "en": "Huh? Do all my wishes come true when I see a shooting star?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，許願要靠努力啦，不過流星其實是太空中的小碎石高速衝進地球大氣層燃燒造成的喔！",
+      "en": "Haha, shooting stars are small space rocks burning up in the sky.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...那牠們飛得一定比我寫功課的速度還要快超級多噢！",
+      "en": "Wow, they must fly much faster than I do my homework!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，沒錯，牠們每秒可以飛好幾十公里呢，記得這週晚上找個沒有光害的地方抬頭看天空吧！",
+      "en": "That is right. You can look up at the dark night sky this week.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來第二個故事超級感人，美國德州有一群熱心居民，他們免費幫別人耕田種地來賺錢！",
+      "en": "Next is a warm story. People in Texas work on farms for free.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸不是，免費幫別人種田？他們難道不用寫作業也不用去上學嗎？",
+      "en": "Wait, working for free? Do they not need to go to school?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，他們是大人啦！這些農夫把賺來的錢全部存起來，資助村子裡的小孩去上大學圓夢！",
+      "en": "Haha, they are adults! They use the money to send kids to college.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....這群叔叔阿姨也太溫暖了吧，簡直比超級英雄還要帥氣噢！",
+      "en": "Wow, these people are so kind. They are like cool superheroes!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "對呀，這已經成為長達十五年的傳統，幫助了幾百位高中生順利展開大學生活呢！",
+      "en": "Yes, this long tradition helps hundreds of high school students.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題是我們自然課常提到的，為什麼手機跟AirTag可以精準定位呢？",
+      "en": "The last topic is about how phones and AirTags find your location.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....每次我把背包弄丟，媽媽用手機一下就找到它在哪裡了噢！",
+      "en": "Uh, every time I lose my bag, my mom finds it with her phone!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，這其實是靠天上的衛星GPS和藍牙訊號互相合作，就像看不見的隱形雷達網！",
+      "en": "This uses GPS satellites and Bluetooth signals like an invisible web.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...那如果我把它放在貓咪身上，是不是就能知道牠去哪裡偷吃零食了？",
+      "en": "Wow, if I put one on my cat, can I find its secret snacks?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呃…咳咳，這主意不錯，不過貓咪可能會先把AirTag甩掉喔，科技真的讓生活變得好方便！",
+      "en": "Ahem, that is a smart idea. Technology makes our lives so convenient.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "今天介紹了流星雨、溫暖的農夫大愛，還有手機定位的科學奧祕，你最喜歡哪一個呢？",
+      "en": "We shared meteors, kind farmers, and GPS today. Which one do you like?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哼哼，我最喜歡流星雨，因為我想在心裡許願吃不完的冰淇淋噢！",
+      "en": "I like the meteor shower best because I want to wish for ice cream!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，那今天節目就到這裡，記得把這些酷知識分享給好朋友聽，我們下次見喽！",
+      "en": "Haha, that is all for today. Share these cool facts with your friends!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "大家掰掰喽！",
+      "en": "Goodbye everyone!",
+      "speaker_name": "小蜜 (Mia)"
+    }
+  ],
+  "mp3_filename": "2026-12-15.mp3",
+  "file_size": 1700124,
+  "duration_seconds": 283,
+  "pub_date_rfc2822": "Tue, 15 Dec 2026 16:34:06 +0000"
+}
