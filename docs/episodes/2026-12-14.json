@@ -152,5 +152,7 @@
   "mp3_filename": "2026-12-14.mp3",
   "file_size": 1613868,
   "duration_seconds": 269,
-  "pub_date_rfc2822": "Mon, 14 Dec 2026 10:35:42 +0000"
+  "pub_date_rfc2822": "Mon, 14 Dec 2026 10:35:42 +0000",
+  "cover_filename": "2026-12-14.jpg",
+  "cover_prompt": "2D cartoon storybook illustration of a cute playful pink cartoon brain character with funny wide eyes surrounded by floating colorful lightbulbs, spinning gears, and comic sparkle stars"
 }

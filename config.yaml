@@ -17,6 +17,11 @@ podcast:
   # 國際標準 Podcast 搬家標籤 (<itunes:new-feed-url>)：讓 Spotify / Apple Podcasts 自動把訂閱來源切換至 Cloudflare Pages
   new_feed_url: "https://daily-bilingual-podcast.pages.dev/feed.xml"
   max_episodes_to_keep: 30                 # 最多保留最近幾集音檔（避免 GitHub Repo 體積過大）
+  # 每集專屬封面圖設定（支援 Spotify / Apple Podcasts 單集獨立封面 <itunes:image>）
+  episode_cover:
+    enabled: true
+    use_ai_art: true                       # 使用免費 Pollinations.ai 依當集主題繪製統一風格繪本插畫（連線失敗時自動退回同色系漸層封面）
+    art_style: "2D hand-drawn Studio Ghibli anime children's picture book illustration, soft watercolor and gouache brushwork, clean gentle ink outlines, large expressive hero subject centered prominently in upper half of frame, warm pastel colors, simple softly painted background, no photorealism, no 3D render, no text, no letters, no watermark"
 
 # ==========================================
 # 模組化多來源資料蒐集外掛設定 (Pluggable Collectors)
@@ -152,8 +157,8 @@ sources:
       type: "prepared_subject"
       enabled: true
       pick_quota: 1                        # 本集建議從此來源挑選 1 則（約 2 分鐘深度解說）
-      max_candidates: 3                    # 提供 3 題候選給 Gemini 挑選最能與今日話題呼應的 1 題
-      selection_mode: "random"             # random (隨機挑選) | priority (高優先權優先) | sequential (照順序)
+      max_candidates: 3                    # 一般隨機抽題時提供 3 題候選給 Gemini 挑選 1 題
+      selection_mode: "random"             # random (一般題目隨機挑選；手動新增 origin=manual 或 priority>=100 的題目永遠自動插隊優先製作！)
       prepared_files:
         - "data/prepared_textbook_topics.json"
       used_topics_file: "data/used_topics.json"

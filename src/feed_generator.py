@@ -126,10 +126,13 @@ def prune_old_episodes(episodes_dir: Path, max_keep: int) -> List[Dict[str, Any]
             continue
 
         mp3_file = episodes_dir / data.get("mp3_filename", f"{jf.stem}.mp3")
+        ep_cover_name = data.get("cover_filename") or f"{jf.stem}.jpg"
+        ep_cover_file = episodes_dir / ep_cover_name
         if idx >= max_keep:
             logger.info(f"清理超過保留上限 ({max_keep}) 的舊單集: {jf.stem}")
             jf.unlink(missing_ok=True)
             mp3_file.unlink(missing_ok=True)
+            ep_cover_file.unlink(missing_ok=True)
             continue
 
         if mp3_file.exists():
@@ -196,6 +199,12 @@ def update_feed_and_website(
         guid = f"daily-bilingual-podcast-{ep_date}"
         html_notes = build_episode_html_notes(ep)
 
+        ep_cover_filename = ep.get("cover_filename") or f"{ep_date}.jpg"
+        ep_cover_tag = ""
+        if (episodes_dir / ep_cover_filename).exists():
+            ep_cover_url = f"{base_url}/episodes/{ep_cover_filename}"
+            ep_cover_tag = f'\n      <itunes:image href="{escape(ep_cover_url)}"/>'
+
         items_xml.append(
             f"""    <item>
       <title>{ep_title}</title>
@@ -203,7 +212,7 @@ def update_feed_and_website(
       <description>{ep_summary}</description>
       <itunes:summary>{ep_summary}</itunes:summary>
       <content:encoded><![CDATA[{html_notes}]]></content:encoded>
-      <enclosure url="{escape(mp3_url)}" length="{file_size}" type="audio/mpeg"/>
+      <enclosure url="{escape(mp3_url)}" length="{file_size}" type="audio/mpeg"/>{ep_cover_tag}
       <guid isPermaLink="false">{escape(guid)}</guid>
       <pubDate>{pub_date}</pubDate>
       <itunes:duration>{duration_str}</itunes:duration>
@@ -301,12 +310,24 @@ def generate_web_index(
             )
         joined_transcript = "\n".join(transcript_rows)
 
+        ep_cover_filename = ep.get("cover_filename") or f"{ep.get('date', '')}.jpg"
+        cover_thumb_html = ""
+        if ep_cover_filename and (docs_dir / "episodes" / ep_cover_filename).exists():
+            cover_thumb_html = (
+                f'<img class="ep-cover" src="episodes/{html.escape(ep_cover_filename)}" alt="{ep_title}" />'
+            )
+
         cards_html.append(
             f"""
             <article class="card">
-              <div class="meta">{ep_date} · 長度 {duration_str}</div>
-              <h2>{ep_title}</h2>
-              <p class="summary">{ep_summary}</p>
+              <div class="card-head">
+                {cover_thumb_html}
+                <div class="card-info">
+                  <div class="meta">{ep_date} · 長度 {duration_str}</div>
+                  <h2>{ep_title}</h2>
+                  <p class="summary">{ep_summary}</p>
+                </div>
+              </div>
               <audio controls preload="none" src="episodes/{mp3_filename}"></audio>
               <details>
                 <summary>展開中英雙語逐字稿 ({len(ep.get("segments", []))} 組句子)</summary>
@@ -381,6 +402,21 @@ def generate_web_index(
       margin-bottom: 24px;
       box-shadow: 0 4px 16px rgba(0,0,0,0.25);
     }}
+    .card-head {{
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }}
+    .ep-cover {{
+      width: 112px;
+      height: 112px;
+      border-radius: 14px;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+    }}
+    .card-info {{ flex: 1; min-width: 0; }}
     .meta {{ color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }}
     .card h2 {{ margin: 0 0 10px 0; font-size: 1.35rem; }}
     .summary {{ color: #cbd5e1; margin-bottom: 16px; }}

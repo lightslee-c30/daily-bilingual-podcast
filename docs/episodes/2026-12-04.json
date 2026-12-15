@@ -170,5 +170,7 @@
   "mp3_filename": "2026-12-04.mp3",
   "file_size": 1829280,
   "duration_seconds": 305,
-  "pub_date_rfc2822": "Fri, 04 Dec 2026 11:31:21 +0000"
+  "pub_date_rfc2822": "Fri, 04 Dec 2026 11:31:21 +0000",
+  "cover_filename": "2026-12-04.jpg",
+  "cover_prompt": "A cute curious orange tabby cat peeking out of a cardboard delivery box floating above a sunlit coastal island with twin heart-shaped stone tidal weirs in clear turquoise ocean"
 }

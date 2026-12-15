@@ -110,14 +110,42 @@ class PreparedSubjectCollector(BaseCollector):
             logger.warning(f"[{self.name}] 預選題庫中已無可用的未製作題目！")
             return []
 
+        # 【手動指定 / 高優先權插隊機制】
+        # 只要是手動新增 (origin == "manual") 或 priority >= 100 的題目，無論 selection_mode 為何，
+        # 一律優先排隊並標記 must_include=True（依 priority 高到低、建立時間先到後 FIFO 順序依序製作）
+        pinned_pool = [
+            x
+            for x in pool
+            if str(x.get("origin") or "").lower() == "manual"
+            or int(x.get("priority", 50)) >= 100
+        ]
+        regular_pool = [x for x in pool if x not in pinned_pool]
+
+        pinned_pool.sort(
+            key=lambda x: (-int(x.get("priority", 100)), str(x.get("created_at_utc") or ""))
+        )
+
         if selection_mode == "random":
-            # 若有多個科目，優先輪流從不同科目抽取以增加多樣性
-            random.shuffle(pool)
+            random.shuffle(regular_pool)
         elif selection_mode == "priority":
-            pool.sort(key=lambda x: int(x.get("priority", 50)), reverse=True)
+            regular_pool.sort(key=lambda x: int(x.get("priority", 50)), reverse=True)
         # "sequential" 則保持原本檔案順序
 
-        chosen = pool[:max_candidates]
+        # 若有手動置頂題目，直接送出符合 pick_quota 數量的置頂題目（避免混入其他普通題稀釋 Gemini 選擇）
+        if pinned_pool:
+            pinned_take = max(1, self.pick_quota)
+            chosen_pinned = pinned_pool[:pinned_take]
+            chosen = chosen_pinned
+            if len(chosen) < self.pick_quota:
+                chosen = chosen + regular_pool[: max(0, self.pick_quota - len(chosen))]
+            logger.info(
+                f"[{self.name}] ⭐ 偵測到 {len(pinned_pool)} 題手動指定/高優先權題目，本集鎖定優先製作："
+                + " / ".join(x["title"] for x in chosen_pinned)
+            )
+        else:
+            chosen = regular_pool[:max_candidates]
+
+        pinned_ids = {str(x.get("topic_id") or "") for x in pinned_pool}
         results: List[Dict[str, Any]] = []
         for idx, item in enumerate(chosen):
             tid = str(item.get("topic_id") or f"prepared:{idx}:{item['title'][:16]}").strip()
@@ -135,12 +163,14 @@ class PreparedSubjectCollector(BaseCollector):
             if en_keywords:
                 comment_hints.append(f"建議融入的道地英文關鍵詞: {', '.join(en_keywords)}")
 
+            is_pinned = tid in pinned_ids
             results.append(
                 {
                     "topic_id": tid,
                     "collector_type": self.collector_type,
                     "collector_name": self.name,
                     "pick_quota": self.pick_quota,
+                    "must_include": is_pinned,
                     "source": source_label,
                     "title": item["title"],
                     "summary": item.get("summary", ""),

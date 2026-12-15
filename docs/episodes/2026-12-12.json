@@ -164,5 +164,7 @@
   "mp3_filename": "2026-12-12.mp3",
   "file_size": 1617844,
   "duration_seconds": 270,
-  "pub_date_rfc2822": "Sat, 12 Dec 2026 12:15:44 +0000"
+  "pub_date_rfc2822": "Sat, 12 Dec 2026 12:15:44 +0000",
+  "cover_filename": "2026-12-12.jpg",
+  "cover_prompt": "2D cartoon storybook illustration of dazzling huge glowing golden shooting stars streaking across a deep indigo starry night sky above a happy child peeking through a brass telescope"
 }

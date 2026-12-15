@@ -26,6 +26,7 @@ def build_script_response_schema(valid_speaker_ids: List[str]) -> Dict[str, Any]
         "properties": {
             "episode_title": {"type": "STRING"},
             "episode_summary": {"type": "STRING"},
+            "cover_prompt": {"type": "STRING"},
             "used_topic_ids": {
                 "type": "ARRAY",
                 "items": {"type": "STRING"},
@@ -57,6 +58,7 @@ def build_script_response_schema(valid_speaker_ids: List[str]) -> Dict[str, Any]
         "required": [
             "episode_title",
             "episode_summary",
+            "cover_prompt",
             "used_topic_ids",
             "selected_links",
             "segments",
@@ -206,8 +208,9 @@ def build_prompt(
         "結構化深度說書與相聲式互動（男主講人李子深入拆解原理與背景，女搭檔小蜜活潑頑皮插話吐槽與反問）",
     )
 
-    # 統計各個資料蒐集外掛 (collector_name) 的建議挑選配額 (pick_quota)
+    # 統計各個資料蒐集外掛 (collector_name) 的建議挑選配額 (pick_quota) 與製作人手動必選題目
     quota_map: Dict[str, int] = {}
+    must_include_items: List[Dict[str, Any]] = []
     candidates_text = []
     for idx, item in enumerate(topics[:20], start=1):
         c_name = item.get("collector_name") or item.get("source") or "綜合來源"
@@ -215,12 +218,17 @@ def build_prompt(
             quota_map[c_name] = int(item.get("pick_quota", 1))
 
         tid = item.get("topic_id") or f"topic_{idx}"
+        is_must = bool(item.get("must_include", False))
+        if is_must:
+            must_include_items.append({"topic_id": tid, "title": item.get("title", "")})
+
+        must_badge = " ⭐【製作人手動指定必選主題 — 本集必須採用！】" if is_must else ""
         comments_str = ""
         if item.get("top_comments"):
             joined_comments = " | ".join(item["top_comments"])
             comments_str = f"\n   熱門留言 / 延伸切入點: {joined_comments}"
         candidates_text.append(
-            f"[{idx}] TopicID: {tid}\n"
+            f"[{idx}] TopicID: {tid}{must_badge}\n"
             f"   來源群組: {c_name} ({item.get('source')})\n"
             f"   標題: {item.get('title')}\n"
             f"   內容摘要: {item.get('summary') or '(僅標題)'}"
@@ -229,6 +237,17 @@ def build_prompt(
         )
 
     joined_candidates = "\n\n".join(candidates_text)
+
+    must_rules = ""
+    if must_include_items:
+        m_lines = [
+            f"- TopicID `{m['topic_id']}`：**{m['title']}**" for m in must_include_items
+        ]
+        must_rules = (
+            "\n【⭐ 製作人手動指定必選主題（最高優先權，100% 必須選入本集並列入 used_topic_ids！）】：\n"
+            + "\n".join(m_lines)
+            + "\n"
+        )
 
     quota_rules = ""
     if quota_map:
@@ -262,7 +281,7 @@ def build_prompt(
     return f"""你是一位專為 **{audience_desc}** 打造節目的頂尖中英雙語 Podcast 編劇！
 請為今日（{date_str}）的節目撰寫一集約 {total_minutes} 分鐘的輕鬆有趣、充滿知識亮點的雙人互動講稿。
 請從以下今日各來源蒐集到的候選題材清單中，挑選最能吸引 **{target_age} 歲小孩**、最輕鬆有趣又有知識價值的 {stories_count} 則**全新不重複**主題。
-{quota_rules}{recent_block}
+{must_rules}{quota_rules}{recent_block}
 【目標聽眾與選題嚴格把關（專為 {target_age} 歲小孩設計！）】
 - 選題原則：{topic_preference}
 - 如果候選清單中混入任何沉重、暴力、戰爭、政治、股市投資或大人職場焦慮的話題，請**直接跳過不要選**，改選清單裡最輕鬆好玩、充滿好奇心的動物、太空、科學、生活或國小課本題目！
@@ -325,6 +344,7 @@ def build_prompt(
 {{
   "episode_title": "今日雙語知識秀：...(讓小朋友一看就想聽的活潑中文標題)",
   "episode_summary": "本集收錄：1. ... 2. ... 3. ... (約 120 字內的節目簡介，會顯示在 Podcast App 中)",
+  "cover_prompt": "A concise, vivid English visual description (15~25 words) starting with '2D cartoon storybook illustration of ...' focusing EXCLUSIVELY on the FIRST topic ONLY (never combine multiple topics!). Describe ONE large, unmistakable foreground hero character or object (e.g. '2D cartoon storybook illustration of a cute chubby green Komodo dragon closing its eyes happily in warm sunshine'), NO generic landscape-only scene, NO photorealism, NO text",
   "used_topic_ids": ["候選清單中實際採用的 TopicID 1", "TopicID 2", "TopicID 3"],
   "selected_links": [
     {{"title": "原文標題或知識單元名稱", "url": "https://... (若為知識庫可填空白字串)"}}

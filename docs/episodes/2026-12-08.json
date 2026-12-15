@@ -152,5 +152,7 @@
   "mp3_filename": "2026-12-08.mp3",
   "file_size": 1729932,
   "duration_seconds": 288,
-  "pub_date_rfc2822": "Tue, 08 Dec 2026 08:06:41 +0000"
+  "pub_date_rfc2822": "Tue, 08 Dec 2026 08:06:41 +0000",
+  "cover_filename": "2026-12-08.jpg",
+  "cover_prompt": "2D cartoon storybook illustration of a cute chubby green Komodo dragon giant lizard closing its eyes in pure bliss with a happy relaxed smile, basking in warm sunlight on tropical leaves"
 }

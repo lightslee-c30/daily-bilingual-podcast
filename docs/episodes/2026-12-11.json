@@ -158,5 +158,7 @@
   "mp3_filename": "2026-12-11.mp3",
   "file_size": 1665320,
   "duration_seconds": 278,
-  "pub_date_rfc2822": "Fri, 11 Dec 2026 12:00:26 +0000"
+  "pub_date_rfc2822": "Fri, 11 Dec 2026 12:00:26 +0000",
+  "cover_filename": "2026-12-11.jpg",
+  "cover_prompt": "2D cartoon storybook illustration of a cute colorful Jurassic cricket and glowing dragonfly conducting an orchestra with shimmering golden musical notes among giant prehistoric ferns"
 }

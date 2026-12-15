@@ -158,5 +158,7 @@
   "mp3_filename": "2026-12-09.mp3",
   "file_size": 1862888,
   "duration_seconds": 310,
-  "pub_date_rfc2822": "Wed, 09 Dec 2026 07:34:54 +0000"
+  "pub_date_rfc2822": "Wed, 09 Dec 2026 07:34:54 +0000",
+  "cover_filename": "2026-12-09.jpg",
+  "cover_prompt": "2D cartoon storybook illustration of a cute glowing sky-blue cartoon amoeba superhero wearing tiny cool sunglasses and a tiny red cape, smiling on warm orange Martian red rocks"
 }
