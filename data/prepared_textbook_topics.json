@@ -3407,5 +3407,19 @@
     "priority": 100,
     "origin": "manual",
     "created_at_utc": "2026-12-11T00:56:54.312317+00:00"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_784d8e49",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "",
+    "title": "10歲女童深夜獨自擺攤？",
+    "summary": "基隆廟口夜市一名年僅10歲的女童，用注音書寫的價目表獨自坐在塑膠椅上擺攤...",
+    "talking_points": [],
+    "english_keywords": [],
+    "priority": 100,
+    "origin": "manual",
+    "created_at_utc": "2026-12-15T01:31:36.352281+00:00"
   }
 ]
