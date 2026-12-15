@@ -12,14 +12,14 @@ logger = logging.getLogger(__name__)
 
 
 def ensure_podcast_cover(cover_path: Path, title: str) -> None:
-    """確保存在符合 Apple Podcasts / Spotify 規範 (1400x1400 JPG) 的頻道封面圖。"""
+    """確保存在符合 Apple Podcasts / Spotify 規範 (1600x1600 JPG) 的頻道封面圖。"""
     if cover_path.exists():
         return
     cover_path.parent.mkdir(parents=True, exist_ok=True)
     try:
         from PIL import Image, ImageDraw, ImageFont
 
-        size = 1400
+        size = 1600
         img = Image.new("RGB", (size, size), color=(18, 24, 41))
         draw = ImageDraw.Draw(img)
 

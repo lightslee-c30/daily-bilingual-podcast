@@ -311,9 +311,13 @@ def generate_episode_cover(
     odraw.text((70, size - 88), show_title, fill=(203, 213, 225, 235), font=font_sub)
 
     composed = Image.alpha_composite(base, overlay).convert("RGB")
+    target_size = int(cover_cfg.get("size", 1600))
+    if composed.size != (target_size, target_size):
+        composed = composed.resize((target_size, target_size), Image.Resampling.LANCZOS)
     output_jpg_path.parent.mkdir(parents=True, exist_ok=True)
-    composed.save(output_jpg_path, format="JPEG", quality=88, optimize=True)
+    composed.save(output_jpg_path, format="JPEG", quality=90, optimize=True)
     logger.info(
-        f"🎨 單集專屬封面已產生: {output_jpg_path} ({output_jpg_path.stat().st_size / 1024:.1f} KB, 1400x1400 JPG)"
+        f"🎨 單集專屬封面已產生: {output_jpg_path} "
+        f"({output_jpg_path.stat().st_size / 1024:.1f} KB, {target_size}x{target_size} JPG)"
     )
     return output_jpg_path
