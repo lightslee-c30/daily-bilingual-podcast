@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-16",
+  "episode_title": "今日雙語知識秀：校園小螃蟹大現身、銘傳澤蟹真奇妙，還有台灣宮廟寺的大秘密！",
+  "episode_summary": "本集收錄：1. 銘傳大學校園藏著台灣特有的顯齒澤蟹，快來認識超可愛的陸蟹好朋友！2. 台灣街頭隨處可見的宗教建築，原來宮、廟、寺大有不同！3. 透過簡單有趣的中英雙語對談，帶領 11 歲小朋友輕鬆掌握自然與人文冷知識。",
+  "cover_prompt": "2D cartoon storybook illustration of a cute little freshwater crab walking happily on a green university campus lawn, bright sunshine, educational style, no text",
+  "cover_filename": "2026-12-16.jpg",
+  "used_topic_ids": [
+    "textbook_subject_analyzer_79af76b8",
+    "rss:Good News Network:2:This Year, The Perfe",
+    "gnews:銘傳校園見螃蟹桃園校區藏有台灣特"
+  ],
+  "selected_links": [
+    {
+      "title": "台灣宗教的宮、廟,寺有甚麼差別?",
+      "url": ""
+    },
+    {
+      "title": "銘傳校園見螃蟹！桃園校區藏有台灣特有顯齒澤蟹",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWMWRWMVpqMGZtZkhjallrSTZzeF95TC0ySHRxbDlyR21hQTVqVUQwai1RVEJrelRmTjA5eEtubkt6c0pWRE5xSk9B?oc=5"
+    },
+    {
+      "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+      "url": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子！歡迎收聽今天的雙語知識秀，今天我們要帶大家探索校園的小螃蟹與台灣宮廟的大秘密！",
+      "en": "Hi everyone, I am Lee! Welcome to our bilingual show today to explore fun secrets!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....我最喜歡聽有趣的故事了，快告訴我今天有什麼好玩的！",
+      "en": "Wow! I love fun stories, tell me what we have today!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "第一個超酷主題來自台灣趣味科學，你知道大學校園裡竟然有稀奇可愛的小螃蟹嗎？",
+      "en": "Our first cool topic is about cute little crabs living right on a school campus!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "在銘傳大學的桃園校區，最近大家發現了台灣特有的顯齒澤蟹，牠們喜歡住在草地和水溝旁邊喔！",
+      "en": "At a university in Taiwan, students found a special local crab living near the grass.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!螃蟹不在海裡，竟然跑去讀大學了噢？",
+      "en": "Wow! The crabs are going to college instead of living in the sea?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，牠們才不是去讀書啦！澤蟹是淡水螃蟹，不需要跑到海裡去生寶寶，所以校園就是牠們的家！",
+      "en": "Haha, they do not study! They are freshwater crabs and live right on land.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....那牠們上課會不會肚子餓，想吃營養午餐啊？",
+      "en": "Uh... do they get hungry during class and want school lunch?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，牠們會吃草和昆蟲啦！記得下次去校園散步時，走路要小心不要踩到這些可愛的小訪客喔！",
+      "en": "Hehe, they eat grass and small bugs! Watch your step so you do not hurt them.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來第二個主題是我們一定要知道的國小社會課本冷知識：台灣的宮、廟、寺到底有什麼差別呢？",
+      "en": "Next, let us learn a cool secret about traditional temples in Taiwan.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "很多人以為只要拜拜的建築都叫廟，其實按照主神和歷史背景，名字可是分得很清楚的喔！",
+      "en": "Many people think all prayer buildings are the same, but they have different names.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！不都是拿香拜拜的地方嗎？難道還有分等級噢？",
+      "en": "Huh? Are they not all places for praying? Are there different levels?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，沒錯！簡單來說，「廟」通常是用來祭拜歷史英雄或民間神明，像是關公或是媽祖娘娘。",
+      "en": "Ahem, yes! A Miao usually honors historical heroes or traditional folk gods.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....那「宮」聽起來好像比較高級，是不是住著國王啊？",
+      "en": "Wow... and what about a Gong? Does a king live inside there?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，想得美喔！「宮」通常是規模比較大、或是造型比較華麗的神明住所，很多媽祖廟也會叫天后宮。",
+      "en": "Haha, no kings! A Gong is just a larger and more gorgeous home for gods.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....那最後的「寺」又是拜誰的呢？",
+      "en": "Uh... then who is inside a Si?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，「寺」原本是用來住官員的官署，後來佛教傳入台灣後，祭拜佛祖和菩薩的地方就叫做寺啦！",
+      "en": "Hehe, a Si is usually a peaceful place where people pray to Buddha.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題，我們要走到全球暖心故事，看看兩個好朋友帶給世界的快樂秘密！",
+      "en": "For our third topic, let us look at a heartwarming story about two good friends.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "世界上有兩位很有名的諾貝爾和平獎得主，他們雖然工作很忙，但總是充滿笑容帶給別人希望。",
+      "en": "Two Nobel Prize winners shared a wonderful friendship filled with big smiles.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！笑口常開是不是就會像他們一樣聰明又厲害呀？",
+      "en": "Huh? Does smiling all the time make us smart and successful?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，笑口常開不一定會考試考一百分，但快樂真的會傳染給身邊的所有人喔！",
+      "en": "Haha, smiling will not help your tests, but happiness spreads to everyone!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....那我今天也要一直笑嘻嘻，當大家的快樂小天使噢！",
+      "en": "Wow! Then I will smile all day and be everyone's happy angel!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，這主意太棒了！今天我們學到了校園澤蟹、宮廟差別和快樂的秘密，下次記得跟好朋友分享喔！",
+      "en": "Ahem, that is a great idea! Remember to share these fun facts with your friends!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "我們下次見喽，拜拜！",
+      "en": "See you next time, goodbye!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "拜拜喽！",
+      "en": "Bye-bye!",
+      "speaker_name": "小蜜 (Mia)"
+    }
+  ],
+  "mp3_filename": "2026-12-16.mp3",
+  "file_size": 1845696,
+  "duration_seconds": 308,
+  "pub_date_rfc2822": "Wed, 16 Dec 2026 10:09:21 +0000"
+}
