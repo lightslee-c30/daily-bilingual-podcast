@@ -1,10 +1,13 @@
 from datetime import datetime, timezone
 from email.utils import format_datetime
+import hashlib
 import html
 import json
 import logging
 import os
 from pathlib import Path
+import re
+import shutil
 from typing import Any, Dict, List
 from xml.sax.saxutils import escape
 
@@ -67,6 +70,37 @@ def ensure_podcast_cover(cover_path: Path, title: str) -> None:
         logger.info(f"已自動建立預設 1400x1400 Podcast 封面圖: {cover_path}")
     except Exception as e:
         logger.warning(f"建立預設封面圖時發生警告: {e}")
+
+
+def sync_versioned_cover(docs_dir: Path) -> str:
+    """
+    依據 docs/cover.jpg 的內容指紋（MD5 前 8 碼）產生帶版號的封面檔名（如 cover-363ed1e0.jpg），
+    並自動清理舊版 cover-xxxxxxxx.jpg。
+    目的：Spotify 與 Apple Podcasts 會以圖片網址檔名做長期快取，透過自動切換檔名可確保每次更換
+    cover.jpg 後，各大 Podcast 平台都能立即辨識新網址並強制刷新封面！
+    """
+    master_cover = docs_dir / "cover.jpg"
+    if not master_cover.exists():
+        return "cover.jpg"
+
+    digest = hashlib.md5(master_cover.read_bytes()).hexdigest()[:8]
+    versioned_name = f"cover-{digest}.jpg"
+    versioned_path = docs_dir / versioned_name
+
+    if not versioned_path.exists() or versioned_path.stat().st_size != master_cover.stat().st_size:
+        shutil.copy2(master_cover, versioned_path)
+        logger.info(f"已產生防快取版本主封面: {versioned_path.name}")
+
+    # 清理過期的舊版 cover-<8位hex>.jpg（絕不影響主檔 cover.jpg）
+    for old_file in docs_dir.glob("cover-*.jpg"):
+        if old_file.name != versioned_name and re.fullmatch(r"cover-[0-9a-f]{8}\.jpg", old_file.name):
+            try:
+                old_file.unlink()
+                logger.info(f"已移除過期舊版封面快取檔: {old_file.name}")
+            except OSError:
+                pass
+
+    return versioned_name
 
 
 def format_duration_itunes(seconds: int) -> str:
@@ -168,12 +202,13 @@ def update_feed_and_website(
     max_keep = int(pod_cfg.get("max_episodes_to_keep", 30))
 
     ensure_podcast_cover(docs_dir / "cover.jpg", title)
+    cover_filename = sync_versioned_cover(docs_dir)
 
     episodes_dir = docs_dir / "episodes"
     episodes = prune_old_episodes(episodes_dir, max_keep=max_keep)
 
     feed_url = f"{base_url}/feed.xml"
-    cover_url = f"{base_url}/cover.jpg"
+    cover_url = f"{base_url}/{cover_filename}"
     new_feed_url = (
         os.environ.get("PODCAST_NEW_FEED_URL")
         or pod_cfg.get("new_feed_url")
@@ -268,6 +303,7 @@ def update_feed_and_website(
         subtitle=subtitle,
         feed_url=feed_url,
         episodes=episodes,
+        cover_filename=cover_filename,
     )
     # 防止 GitHub Pages 使用 Jekyll 忽略特定檔案
     (docs_dir / ".nojekyll").write_text("", encoding="utf-8")
@@ -281,6 +317,7 @@ def generate_web_index(
     subtitle: str,
     feed_url: str,
     episodes: List[Dict[str, Any]],
+    cover_filename: str = "cover.jpg",
 ) -> None:
     """產生 GitHub Pages 首頁，提供線上收聽、中英逐字稿對照與一鍵複製 RSS 連結。"""
     cards_html: List[str] = []
@@ -458,7 +495,7 @@ def generate_web_index(
 <body>
   <div class="container">
     <header>
-      <img src="cover.jpg" alt="Podcast Cover" />
+      <img src="{html.escape(cover_filename)}" alt="Podcast Cover" />
       <div>
         <h1>{html.escape(title)}</h1>
         <p class="sub">{html.escape(subtitle)}</p>
