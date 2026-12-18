@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-18",
+  "episode_title": "今日雙語知識秀：遠得要命的美洲豹新家、濁水溪神祕黑泥沙，還有運動完鐵腿的大秘密！",
+  "episode_summary": "本集收錄：1. 巴西大溼地打造美洲豹超大走廊，一千隻大貓開心趴趴走！2. 台灣最長河流濁水溪為什麼總是灰灰濁濁的？3. 運動完隔天腳軟鐵腿，竟然不是乳酸害的！",
+  "cover_prompt": "2D cartoon storybook illustration of a cute chubby spotted jaguar walking happily across a lush green wetland under bright sunshine",
+  "cover_filename": "2026-12-18.jpg",
+  "used_topic_ids": [
+    "rss:Good News Network:0:Key ‘Missing Link’ N",
+    "textbook_subject_analyzer_762fc93d",
+    "textbook_subject_analyzer_98ca1d25"
+  ],
+  "selected_links": [
+    {
+      "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+      "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/"
+    },
+    {
+      "title": "濁水溪為什麼總是灰灰濁濁的？台灣最長河流的秘密",
+      "url": ""
+    },
+    {
+      "title": "為什麼運動完隔天會「鐵腿」？其實不是乳酸害你的！",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超級好玩的故事要告訴大家！",
+      "en": "Hi everyone, I am Lee! Welcome back to our bilingual knowledge show with Mia!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....今天又有哪些神奇的大自然秘密呢？",
+      "en": "Wow! What amazing secrets of nature do we have today?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "第一個故事我們要去南美洲的大溼地，看看一千隻美洲豹最近有了超大新家！",
+      "en": "First, we go to South America to see a huge new home for jaguars!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "科學家在巴西建立了一個超大的野生動物保護區，把分散各處的森林連結起來。",
+      "en": "Scientists built a big wildlife reserve to connect forest areas.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這樣一來，大約有一千隻美洲豹就可以開心在森林裡散步、找朋友，不用被馬路擋住喽！",
+      "en": "Now about one thousand jaguars can walk and play freely.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!我也想要有一條超大走廊可以不用上學直接去公園玩。",
+      "en": "Wow! I want a big hallway to go play in the park.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，想得美喔，動物們是為了找食物和建立新家庭才需要大走廊的啦。",
+      "en": "Animals need it to find food and build new families.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "讓我們用簡單英文說這個酷消息：大貓咪現在有很大的新家可以散步！",
+      "en": "Big cats now have a very big new home to walk.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來第二個主題，我們要來聊聊台灣最長的河流，也就是全長一百八十六點六公里的濁水溪！",
+      "en": "Next, let us talk about the longest river in Taiwan.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "很多小朋友去溪邊看，都會發現濁水溪的水總是灰灰濁濁的，好像有一層黑泥沙。",
+      "en": "The water in this river always looks gray and muddy.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "其實這不是水很髒噢，是因為河流流經容易碎裂的岩石，夾帶了滿滿的天然礦物質黑泥沙！",
+      "en": "This is not dirty. It has many natural minerals inside.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這些肥沃的泥沙沖積出來，才養出了超好吃的西螺米和香甜的水果呢！",
+      "en": "These rich soils help us grow delicious rice and fruit.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....難怪每次吃便當的白米飯都這麼香，原來有神祕黑泥沙的功勞噢！",
+      "en": "Uh, no wonder the rice in my lunch box tastes so good.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，沒錯，泥沙裡有豐富的營養，對農作物超級有幫助的。",
+      "en": "The mud has great nutrients for growing delicious crops.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "讓我們用簡單英文說這個地理小秘密：河裡的泥沙讓土地變得非常肥沃！",
+      "en": "The river mud makes the land very rich and good.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題，我們來聊聊大家上體育課最怕的噩夢，就是運動完隔天的「鐵腿」！",
+      "en": "Finally, let us talk about muscle soreness after sports.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "很多人小時候都聽過大人說，鐵腿是因為運動流汗累積了太多「乳酸」，這是真的嗎？",
+      "en": "Many people think sore legs come from lactic acid.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最新的運動科學告訴我們：其實乳酸在一小時內就會被代謝掉，根本不是乳酸害你的！",
+      "en": "Science tells us lactic acid goes away very fast.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "隔天讓你走路軟腳的真正原因，是肌肉纖維在運動時有一點點微小撕裂，正在努力修復長大呢！",
+      "en": "Your muscles are just fixing themselves to become stronger.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！原來我的腳不是累壞了，是在偷偷升級變成超級賽亞人喽？",
+      "en": "Huh? So my legs are just upgrading to be stronger?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵…可以這麼說啦，所以運動完要記得好好休息吃蛋白質，肌肉才會長得更壯喔！",
+      "en": "Yes, so rest and healthy food help your body grow strong.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "讓我們用簡單英文說這個健康小知識：運動後肌肉休息就會變得更強壯！",
+      "en": "Muscles get stronger after you rest well from sports.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "今天的雙語知識秀是不是超有趣呢？我們下次見喽！",
+      "en": "Was today's show fun? See you next time!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "拜拜喽！",
+      "en": "Goodbye everyone!",
+      "speaker_name": "小蜜 (Mia)"
+    }
+  ],
+  "mp3_filename": "2026-12-18.mp3",
+  "file_size": 1825824,
+  "duration_seconds": 304,
+  "pub_date_rfc2822": "Fri, 18 Dec 2026 02:02:07 +0000"
+}

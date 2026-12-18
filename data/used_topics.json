@@ -477,5 +477,55 @@
     "episode_title": "今日雙語知識秀：笑聲魔術師、10歲夜市小老闆，還有AI校園神發明！",
     "moved_at_utc": "2026-12-17T03:07:27.899000+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_762fc93d",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "濁水溪為什麼總是灰灰濁濁的？台灣最長河流的秘密",
+    "summary": "全長 186.6 公里的濁水溪是台灣最長河流，流經地質鬆軟的頁岩與板岩區，夾帶大量黑色細泥沙，看似混濁卻富含礦物質，沖積出超肥沃的彰化平原與西螺米、溪州芭樂等頂級農產！",
+    "talking_points": [
+      "原來「混濁」不是髒，而是滿滿的天然礦物質肥料",
+      "濁水溪也是台灣人常拿來區分「南台灣與中北部」的地理界線"
+    ],
+    "english_keywords": [
+      "alluvial plain",
+      "sediment",
+      "longest river"
+    ],
+    "priority": 84,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-18",
+    "episode_title": "今日雙語知識秀：遠得要命的美洲豹新家、濁水溪神祕黑泥沙，還有運動完鐵腿的大秘密！",
+    "moved_at_utc": "2026-12-18T02:02:07.348427+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_98ca1d25",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "健康與生活",
+    "grade": "國小高年級",
+    "title": "為什麼運動完隔天會「鐵腿」？其實不是乳酸害你的！",
+    "summary": "很多人從小被教「運動痠痛是乳酸堆積」，但最新運動科學早就翻案：乳酸在運動完一小時內就會被身體代謝完畢！隔天讓你下樓梯腳軟的其實是「延遲性肌肉痠痛（DOMS）」——肌纖維微細撕裂後正在發炎修復長壯！",
+    "talking_points": [
+      "所以鐵腿其實是肌肉在偷偷幫你升級成更強版本",
+      "適度拉筋與補充蛋白質睡眠，比狂揉腿更有助修復"
+    ],
+    "english_keywords": [
+      "muscle soreness",
+      "lactic acid myth",
+      "muscle recovery"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-18",
+    "episode_title": "今日雙語知識秀：遠得要命的美洲豹新家、濁水溪神祕黑泥沙，還有運動完鐵腿的大秘密！",
+    "moved_at_utc": "2026-12-18T02:02:07.348427+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
