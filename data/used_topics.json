@@ -527,5 +527,55 @@
     "episode_title": "今日雙語知識秀：遠得要命的美洲豹新家、濁水溪神祕黑泥沙，還有運動完鐵腿的大秘密！",
     "moved_at_utc": "2026-12-18T02:02:07.348427+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_5640a811",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小高年級",
+    "title": "燃燒三要素：為什麼油鍋起火絕對不能潑水？",
+    "summary": "課本教燃燒需要可燃物、助燃物（氧氣）與達到燃點。但油比水輕且沸點高，把水倒進著火的油鍋，水沉到底部瞬間汽化膨脹 1700 倍，會把滾燙燃燒的油炸得滿天飛！正確做法是蓋上鍋蓋隔絕氧氣。",
+    "talking_points": [
+      "國小學過最能救命的防災自然課",
+      "為什麼用力吹氣能吹熄蠟燭，卻能讓烤肉炭火越燒越旺？"
+    ],
+    "english_keywords": [
+      "fire triangle",
+      "combustion",
+      "grease fire"
+    ],
+    "priority": 90,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-19",
+    "episode_title": "今日雙語知識秀：伽利略的望遠鏡秘密、星星為什麼會眨眼，以及油鍋起火絕對不能澆水的救命常識！",
+    "moved_at_utc": "2026-12-19T01:58:27.901863+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_40cf9a90",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "自然科學",
+    "grade": "國小中年級",
+    "title": "為什麼天上的星星會一閃一閃亮晶晶，行星卻不太會眨眼？",
+    "summary": "恆星距離地球極其遙遠，在眼中只是一個微小光點，光線穿過地球流動、冷熱不均的大氣層時不斷偏折晃動，看起來就像在眨眼；而金星、木星離地球近得多，光點面積較大不易被氣流干擾，所以看起來穩穩發亮。",
+    "talking_points": [
+      "如果在月球或太空中看星星，因為沒有大氣層，星星其實完全不會眨眼喔",
+      "我們晚上看到的星光，其實是幾十甚至幾萬年前出發的「歷史直播」"
+    ],
+    "english_keywords": [
+      "twinkling",
+      "turbulence",
+      "starlight"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-19",
+    "episode_title": "今日雙語知識秀：伽利略的望遠鏡秘密、星星為什麼會眨眼，以及油鍋起火絕對不能澆水的救命常識！",
+    "moved_at_utc": "2026-12-19T01:58:27.901863+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
