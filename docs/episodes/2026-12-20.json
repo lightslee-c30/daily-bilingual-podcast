@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-20",
+  "episode_title": "今日雙語知識秀：奇蹟奧利諾科巨鱷重返河川、海豚左右腦輪流睡覺，以及微波爐加熱便當的秘密！",
+  "episode_summary": "本集收錄：1. 哥倫比亞成功野放巨型奧利諾科鱷魚的生態奇蹟。 2. 海豚演化出單半球睡眠的超強生存本領。 3. 國小自然科解密微波爐為什麼能把食物加熱卻不燙陶瓷碗。",
+  "cover_prompt": "2D cartoon storybook illustration of a cute chubby dolphin swimming happily in blue ocean with one eye open",
+  "cover_filename": "2026-12-20.jpg",
+  "used_topic_ids": [
+    "rss:Good News Network:4:Critically-Endangere",
+    "textbook_subject_analyzer_ad9435c7",
+    "textbook_subject_analyzer_fa7df511"
+  ],
+  "selected_links": [
+    {
+      "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+      "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+    },
+    {
+      "title": "動物的睡眠奇觀：海豚竟然左右腦輪流睡覺",
+      "url": ""
+    },
+    {
+      "title": "為什麼微波爐能把便當熱到發燙，陶瓷碗卻還是冷的？",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的秘密要告訴大家！",
+      "en": "Hi everyone, I am Lee! Today Mia and I have three super cool secrets for you!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...聽起來今天又有好多好玩的故事噢！",
+      "en": "Wow! It sounds like we have lots of fun stories today!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "第一個主題我們要去南美洲的大河，看看重返大自然的超級巨鱷！",
+      "en": "First, let us go to a big river in South America to see giant crocodiles!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哥倫比亞最近成功野放了十九隻巨大的奧利諾科鱷魚，每隻都超過五百磅重噢！",
+      "en": "Colombia recently released nineteen giant Orinoco crocodiles back into the wild.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!超過五百磅重！那牠們一轉身不就把小船撞翻了嗎？",
+      "en": "Wow! Over five hundred pounds! Would they flip a small boat?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，沒錯，牠們是世界上最大又最稀有的爬行動物之一，這次回家被大家叫作奧利諾科奇蹟！",
+      "en": "They are one of the biggest and rarest reptiles in the world today.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....那當地的魚蝦看到這群巨無霸霸主，一定嚇得趕快搬家吧？",
+      "en": "Uh... the fish must be very scared of these big new neighbors!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，保護動物本來就很不容易，希望牠們能在河裡快樂長大！我們一起來唸簡單的英文金句：巨鱷回到河裡了！",
+      "en": "We hope they grow up happy and safe in the big river!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "巨鱷回到河裡了！",
+      "en": "The giant crocodiles are back in the river!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來第二個主題是海洋裡的睡眠大師，大家知道海豚怎麼睡覺嗎？",
+      "en": "Next, let us talk about smart dolphins and how they sleep.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "海豚在海裡如果完全睡著會淹死，所以牠們演化出單半球睡眠的超強本領！",
+      "en": "Dolphins cannot sleep deeply in the water, so they use single hemisphere sleep.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！單半球睡眠是什麼意思？難道牠們可以一邊上課一邊打瞌睡喽？",
+      "en": "Huh? What does that mean? Can they sleep with only half a brain?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵…差不多就是這樣！海豚睡覺時左腦關機、右腦保持清醒，還會睜開一隻眼睛看有沒有鯊魚！",
+      "en": "Yes! When the left brain sleeps, the right brain stays awake to watch for sharks.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...牠聽起來比我還會分心上課噢！",
+      "en": "Wow... it sounds even better at multitasking than me!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，過幾小時牠們就會換另外一邊腦袋休息，真的超聰明的！我們用英文唸：海豚睜著一隻眼睛睡覺！",
+      "en": "They switch sides later. Let us say: Dolphins sleep with one eye open!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "海豚睜著一隻眼睛睡覺！",
+      "en": "Dolphins sleep with one eye open!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題是我們每天都會用到的微波爐，為什麼便當熱到發燙，陶瓷碗卻還是冷的？",
+      "en": "Finally, why does a microwave heat your food, but the ceramic bowl stays cool?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "微波爐會發射特殊的電磁波，讓食物裡的水分子每秒震動好幾億次互相摩擦生熱！",
+      "en": "Microwaves send out special waves that make water molecules in food vibrate fast.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!水分子每秒震動好幾億次？那不就跟我在學校跑操場一樣累嗎？",
+      "en": "Wow! That sounds even more tired than running around the school playground!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，對啊！所以含水量高的飯菜馬上就變燙了，而乾燥的陶瓷碗沒有水分子就不會發熱喽！",
+      "en": "Wet food gets hot fast, but dry bowls do not have water to heat up.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....那千萬不能把金屬湯匙放進去，不然就會像放煙火一樣砰砰叫喽？",
+      "en": "Uh... so we must never put metal spoons inside, right?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，答對了！金屬會反射電磁波產生火花，非常危險喔！我們一起來唸簡單的英文：微波爐加熱水分子！",
+      "en": "Right! Metal makes sparks. Let us say: Microwaves heat up water molecules!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "微波爐加熱水分子！",
+      "en": "Microwaves heat up water molecules!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "今天的雙語知識秀是不是超級好玩呢？我們下次見喽，拜拜！",
+      "en": "Did you enjoy our show today? See you next time, bye bye!",
+      "speaker_name": "李子 (Lee)"
+    }
+  ],
+  "mp3_filename": "2026-12-20.mp3",
+  "file_size": 1826400,
+  "duration_seconds": 304,
+  "pub_date_rfc2822": "Sun, 20 Dec 2026 01:46:31 +0000"
+}

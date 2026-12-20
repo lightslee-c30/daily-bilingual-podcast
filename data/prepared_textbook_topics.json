@@ -777,27 +777,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_ad9435c7",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "自然科學",
-    "grade": "國小高年級",
-    "title": "動物的睡眠奇觀：海豚竟然「左右腦輪流睡覺」！",
-    "summary": "哺乳類動物要呼吸空氣，如果在海裡完全昏睡就會溺水。海豚與鯨魚演化出「單半球睡眠」，睡覺時左腦關機右眼閉上、右腦保持清醒左眼睜開盯著鯊魚並定時浮出水面換氣，過幾小時再換邊睡！",
-    "talking_points": [
-      "上班族最羨慕的超能力：開會時左腦睡覺、右腦點頭做筆記",
-      "長頸鹿一天竟然只需要睡 30 分鐘到 2 小時"
-    ],
-    "english_keywords": [
-      "unihemispheric sleep",
-      "dolphin",
-      "mammal"
-    ],
-    "priority": 88,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531108+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_154b1b1a",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
@@ -1928,27 +1907,6 @@
       "spasm"
     ],
     "priority": 86,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
-    "topic_id": "textbook_subject_analyzer_fa7df511",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "自然科學",
-    "grade": "國小高年級",
-    "title": "為什麼微波爐能把便當熱到發燙，陶瓷碗卻還是冷的？",
-    "summary": "微波爐發射特定頻率的電磁波，專門讓食物裡的「水分子」每秒震動幾十億次互相摩擦生熱。所以含水量高的飯菜瞬間滾燙，乾燥的陶瓷盤卻沒反應；但也千萬別放金屬餐具或錫箔紙，否則會反射電磁波起火花！",
-    "talking_points": [
-      "為什麼整顆帶殼雞蛋放微波爐會直接變成蛋炸彈？",
-      "原來微波爐一開始是一位工程師口袋裡的巧克力被雷達融化意外發明的"
-    ],
-    "english_keywords": [
-      "microwave",
-      "water molecule",
-      "electromagnetic wave"
-    ],
-    "priority": 90,
     "origin": "seed",
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
