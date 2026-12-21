@@ -160,5 +160,404 @@
   "duration_seconds": 310,
   "pub_date_rfc2822": "Wed, 09 Dec 2026 07:34:54 +0000",
   "cover_filename": "2026-12-09.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of a cute glowing sky-blue cartoon amoeba superhero wearing tiny cool sunglasses and a tiny red cape, smiling on warm orange Martian red rocks"
+  "cover_prompt": "2D cartoon storybook illustration of a cute glowing sky-blue cartoon amoeba superhero wearing tiny cool sunglasses and a tiny red cape, smiling on warm orange Martian red rocks",
+  "transcript_vtt": "2026-12-09.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈喽大家好，我是李子，歡迎來到我和小蜜的雙語知識秀！今天我們要帶大家去看三個超級好玩又驚奇的科學秘密！",
+      "start_ms": 288.0,
+      "end_ms": 10752.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hello everyone, I am Lee. Welcome to our bilingual show! Today we have three amazing science secrets for you!",
+      "start_ms": 11136.0,
+      "end_ms": 19632.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我最喜歡聽奇奇怪怪的科學故事了，快點告訴我第一個是什麼！",
+      "start_ms": 20112.0,
+      "end_ms": 26088.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I love weird science stories. Tell me the first one now!",
+      "start_ms": 26472.0,
+      "end_ms": 31896.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一個秘密是科學家最近發現了一種超級耐熱的阿米巴蟲，大家叫牠火星阿米巴！",
+      "start_ms": 32376.0,
+      "end_ms": 40200.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, scientists found a super hot amoeba. People call it the fire amoeba.",
+      "start_ms": 40584.0,
+      "end_ms": 47184.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！牠難道住在火山裡面嗎？還是牠愛吃火鍋？",
+      "start_ms": 47664.0,
+      "end_ms": 53040.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Does it live inside a volcano? Or does it love hot pot?",
+      "start_ms": 53424.0,
+      "end_ms": 59184.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，牠雖然不住火山，但牠可以在高達一百四十五度華氏的高溫裡快樂長大喔！",
+      "start_ms": 59664.0,
+      "end_ms": 66768.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, it does not live in a volcano, but it can grow fast in super hot water!",
+      "start_ms": 67152.0,
+      "end_ms": 73512.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....這比我洗澡的熱水還要燙十倍吧！牠的皮一定穿了防火衣！",
+      "start_ms": 73992.0,
+      "end_ms": 81024.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! That is ten times hotter than my bath! It must wear a fire suit.",
+      "start_ms": 81408.0,
+      "end_ms": 87456.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，這種單細胞生物打破了地球上所有生物的耐熱紀錄，真的非常酷！",
+      "start_ms": 87936.0,
+      "end_ms": 95592.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, yes, this tiny creature breaks the heat record. It is really cool!",
+      "start_ms": 95976.0,
+      "end_ms": 102720.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個故事，我們要去美國的大森林看看可愛的小松鼠跟熱心的叔叔阿姨！",
+      "start_ms": 103392.0,
+      "end_ms": 110952.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us go to a big forest to see cute squirrels and kind helpers.",
+      "start_ms": 111336.0,
+      "end_ms": 116448.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸....小松鼠是不是又把橡果藏在同學的書包裡了？",
+      "start_ms": 116928.0,
+      "end_ms": 122232.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Hey, did the squirrels hide acorns in our school bags again?",
+      "start_ms": 122616.0,
+      "end_ms": 126696.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔！是因為之前有可怕的颶風吹壞了森林，大家一起去收集了將近二十萬顆橡果！",
+      "start_ms": 127176.0,
+      "end_ms": 135936.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, nice try! A big storm hurt the forest, so people collected nearly two hundred thousand acorns.",
+      "start_ms": 136320.0,
+      "end_ms": 144000.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!二十萬顆！那松鼠看到一定會覺得自己到了天堂，天天都可以吃堅果吃到飽！",
+      "start_ms": 144480.0,
+      "end_ms": 153192.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Two hundred thousand! The squirrels would think they are in nut heaven!",
+      "start_ms": 153576.0,
+      "end_ms": 159240.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，這些橡果是要拿來種出新的橡樹林，幫助受傷的大自然重新長出綠色頭髮！",
+      "start_ms": 159720.0,
+      "end_ms": 167040.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, these acorns will grow new trees and help nature get its green hair back.",
+      "start_ms": 167424.0,
+      "end_ms": 173472.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...希望小樹快快長大，這樣小松鼠就有新家可以爬樹玩遊戲喽！",
+      "start_ms": 173952.0,
+      "end_ms": 181704.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I hope the trees grow fast so squirrels have a new home to play!",
+      "start_ms": 182088.0,
+      "end_ms": 186528.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，最後第三個主題，是我們國小自然課本裡超級受歡迎的魔法實驗，非牛頓流體！",
+      "start_ms": 187008.0,
+      "end_ms": 195216.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Finally, let us talk about a magic science experiment from our textbook, the non-Newtonian fluid.",
+      "start_ms": 195600.0,
+      "end_ms": 201864.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！聽起來好像很難，是不是吃了會考一百分？",
+      "start_ms": 202344.0,
+      "end_ms": 207552.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? It sounds hard. Can it help me get a hundred on my test?",
+      "start_ms": 207936.0,
+      "end_ms": 212808.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，考試沒那麼神奇啦！但只要把太白粉和水混在一起，就會變成一種神奇的液體！",
+      "start_ms": 213288.0,
+      "end_ms": 220728.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Well, tests are not that easy! But if you mix cornstarch and water, it becomes magic liquid.",
+      "start_ms": 221112.0,
+      "end_ms": 228456.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我有玩過！慢慢摸它就像水一樣滑滑的，可是用力打它竟然會硬得像石頭！",
+      "start_ms": 228936.0,
+      "end_ms": 237528.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I played with that! Slow touch is smooth like water, but hitting it makes it hard like a rock!",
+      "start_ms": 237912.0,
+      "end_ms": 245040.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，答對了！這就是遇強則強的科學原理，甚至有人用它來做軟性防彈衣呢！",
+      "start_ms": 245520.0,
+      "end_ms": 252528.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, you got it! This smart trick is even used to make safe body armor.",
+      "start_ms": 252912.0,
+      "end_ms": 258528.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？所以我只要穿這個衣服，就不怕體育課躲避球打到肚子喽？",
+      "start_ms": 259008.0,
+      "end_ms": 264600.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? So if I wear this, dodgeballs will not hurt my tummy in PE class?",
+      "start_ms": 264984.0,
+      "end_ms": 270984.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，這主意不錯，但上課還是要乖乖聽老師的話啦！今天的三個秘密大家都記住了嗎？",
+      "start_ms": 271464.0,
+      "end_ms": 278952.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, that is a funny idea, but please listen to your teacher. Did you like our three secrets today?",
+      "start_ms": 279336.0,
+      "end_ms": 285552.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "超喜歡的！我們下次再一起探索更多好玩的科學秘密喽！",
+      "start_ms": 286032.0,
+      "end_ms": 290640.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "We love them! Let us explore more fun science secrets next time!",
+      "start_ms": 291024.0,
+      "end_ms": 296472.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了，大家明天去學校記得跟好朋友分享這些酷知識，我們下次見喽，拜拜！",
+      "start_ms": 296952.0,
+      "end_ms": 303072.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Awesome! Share these cool facts with friends at school tomorrow. See you next time, bye!",
+      "start_ms": 303456.0,
+      "end_ms": 309648.0
+    }
+  ]
 }

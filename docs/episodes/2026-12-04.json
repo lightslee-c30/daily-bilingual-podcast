@@ -172,5 +172,440 @@
   "duration_seconds": 305,
   "pub_date_rfc2822": "Fri, 04 Dec 2026 11:31:21 +0000",
   "cover_filename": "2026-12-04.jpg",
-  "cover_prompt": "A cute curious orange tabby cat peeking out of a cardboard delivery box floating above a sunlit coastal island with twin heart-shaped stone tidal weirs in clear turquoise ocean"
+  "cover_prompt": "A cute curious orange tabby cat peeking out of a cardboard delivery box floating above a sunlit coastal island with twin heart-shaped stone tidal weirs in clear turquoise ocean",
+  "transcript_vtt": "2026-12-04.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎來到我和小蜜的雙語知識秀，今天我們要聊三個超有趣的科學與生活故事！",
+      "start_ms": 288.0,
+      "end_ms": 10512.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee. Welcome to our show. Today we have three fun stories for you!",
+      "start_ms": 10896.0,
+      "end_ms": 17712.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天的故事一定超好玩，快點告訴我第一個秘密是什麼！",
+      "start_ms": 18192.0,
+      "end_ms": 25032.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Today's stories sound super fun. Please tell me the first secret right now!",
+      "start_ms": 25416.0,
+      "end_ms": 31632.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一則故事是關於一隻超級調皮的貓咪，牠不小心跟著包裹去旅行了九百多公里！",
+      "start_ms": 32112.0,
+      "end_ms": 40440.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A cheeky cat went on a trip with a box for over nine hundred kilometers!",
+      "start_ms": 40824.0,
+      "end_ms": 46032.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我也好想躲進紙箱去免費旅行噢！",
+      "start_ms": 46512.0,
+      "end_ms": 51576.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I want to hide in a box for a free trip too!",
+      "start_ms": 51960.0,
+      "end_ms": 56064.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，想得美喔！這隻叫做藍莓的貓咪很喜歡鑽進紙箱裡睡覺，主人把箱子封好寄出去，卻沒發現牠也在裡面。",
+      "start_ms": 56544.0,
+      "end_ms": 67536.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This cat named Blueberry loved to sleep in boxes, but the owner did not see her.",
+      "start_ms": 67920.0,
+      "end_ms": 73512.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那貓咪在箱子裡不是很害怕嗎？",
+      "start_ms": 73992.0,
+      "end_ms": 78720.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... wasn't the cat very scared inside the box?",
+      "start_ms": 79104.0,
+      "end_ms": 82728.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，幸好貨運公司的人聽到箱子裡傳出奇怪的貓叫聲，打電話給主人，大家才發現這場神奇的快遞歷險記！",
+      "start_ms": 83208.0,
+      "end_ms": 93288.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Workers heard a meow in the box and called the owner to save the cat.",
+      "start_ms": 93672.0,
+      "end_ms": 98280.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...牠聽起來比我還愛睡覺噢！",
+      "start_ms": 98760.0,
+      "end_ms": 102840.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... it sounds even sleepier than me!",
+      "start_ms": 103224.0,
+      "end_ms": 106680.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，所以包裹寄出去之前，一定要先檢查裡面有沒有寵物喔！我們用簡單英文學一句：The cat traveled in a box.",
+      "start_ms": 107160.0,
+      "end_ms": 118128.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Always check your box for pets. The cat traveled in a box.",
+      "start_ms": 118512.0,
+      "end_ms": 122856.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！接下來第二個秘密是什麼數學魔術嗎？",
+      "start_ms": 123336.0,
+      "end_ms": 128376.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Is the second secret a cool math magic trick?",
+      "start_ms": 128760.0,
+      "end_ms": 133248.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯！我們要來玩學校數學課本也教過的莫比烏斯環，拿一張長紙條扭轉半圈再黏起來，它就變成只有一個面的神奇紙環了！",
+      "start_ms": 133728.0,
+      "end_ms": 145800.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "We can make a magic paper loop with only one side.",
+      "start_ms": 146184.0,
+      "end_ms": 150072.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？紙條不是應該有正面和背面兩個面嗎？",
+      "start_ms": 150552.0,
+      "end_ms": 155688.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Doesn't paper always have a front and a back side?",
+      "start_ms": 156072.0,
+      "end_ms": 160368.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，這就是數學的神奇地方！如果你拿一隻螞蟻放在這個環上爬，牠不用翻過邊緣就能走遍所有的表面。",
+      "start_ms": 160848.0,
+      "end_ms": 170928.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "An ant can walk all over it without crossing any edge.",
+      "start_ms": 171312.0,
+      "end_ms": 175296.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!這聽起來好像外星人的科技噢！",
+      "start_ms": 175776.0,
+      "end_ms": 180360.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! This sounds like alien technology to me!",
+      "start_ms": 180744.0,
+      "end_ms": 184728.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，連資源回收的符號也是這個形狀喔！我們用英文說：It is a one-sided loop.",
+      "start_ms": 185208.0,
+      "end_ms": 192816.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The recycling sign uses this shape too. It is a one-sided loop.",
+      "start_ms": 193200.0,
+      "end_ms": 198072.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...那最後一個秘密又是哪裡的奇妙風景呢？",
+      "start_ms": 198552.0,
+      "end_ms": 204120.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Hey... what is the final secret about?",
+      "start_ms": 204504.0,
+      "end_ms": 207504.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後一站我們去澎湖看美麗的六角玄武岩，還有古人用石頭蓋出來的雙心石滬！",
+      "start_ms": 207984.0,
+      "end_ms": 216912.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Let us visit Penghu to see amazing rock columns and a stone trap.",
+      "start_ms": 217296.0,
+      "end_ms": 222720.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我知道那個雙心石滬，拍照起來超級浪漫的。",
+      "start_ms": 223200.0,
+      "end_ms": 229488.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I know that stone heart place. It looks so romantic in photos.",
+      "start_ms": 229872.0,
+      "end_ms": 236184.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，浪漫的背後其實是古人捕魚的聰明智慧，漲潮時魚兒跟著海水游進石牆裡面，退潮就被困住跑不掉了。",
+      "start_ms": 236664.0,
+      "end_ms": 247224.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "It is a smart trap for catching fish when the tide goes down.",
+      "start_ms": 247608.0,
+      "end_ms": 251448.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....原來魚覺得很浪漫，結果卻被抓到了噢！",
+      "start_ms": 251928.0,
+      "end_ms": 257064.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... so the fish thought it was romantic, but then they got stuck!",
+      "start_ms": 257448.0,
+      "end_ms": 261888.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，大自然跟古人的智慧是不是超級酷呢？我們用英文學最後一句：Old people built smart traps for fish.",
+      "start_ms": 262368.0,
+      "end_ms": 273336.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ancient people built smart traps for fish.",
+      "start_ms": 273720.0,
+      "end_ms": 276984.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "今天的故事真的超好聽，大家快去跟同學分享這些冷知識喽！",
+      "start_ms": 277464.0,
+      "end_ms": 283008.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Today's stories were so fun. Go share these cool facts with your friends!",
+      "start_ms": 283392.0,
+      "end_ms": 288960.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了，那我們下次的雙語知識秀再見喽，大家掰掰！",
+      "start_ms": 289440.0,
+      "end_ms": 294264.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is all for today. See you next time, everyone, bye bye!",
+      "start_ms": 294648.0,
+      "end_ms": 299088.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "拜拜喽！",
+      "start_ms": 299568.0,
+      "end_ms": 301776.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Bye bye!",
+      "start_ms": 302160.0,
+      "end_ms": 304032.0
+    }
+  ]
 }

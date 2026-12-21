@@ -154,5 +154,386 @@
   "duration_seconds": 269,
   "pub_date_rfc2822": "Mon, 14 Dec 2026 10:35:42 +0000",
   "cover_filename": "2026-12-14.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of a cute playful pink cartoon brain character with funny wide eyes surrounded by floating colorful lightbulbs, spinning gears, and comic sparkle stars"
+  "cover_prompt": "2D cartoon storybook illustration of a cute playful pink cartoon brain character with funny wide eyes surrounded by floating colorful lightbulbs, spinning gears, and comic sparkle stars",
+  "transcript_vtt": "2026-12-14.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的秘密要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 8064.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I'm Lee! Today Mia and I have three super cool secrets for you!",
+      "start_ms": 8448.0,
+      "end_ms": 14280.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天又有好多好玩的故事噢！",
+      "start_ms": 14760.0,
+      "end_ms": 19368.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like we have lots of fun stories today!",
+      "start_ms": 19752.0,
+      "end_ms": 23976.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "我們第一個要聊的主題，是關於每天滑手機跟看短影片，對我們的大腦到底有什麼神奇影響呢？",
+      "start_ms": 24456.0,
+      "end_ms": 33024.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Our first topic is about phones and short videos. How do they change our brains?",
+      "start_ms": 33408.0,
+      "end_ms": 39408.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "國外有一位得獎作家特別去研究這個現象，她發現如果一直盯著螢幕看，大腦會覺得很累但又停不下來！",
+      "start_ms": 40080.0,
+      "end_ms": 49824.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A smart writer studied this. She found that watching screens too much makes our brains tired.",
+      "start_ms": 50208.0,
+      "end_ms": 56880.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....這聽起來超像我每次寫功課寫到一半，就忍不住想拿平板看電動影片的樣子喽！",
+      "start_ms": 57360.0,
+      "end_ms": 65544.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... this sounds just like me wanting to watch game videos while doing homework!",
+      "start_ms": 65928.0,
+      "end_ms": 71040.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔，作家阿姨說只要我們定時放下手機去公園跑步，大腦就會重新充滿活力喔！",
+      "start_ms": 71520.0,
+      "end_ms": 80208.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, not quite! The writer says playing outside helps our brains get healthy again.",
+      "start_ms": 80592.0,
+      "end_ms": 86616.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "學會放下螢幕，大腦才會更聰明！",
+      "start_ms": 87288.0,
+      "end_ms": 91488.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Put down the screen, and your brain stays smart!",
+      "start_ms": 91872.0,
+      "end_ms": 95784.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個主題，我們來看看台灣最近發生的超級大新聞，溪邊竟然出現了五十公分的巨大腳印！",
+      "start_ms": 96456.0,
+      "end_ms": 105768.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let's look at big news in Taiwan. A huge foot track was found by a river!",
+      "start_ms": 106152.0,
+      "end_ms": 111984.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "當居民看到這個比臉還要大的神祕腳印時，大家都嚇了一大跳，以為有史前巨獸跑出來逛街！",
+      "start_ms": 112656.0,
+      "end_ms": 120840.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "People saw this huge footprint and got very scared of a big monster.",
+      "start_ms": 121224.0,
+      "end_ms": 126456.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!難道是侏羅紀公園的恐龍偷偷坐高鐵跑來台灣玩水喽？",
+      "start_ms": 126936.0,
+      "end_ms": 133656.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Did a dinosaur take the train to visit Taiwan?",
+      "start_ms": 134040.0,
+      "end_ms": 138096.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…其實沒有那麼可怕啦，這通常是神祕的大型動物或是山豬留下的痕跡，大自然裡總是充滿驚奇！",
+      "start_ms": 138576.0,
+      "end_ms": 147576.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, not a dinosaur! It was just a big animal, but nature is full of surprises.",
+      "start_ms": 147960.0,
+      "end_ms": 154032.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大自然藏著許多好玩的祕密！",
+      "start_ms": 154704.0,
+      "end_ms": 158688.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Nature always hides fun secrets!",
+      "start_ms": 159072.0,
+      "end_ms": 162240.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，我們要重溫國小自然課本裡超級有趣的植物大絕招，你知道植物怎麼搬家嗎？",
+      "start_ms": 162912.0,
+      "end_ms": 172632.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "For our last topic, let's learn how smart plants move to new places.",
+      "start_ms": 173016.0,
+      "end_ms": 178248.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "植物雖然不能走路，但它們會靠風當飛行傘、靠水當小船，還會把刺黏在我們的褲管上搭免費便車！",
+      "start_ms": 178920.0,
+      "end_ms": 188760.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Plants cannot walk, but they use the wind, water, or animals to travel far.",
+      "start_ms": 189144.0,
+      "end_ms": 195912.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！難怪每次我去爬山回來，襪子上都黏滿了甩不掉的鬼針草小刺噢！",
+      "start_ms": 196392.0,
+      "end_ms": 203592.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? No wonder my socks are always covered in little plant seeds after hiking!",
+      "start_ms": 203976.0,
+      "end_ms": 209568.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，沒錯，最厲害的是鳳仙花，它的果實成熟後只要輕輕一碰就會自己「爆炸」，把種子噴得遠遠的！",
+      "start_ms": 210048.0,
+      "end_ms": 220368.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, yes! The coolest plant pops and shoots its seeds everywhere when you touch it.",
+      "start_ms": 220752.0,
+      "end_ms": 227328.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "植物爆炸散播種子真奇妙！",
+      "start_ms": 228000.0,
+      "end_ms": 231864.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Plants use exploding seeds to travel!",
+      "start_ms": 232248.0,
+      "end_ms": 235368.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀是不是超級好玩又學到好多新知識呢？",
+      "start_ms": 236040.0,
+      "end_ms": 241536.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Did you have fun and learn a lot today?",
+      "start_ms": 241920.0,
+      "end_ms": 244992.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "對呀！明天去學校我要跟同學分享植物會爆炸的祕密喽！",
+      "start_ms": 245472.0,
+      "end_ms": 250848.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Yes! Tomorrow I will tell my classmates about exploding plants!",
+      "start_ms": 251232.0,
+      "end_ms": 256320.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了，那我們下次的雙語知識秀再見喽！",
+      "start_ms": 256800.0,
+      "end_ms": 260736.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Awesome! See you next time on our show!",
+      "start_ms": 261120.0,
+      "end_ms": 264288.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "大家掰掰喽！",
+      "start_ms": 264768.0,
+      "end_ms": 265896.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye everyone!",
+      "start_ms": 266280.0,
+      "end_ms": 268152.0
+    }
+  ]
 }

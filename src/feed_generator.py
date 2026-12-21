@@ -162,11 +162,14 @@ def prune_old_episodes(episodes_dir: Path, max_keep: int) -> List[Dict[str, Any]
         mp3_file = episodes_dir / data.get("mp3_filename", f"{jf.stem}.mp3")
         ep_cover_name = data.get("cover_filename") or f"{jf.stem}.jpg"
         ep_cover_file = episodes_dir / ep_cover_name
+        ep_vtt_name = data.get("transcript_vtt") or f"{jf.stem}.vtt"
+        ep_vtt_file = episodes_dir / ep_vtt_name
         if idx >= max_keep:
             logger.info(f"清理超過保留上限 ({max_keep}) 的舊單集: {jf.stem}")
             jf.unlink(missing_ok=True)
             mp3_file.unlink(missing_ok=True)
             ep_cover_file.unlink(missing_ok=True)
+            ep_vtt_file.unlink(missing_ok=True)
             continue
 
         if mp3_file.exists():
@@ -240,6 +243,15 @@ def update_feed_and_website(
             ep_cover_url = f"{base_url}/episodes/{ep_cover_filename}"
             ep_cover_tag = f'\n      <itunes:image href="{escape(ep_cover_url)}"/>'
 
+        ep_vtt_filename = ep.get("transcript_vtt") or f"{ep_date}.vtt"
+        ep_transcript_tag = ""
+        if (episodes_dir / ep_vtt_filename).exists():
+            ep_vtt_url = f"{base_url}/episodes/{ep_vtt_filename}"
+            ep_transcript_tag = (
+                f'\n      <podcast:transcript url="{escape(ep_vtt_url)}" '
+                f'type="text/vtt" language="{escape(language)}" rel="captions"/>'
+            )
+
         items_xml.append(
             f"""    <item>
       <title>{ep_title}</title>
@@ -247,7 +259,7 @@ def update_feed_and_website(
       <description>{ep_summary}</description>
       <itunes:summary>{ep_summary}</itunes:summary>
       <content:encoded><![CDATA[{html_notes}]]></content:encoded>
-      <enclosure url="{escape(mp3_url)}" length="{file_size}" type="audio/mpeg"/>{ep_cover_tag}
+      <enclosure url="{escape(mp3_url)}" length="{file_size}" type="audio/mpeg"/>{ep_cover_tag}{ep_transcript_tag}
       <guid isPermaLink="false">{escape(guid)}</guid>
       <pubDate>{pub_date}</pubDate>
       <itunes:duration>{duration_str}</itunes:duration>
@@ -260,6 +272,7 @@ def update_feed_and_website(
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -319,17 +332,30 @@ def generate_web_index(
     episodes: List[Dict[str, Any]],
     cover_filename: str = "cover.jpg",
 ) -> None:
-    """產生 GitHub Pages 首頁，提供線上收聽、中英逐字稿對照與一鍵複製 RSS 連結。"""
+    """產生網站首頁，提供線上收聽、Spotify 同款即時滾動高亮雙語字幕、點句跳轉與 .vtt 下載。"""
     cards_html: List[str] = []
-    for ep in episodes:
+    for ep_idx, ep in enumerate(episodes):
         ep_date = html.escape(ep.get("date", ""))
         ep_title = html.escape(ep.get("episode_title", ""))
         ep_summary = html.escape(ep.get("episode_summary", ""))
         mp3_filename = html.escape(ep.get("mp3_filename", ""))
         duration_str = format_duration_itunes(int(ep.get("duration_seconds", 300)))
 
+        # 建立 (segment_index, lang) -> (start_sec, end_sec) 查詢表供即時滾動字幕使用
+        cue_map: Dict[tuple[int, str], tuple[float, float]] = {}
+        for cue in ep.get("cues", []) or []:
+            s_idx = int(cue.get("segment_index", -1))
+            lang = str(cue.get("lang", "")).lower()
+            if s_idx >= 0 and lang in ("zh", "en"):
+                cue_map[(s_idx, lang)] = (
+                    float(cue.get("start_ms", 0.0)) / 1000.0,
+                    float(cue.get("end_ms", 0.0)) / 1000.0,
+                )
+
+        has_synced = bool(cue_map)
         transcript_rows: List[str] = []
-        for idx, seg in enumerate(ep.get("segments", []), start=1):
+        for idx_zero, seg in enumerate(ep.get("segments", [])):
+            idx = idx_zero + 1
             zh = html.escape(seg.get("zh", ""))
             en = html.escape(seg.get("en", ""))
             spk_id = html.escape(str(seg.get("speaker") or ""))
@@ -339,10 +365,20 @@ def generate_web_index(
                 if spk_name
                 else ""
             )
+
+            zh_attrs = ""
+            if (idx_zero, "zh") in cue_map:
+                st, ed = cue_map[(idx_zero, "zh")]
+                zh_attrs = f' data-start="{st:.3f}" data-end="{ed:.3f}"'
+            en_attrs = ""
+            if (idx_zero, "en") in cue_map:
+                st, ed = cue_map[(idx_zero, "en")]
+                en_attrs = f' data-start="{st:.3f}" data-end="{ed:.3f}"'
+
             transcript_rows.append(
                 f"""<div class="pair">
-                  <div class="zh"><span class="num">{idx}.</span> {badge_html}{zh}</div>
-                  <div class="en">{en}</div>
+                  <div class="cue-line zh"{zh_attrs}><span class="num">{idx}.</span> {badge_html}<span class="cue-text">{zh}</span></div>
+                  <div class="cue-line en"{en_attrs}><span class="cue-text">{en}</span></div>
                 </div>"""
             )
         joined_transcript = "\n".join(transcript_rows)
@@ -354,20 +390,46 @@ def generate_web_index(
                 f'<img class="ep-cover" src="episodes/{html.escape(ep_cover_filename)}" alt="{ep_title}" />'
             )
 
+        ep_vtt_filename = ep.get("transcript_vtt") or f"{ep.get('date', '')}.vtt"
+        vtt_link_html = ""
+        if ep_vtt_filename and (docs_dir / "episodes" / ep_vtt_filename).exists():
+            vtt_link_html = (
+                f'<a class="vtt-btn" href="episodes/{html.escape(ep_vtt_filename)}" download>⬇️ 下載時間軸字幕 (.vtt)</a>'
+            )
+
+        live_caption_html = (
+            '<div class="live-caption" aria-live="polite">'
+            '<span class="live-dot"></span>'
+            '<span class="live-text">按下播放即可顯示即時同步雙語字幕（點擊下方任一句可跳轉重聽）</span>'
+            "</div>"
+            if has_synced
+            else ""
+        )
+        details_open = " open" if ep_idx == 0 and has_synced else ""
+        summary_label = (
+            f'✨ 即時同步雙語字幕 · 點擊句子可跳轉 ({len(ep.get("segments", []))} 組句子)'
+            if has_synced
+            else f'展開中英雙語逐字稿 ({len(ep.get("segments", []))} 組句子)'
+        )
+
         cards_html.append(
             f"""
-            <article class="card">
+            <article class="card" data-synced="{str(has_synced).lower()}">
               <div class="card-head">
                 {cover_thumb_html}
                 <div class="card-info">
-                  <div class="meta">{ep_date} · 長度 {duration_str}</div>
+                  <div class="meta-row">
+                    <span class="meta">{ep_date} · 長度 {duration_str}</span>
+                    {vtt_link_html}
+                  </div>
                   <h2>{ep_title}</h2>
                   <p class="summary">{ep_summary}</p>
                 </div>
               </div>
               <audio controls preload="none" src="episodes/{mp3_filename}"></audio>
-              <details>
-                <summary>展開中英雙語逐字稿 ({len(ep.get("segments", []))} 組句子)</summary>
+              {live_caption_html}
+              <details{details_open}>
+                <summary>{summary_label}</summary>
                 <div class="transcript">
                   {joined_transcript}
                 </div>
@@ -390,6 +452,7 @@ def generate_web_index(
       --bg: #0f172a;
       --card: #1e293b;
       --accent: #6366f1;
+      --sky: #38bdf8;
       --text: #f8fafc;
       --muted: #94a3b8;
     }}
@@ -454,10 +517,60 @@ def generate_web_index(
       box-shadow: 0 6px 16px rgba(0,0,0,0.35);
     }}
     .card-info {{ flex: 1; min-width: 0; }}
-    .meta {{ color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }}
+    .meta-row {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }}
+    .meta {{ color: var(--muted); font-size: 0.85rem; }}
+    .vtt-btn {{
+      font-size: 0.78rem;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 2px 10px;
+      text-decoration: none;
+      transition: background 0.18s;
+    }}
+    .vtt-btn:hover {{ background: rgba(56, 189, 248, 0.28); }}
     .card h2 {{ margin: 0 0 10px 0; font-size: 1.35rem; }}
     .summary {{ color: #cbd5e1; margin-bottom: 16px; }}
-    audio {{ width: 100%; margin-bottom: 14px; }}
+    audio {{ width: 100%; margin-bottom: 12px; }}
+    .live-caption {{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 41, 59, 0.92));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      min-height: 28px;
+      font-size: 1.04rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }}
+    .live-caption.is-playing {{
+      border-color: var(--sky);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.18);
+      color: #ffffff;
+    }}
+    .live-dot {{
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #475569;
+      flex-shrink: 0;
+    }}
+    .live-caption.is-playing .live-dot {{
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }}
     details summary {{
       cursor: pointer;
       color: #a5b4fc;
@@ -468,11 +581,33 @@ def generate_web_index(
       margin-top: 14px;
       border-top: 1px solid #334155;
       padding-top: 12px;
+      max-height: 380px;
+      overflow-y: auto;
+      padding-right: 6px;
+      scroll-behavior: smooth;
     }}
     .pair {{
-      margin-bottom: 12px;
-      padding-bottom: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
       border-bottom: 1px dashed #334155;
+    }}
+    .cue-line {{
+      padding: 6px 10px;
+      border-radius: 8px;
+      border-left: 3px solid transparent;
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }}
+    .cue-line[data-start] {{
+      cursor: pointer;
+    }}
+    .cue-line[data-start]:hover {{
+      background: rgba(148, 163, 184, 0.14);
+    }}
+    .cue-line.active {{
+      background: rgba(56, 189, 248, 0.2);
+      border-left-color: var(--sky);
+      color: #ffffff !important;
+      font-weight: 600;
     }}
     .zh {{ font-weight: 500; color: #f1f5f9; }}
     .en {{ color: #93c5fd; font-size: 0.96rem; margin-top: 2px; }}
@@ -509,6 +644,108 @@ def generate_web_index(
       {joined_cards}
     </main>
   </div>
+  <script>
+    (function () {{
+      const cards = Array.from(document.querySelectorAll('article.card'));
+      const allAudios = cards.map((c) => c.querySelector('audio')).filter(Boolean);
+
+      cards.forEach((card) => {{
+        const audio = card.querySelector('audio');
+        const transcriptBox = card.querySelector('.transcript');
+        const liveCaption = card.querySelector('.live-caption');
+        const liveText = card.querySelector('.live-text');
+        const details = card.querySelector('details');
+        const cueEls = Array.from(card.querySelectorAll('.cue-line[data-start]'));
+        if (!audio || cueEls.length === 0) return;
+
+        const cues = cueEls.map((el) => ({{
+          el,
+          start: parseFloat(el.dataset.start),
+          end: parseFloat(el.dataset.end),
+          text: (el.querySelector('.cue-text') || el).textContent.trim(),
+        }}));
+
+        let activeIdx = -1;
+        let rafId = null;
+
+        function setActive(idx) {{
+          if (idx === activeIdx) return;
+          if (activeIdx >= 0 && cues[activeIdx]) {{
+            cues[activeIdx].el.classList.remove('active');
+          }}
+          activeIdx = idx;
+          if (idx >= 0 && cues[idx]) {{
+            const activeEl = cues[idx].el;
+            activeEl.classList.add('active');
+            if (liveText) {{
+              liveText.textContent = cues[idx].text;
+            }}
+            if (transcriptBox && details && details.open) {{
+              const targetTop =
+                activeEl.offsetTop -
+                transcriptBox.offsetTop -
+                transcriptBox.clientHeight / 2 +
+                activeEl.clientHeight / 2;
+              transcriptBox.scrollTo({{ top: Math.max(0, targetTop), behavior: 'smooth' }});
+            }}
+          }}
+        }}
+
+        function sync() {{
+          const t = audio.currentTime;
+          let found = -1;
+          for (let i = 0; i < cues.length; i++) {{
+            if (t >= cues[i].start - 0.05 && t <= cues[i].end + 0.25) {{
+              found = i;
+              break;
+            }}
+          }}
+          if (found !== -1) {{
+            setActive(found);
+          }}
+        }}
+
+        function tick() {{
+          sync();
+          if (!audio.paused && !audio.ended) {{
+            rafId = requestAnimationFrame(tick);
+          }}
+        }}
+
+        audio.addEventListener('play', () => {{
+          allAudios.forEach((other) => {{
+            if (other !== audio && !other.paused) other.pause();
+          }});
+          if (details && !details.open) details.open = true;
+          if (liveCaption) liveCaption.classList.add('is-playing');
+          sync();
+          if (rafId) cancelAnimationFrame(rafId);
+          rafId = requestAnimationFrame(tick);
+        }});
+
+        audio.addEventListener('pause', () => {{
+          if (liveCaption) liveCaption.classList.remove('is-playing');
+          if (rafId) cancelAnimationFrame(rafId);
+        }});
+
+        audio.addEventListener('ended', () => {{
+          if (liveCaption) liveCaption.classList.remove('is-playing');
+          if (rafId) cancelAnimationFrame(rafId);
+        }});
+
+        audio.addEventListener('seeked', sync);
+        audio.addEventListener('timeupdate', sync);
+
+        cues.forEach((c) => {{
+          c.el.addEventListener('click', () => {{
+            audio.currentTime = Math.max(0, c.start);
+            audio.play().catch(() => {{}});
+            sync();
+          }});
+        }});
+      }});
+    }})();
+  </script>
 </body>
 </html>
 """

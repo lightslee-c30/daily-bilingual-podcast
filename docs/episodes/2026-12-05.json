@@ -169,8 +169,443 @@
   ],
   "mp3_filename": "2026-12-05.mp3",
   "file_size": 1881552,
-  "duration_seconds": 314,
+  "duration_seconds": 313,
   "pub_date_rfc2822": "Sat, 05 Dec 2026 04:12:38 +0000",
   "cover_filename": "2026-12-05.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of a cute friendly golden baby scorpion standing on warm desert pebbles with glowing sky-blue breeze swirls brushing its tiny sensory hairs"
+  "cover_prompt": "2D cartoon storybook illustration of a cute friendly golden baby scorpion standing on warm desert pebbles with glowing sky-blue breeze swirls brushing its tiny sensory hairs",
+  "transcript_vtt": "2026-12-05.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們準備了三個超級好玩又酷炫的科學故事要跟大家分享！",
+      "start_ms": 288.0,
+      "end_ms": 9648.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I'm Lee! Welcome back to our fun show with Mia. Today we have three super cool stories!",
+      "start_ms": 10032.0,
+      "end_ms": 17520.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我已經準備好耳朵要聽大秘密喽！",
+      "start_ms": 18000.0,
+      "end_ms": 21912.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! My ears are ready for some big secrets!",
+      "start_ms": 22296.0,
+      "end_ms": 26472.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "首先我們要來看看可怕又厲害的蠍子，你們知道科學家竟然從蠍子身上學到超厲害的呼吸偵測科技嗎？",
+      "start_ms": 26952.0,
+      "end_ms": 35664.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, let us talk about scorpions. Scientists learned a very cool breathing trick from them!",
+      "start_ms": 36048.0,
+      "end_ms": 42912.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "蠍子在黑暗中狩獵時，靠著身上超級敏感的細毛來感覺空氣的移動，找到獵物的位置。",
+      "start_ms": 43584.0,
+      "end_ms": 50832.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scorpions use tiny special hairs to feel the moving air and find food in the dark.",
+      "start_ms": 51216.0,
+      "end_ms": 57576.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我也想要有這種超能力，這樣上課偷吃零食就不怕被老師發現了。",
+      "start_ms": 58056.0,
+      "end_ms": 65664.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I want those hairs too, so I can eat snacks quietly in class.",
+      "start_ms": 66048.0,
+      "end_ms": 71520.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔！聰明的工程學家模仿蠍子細毛的設計，做出了一種超靈敏的感測器。",
+      "start_ms": 72000.0,
+      "end_ms": 79272.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, nice try! Scientists copied those scorpion hairs to make a super smart sensor.",
+      "start_ms": 79656.0,
+      "end_ms": 86184.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "只要透過人類的一次呼吸，這個神奇的小工具就能幫忙檢查出肺部有沒有生病喔！",
+      "start_ms": 86856.0,
+      "end_ms": 92976.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This amazing tool can check if your lungs are healthy from just one breath!",
+      "start_ms": 93360.0,
+      "end_ms": 98376.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那它能幫忙檢查我今天有沒有認真寫作業嗎？",
+      "start_ms": 98856.0,
+      "end_ms": 104664.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... can it check if I finished my homework today?",
+      "start_ms": 105048.0,
+      "end_ms": 108264.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這個恐怕不行啦！不過這個酷發明真的能救很多人呢！",
+      "start_ms": 108744.0,
+      "end_ms": 113784.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, probably not! But this cool invention can really help a lot of people.",
+      "start_ms": 114168.0,
+      "end_ms": 120240.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來的第二個主題，我們要飛到遠方聽一個可愛貓咪的大冒險故事！",
+      "start_ms": 120912.0,
+      "end_ms": 126312.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Now for our second story, let us talk about a cute cat's big adventure!",
+      "start_ms": 126696.0,
+      "end_ms": 132120.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "有一隻叫做藍莓的可愛貓咪，不小心鑽進了一個紙箱裡面，竟然跟著包裹一起去旅行了將近一千公里遠！",
+      "start_ms": 132792.0,
+      "end_ms": 140592.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A cute cat named Blueberry got into a box and traveled almost one thousand kilometers away!",
+      "start_ms": 140976.0,
+      "end_ms": 147552.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "天啊！主人接到物流公司的電話一定嚇到下巴都要掉下來了啦！",
+      "start_ms": 148032.0,
+      "end_ms": 154320.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Oh no! The owner must be so shocked when the delivery company called!",
+      "start_ms": 154704.0,
+      "end_ms": 160056.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，沒錯，主人接到電話時真的嚇呆了，幸好貓咪最後平安回家跟主人抱抱。",
+      "start_ms": 160536.0,
+      "end_ms": 166728.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes, the owner was very surprised, but the cat finally went back home safely.",
+      "start_ms": 167112.0,
+      "end_ms": 173400.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "所以小朋友如果在網路上買玩具，記得開箱時要看清楚裡面有沒有跳出一隻貓咪喔！",
+      "start_ms": 174072.0,
+      "end_ms": 179952.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "So when you get a toy box, always check if a cat jumps out!",
+      "start_ms": 180336.0,
+      "end_ms": 184872.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...如果我打開箱子能有一隻貓咪陪我寫作業，那我就開心喽！",
+      "start_ms": 185352.0,
+      "end_ms": 191712.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... if a cute cat comes in my box, I will be so happy!",
+      "start_ms": 192096.0,
+      "end_ms": 197280.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，貓咪才不想幫你寫作業呢！牠可能只想繼續睡覺。",
+      "start_ms": 197760.0,
+      "end_ms": 202680.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, cats do not want to do homework! They just want to sleep.",
+      "start_ms": 203064.0,
+      "end_ms": 207864.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，我們來重溫一下學校自然課本學過的超有趣磁鐵小秘密！",
+      "start_ms": 208536.0,
+      "end_ms": 214680.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "For our last story, let us talk about a fun science secret about magnets!",
+      "start_ms": 215064.0,
+      "end_ms": 220824.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家有沒有想過，為什麼磁鐵如果一不小心摔在地上，或者拿去火上烤一烤，它就突然沒有磁力了呢？",
+      "start_ms": 221496.0,
+      "end_ms": 228912.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Do you know why a magnet loses its power when you drop it or heat it up?",
+      "start_ms": 229296.0,
+      "end_ms": 233928.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！難道是磁鐵它生氣鬧脾氣，所以把磁力都收起來了嗎？",
+      "start_ms": 234408.0,
+      "end_ms": 240984.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Is the magnet just getting angry and hiding its power?",
+      "start_ms": 241368.0,
+      "end_ms": 245832.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，不是啦！其實磁鐵裡面有好多排得整整齊齊的小磁區，大家都朝著同一個方向乖乖站好。",
+      "start_ms": 246312.0,
+      "end_ms": 253920.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, no! Inside a magnet, tiny parts stand in a very neat line.",
+      "start_ms": 254304.0,
+      "end_ms": 260568.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "但是如果強力撞擊或碰到高溫，這些小磁區就會被震亂，變得東倒西歪，磁力就這樣瞬間消失喽！",
+      "start_ms": 261240.0,
+      "end_ms": 269016.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "But strong hits or high heat will shake them up, so they lose their power.",
+      "start_ms": 269400.0,
+      "end_ms": 274704.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...原來磁鐵也有點像是我們房間亂糟糟的抽屜一樣噢！",
+      "start_ms": 275184.0,
+      "end_ms": 280872.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... so magnets are just like my messy room!",
+      "start_ms": 281256.0,
+      "end_ms": 284664.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這個比喻真是太貼切了！所以大家一定要好好愛護文具裡的磁鐵喔！",
+      "start_ms": 285144.0,
+      "end_ms": 291120.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, that is a very funny and true comparison! So always take good care of your magnets!",
+      "start_ms": 291504.0,
+      "end_ms": 298848.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀就到這裡，大家明天去學校記得把這些酷知識分享給好朋友聽哦，我們下次見！",
+      "start_ms": 299520.0,
+      "end_ms": 305928.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is all for today! Share these cool facts with your friends tomorrow, and see you next time!",
+      "start_ms": 306312.0,
+      "end_ms": 312744.0
+    }
+  ]
 }

@@ -154,5 +154,386 @@
   "mp3_filename": "2026-12-17.mp3",
   "file_size": 1744620,
   "duration_seconds": 291,
-  "pub_date_rfc2822": "Thu, 17 Dec 2026 03:07:27 +0000"
+  "pub_date_rfc2822": "Thu, 17 Dec 2026 03:07:27 +0000",
+  "transcript_vtt": "2026-12-17.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀！今天我們要帶大家去看看三個超有趣的新聞與故事喔！",
+      "start_ms": 288.0,
+      "end_ms": 9168.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Welcome back to our bilingual knowledge show today!",
+      "start_ms": 9552.0,
+      "end_ms": 15144.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我最喜歡聽故事了，快點告訴我第一個秘密是什麼！",
+      "start_ms": 15624.0,
+      "end_ms": 21120.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I love stories so much, tell me the first secret now!",
+      "start_ms": 21504.0,
+      "end_ms": 26736.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一個故事跟笑聲有關！國外有一位特別的搞笑教授，她專門教大家怎麼透過上台表演和幽默感，變成班上的開心果。",
+      "start_ms": 27216.0,
+      "end_ms": 38592.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Our first story is about humor! A comedy professor teaches students how to be funny.",
+      "start_ms": 38976.0,
+      "end_ms": 45168.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "她會帶著學生做很多有趣的即興練習，讓大家學會專心聽別人說話，然後快速想出好玩又好笑的回答。",
+      "start_ms": 45840.0,
+      "end_ms": 54744.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "She helps students build focus and listening skills through fun comedy games.",
+      "start_ms": 55128.0,
+      "end_ms": 60744.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！如果我上課講笑話逗大家開心，老師也會覺得我在認真上課喽？",
+      "start_ms": 61224.0,
+      "end_ms": 69144.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Will the teacher think I am studying hard if I tell jokes?",
+      "start_ms": 69528.0,
+      "end_ms": 75000.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔！教授說幽默感其實需要很好的專注力跟團隊合作，不是隨便亂講話喔！",
+      "start_ms": 75480.0,
+      "end_ms": 83400.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, think about it carefully! Humor needs good focus and teamwork.",
+      "start_ms": 83784.0,
+      "end_ms": 89376.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "學會幽默感可以幫我們交到更多好朋友，而且遇到困難時也能笑著面對，這就是生活的大智慧！",
+      "start_ms": 90048.0,
+      "end_ms": 99480.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Being funny helps us make good friends and face problems with a smile.",
+      "start_ms": 99864.0,
+      "end_ms": 104496.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...那我也要練習當一個幽默的小達人噢！",
+      "start_ms": 104976.0,
+      "end_ms": 109632.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, I want to practice and become a funny little expert too!",
+      "start_ms": 110016.0,
+      "end_ms": 114312.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個主題，我們要回到台灣的夜市，看看一個非常勇敢又獨立的小女孩的故事。",
+      "start_ms": 114792.0,
+      "end_ms": 122232.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Now let us move to our second story about a brave girl at a night market.",
+      "start_ms": 122616.0,
+      "end_ms": 128208.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "在基隆廟口夜市裡，有一位年僅十歲的小女孩，她深夜獨自坐在塑膠椅上擺攤，還用注音符號寫了可愛的價目表喔！",
+      "start_ms": 128880.0,
+      "end_ms": 138576.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A ten-year-old girl ran a small night market stall all by herself.",
+      "start_ms": 138960.0,
+      "end_ms": 143784.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "她靠著自己的雙手幫忙賺錢，小小年紀就懂得體貼家人，認真工作的樣子讓旁邊的大人都覺得好佩服。",
+      "start_ms": 144456.0,
+      "end_ms": 153792.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "She worked hard to help her family with a self-made sign.",
+      "start_ms": 154176.0,
+      "end_ms": 158208.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....十歲的時候我好像還在家裡玩電動跟吃零食呢，她真的好厲害噢！",
+      "start_ms": 158688.0,
+      "end_ms": 166848.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... when I was ten, I only played video games at home!",
+      "start_ms": 167232.0,
+      "end_ms": 171288.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，我們平常都要好好珍惜幸福的生活，也要學習小女孩獨立勇敢的精神。",
+      "start_ms": 171768.0,
+      "end_ms": 179232.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, yes! We should cherish our lives and learn from her brave spirit.",
+      "start_ms": 179616.0,
+      "end_ms": 185616.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "獨立跟努力是成長最重要的超能力，大家下次去夜市也可以去找找看這樣認真的身影喔！",
+      "start_ms": 186288.0,
+      "end_ms": 193680.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Being independent and hardworking is a very important superpower for everyone.",
+      "start_ms": 194064.0,
+      "end_ms": 199704.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？那我下次去夜市一定要跟認真工作的小老闆好好學習！",
+      "start_ms": 200184.0,
+      "end_ms": 205632.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Next time I will learn from those hardworking bosses at the market!",
+      "start_ms": 206016.0,
+      "end_ms": 211224.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，我們來看看台灣學生的厲害發明！有五位國中生聯手打造了一個超強的校園剩食系統。",
+      "start_ms": 211704.0,
+      "end_ms": 222096.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Our last story is about a smart invention by Taiwanese students.",
+      "start_ms": 222480.0,
+      "end_ms": 227208.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "他們利用人工智慧和物聯網技術，把學校吃不完的食物做最好的管理與分配，還勇奪了亞太區的大獎呢！",
+      "start_ms": 227880.0,
+      "end_ms": 237048.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "They used smart AI technology to help manage school food waste.",
+      "start_ms": 237432.0,
+      "end_ms": 241848.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!這個發明太棒了，這樣學校的午餐就不會浪費食物喽！",
+      "start_ms": 242328.0,
+      "end_ms": 248688.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! This invention is amazing and helps save a lot of food.",
+      "start_ms": 249072.0,
+      "end_ms": 254448.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…其實科技真的可以改變我們的生活，只要多觀察身邊的問題，大家都能成為小小發明家。",
+      "start_ms": 254928.0,
+      "end_ms": 262608.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, technology can truly change our lives for the better.",
+      "start_ms": 262992.0,
+      "end_ms": 267504.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天介紹的三個故事是不是都超有趣呢？希望大家聽完都能有個美好的一天！",
+      "start_ms": 268176.0,
+      "end_ms": 274368.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Did you enjoy these three fun stories today? Have a wonderful day everyone!",
+      "start_ms": 274752.0,
+      "end_ms": 279744.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "對呀！記得明天也要準時收聽我們的雙語知識秀噢，拜拜！",
+      "start_ms": 280224.0,
+      "end_ms": 284928.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Yes! Remember to listen to our show tomorrow too, bye bye!",
+      "start_ms": 285312.0,
+      "end_ms": 289944.0
+    }
+  ]
 }

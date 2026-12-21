@@ -154,5 +154,386 @@
   "mp3_filename": "2026-12-15.mp3",
   "file_size": 1700124,
   "duration_seconds": 283,
-  "pub_date_rfc2822": "Tue, 15 Dec 2026 16:34:06 +0000"
+  "pub_date_rfc2822": "Tue, 15 Dec 2026 16:34:06 +0000",
+  "transcript_vtt": "2026-12-15.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天準備了三個超級酷的好玩話題要跟大家分享噢！",
+      "start_ms": 288.0,
+      "end_ms": 9816.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee. Welcome back to our bilingual show with Mia!",
+      "start_ms": 10200.0,
+      "end_ms": 15552.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我已經準備好聽故事啦，快告訴我今天第一個是什麼！",
+      "start_ms": 16032.0,
+      "end_ms": 22152.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I am ready to listen. Tell me the first story!",
+      "start_ms": 22536.0,
+      "end_ms": 27240.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一個主題是大家最愛的星空，本週夜空即將迎來超漂亮的熊座流星雨，準備好許願了嗎！",
+      "start_ms": 27720.0,
+      "end_ms": 36408.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The first topic is about stars. The Ursid meteor shower will light up the night sky!",
+      "start_ms": 36792.0,
+      "end_ms": 43248.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！流星雨是不是只要閉上眼睛許願，願望就會全部實現喽？",
+      "start_ms": 43728.0,
+      "end_ms": 50400.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Do all my wishes come true when I see a shooting star?",
+      "start_ms": 50784.0,
+      "end_ms": 55848.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，許願要靠努力啦，不過流星其實是太空中的小碎石高速衝進地球大氣層燃燒造成的喔！",
+      "start_ms": 56328.0,
+      "end_ms": 66624.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, shooting stars are small space rocks burning up in the sky.",
+      "start_ms": 67008.0,
+      "end_ms": 71856.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...那牠們飛得一定比我寫功課的速度還要快超級多噢！",
+      "start_ms": 72336.0,
+      "end_ms": 78384.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, they must fly much faster than I do my homework!",
+      "start_ms": 78768.0,
+      "end_ms": 83280.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，牠們每秒可以飛好幾十公里呢，記得這週晚上找個沒有光害的地方抬頭看天空吧！",
+      "start_ms": 83760.0,
+      "end_ms": 93240.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right. You can look up at the dark night sky this week.",
+      "start_ms": 93624.0,
+      "end_ms": 98160.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個故事超級感人，美國德州有一群熱心居民，他們免費幫別人耕田種地來賺錢！",
+      "start_ms": 98832.0,
+      "end_ms": 107904.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next is a warm story. People in Texas work on farms for free.",
+      "start_ms": 108288.0,
+      "end_ms": 113976.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸不是，免費幫別人種田？他們難道不用寫作業也不用去上學嗎？",
+      "start_ms": 114456.0,
+      "end_ms": 121680.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wait, working for free? Do they not need to go to school?",
+      "start_ms": 122064.0,
+      "end_ms": 126672.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，他們是大人啦！這些農夫把賺來的錢全部存起來，資助村子裡的小孩去上大學圓夢！",
+      "start_ms": 127152.0,
+      "end_ms": 136272.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, they are adults! They use the money to send kids to college.",
+      "start_ms": 136656.0,
+      "end_ms": 141696.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....這群叔叔阿姨也太溫暖了吧，簡直比超級英雄還要帥氣噢！",
+      "start_ms": 142176.0,
+      "end_ms": 150288.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, these people are so kind. They are like cool superheroes!",
+      "start_ms": 150672.0,
+      "end_ms": 155496.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "對呀，這已經成為長達十五年的傳統，幫助了幾百位高中生順利展開大學生活呢！",
+      "start_ms": 155976.0,
+      "end_ms": 163896.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes, this long tradition helps hundreds of high school students.",
+      "start_ms": 164280.0,
+      "end_ms": 169056.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題是我們自然課常提到的，為什麼手機跟AirTag可以精準定位呢？",
+      "start_ms": 169728.0,
+      "end_ms": 177576.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The last topic is about how phones and AirTags find your location.",
+      "start_ms": 177960.0,
+      "end_ms": 182712.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....每次我把背包弄丟，媽媽用手機一下就找到它在哪裡了噢！",
+      "start_ms": 183192.0,
+      "end_ms": 189096.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh, every time I lose my bag, my mom finds it with her phone!",
+      "start_ms": 189480.0,
+      "end_ms": 194376.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，這其實是靠天上的衛星GPS和藍牙訊號互相合作，就像看不見的隱形雷達網！",
+      "start_ms": 194856.0,
+      "end_ms": 204264.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This uses GPS satellites and Bluetooth signals like an invisible web.",
+      "start_ms": 204648.0,
+      "end_ms": 210024.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...那如果我把它放在貓咪身上，是不是就能知道牠去哪裡偷吃零食了？",
+      "start_ms": 210504.0,
+      "end_ms": 217296.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, if I put one on my cat, can I find its secret snacks?",
+      "start_ms": 217680.0,
+      "end_ms": 222144.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，這主意不錯，不過貓咪可能會先把AirTag甩掉喔，科技真的讓生活變得好方便！",
+      "start_ms": 222624.0,
+      "end_ms": 232032.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, that is a smart idea. Technology makes our lives so convenient.",
+      "start_ms": 232416.0,
+      "end_ms": 238608.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天介紹了流星雨、溫暖的農夫大愛，還有手機定位的科學奧祕，你最喜歡哪一個呢？",
+      "start_ms": 239280.0,
+      "end_ms": 247272.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "We shared meteors, kind farmers, and GPS today. Which one do you like?",
+      "start_ms": 247656.0,
+      "end_ms": 253824.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哼哼，我最喜歡流星雨，因為我想在心裡許願吃不完的冰淇淋噢！",
+      "start_ms": 254304.0,
+      "end_ms": 261432.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I like the meteor shower best because I want to wish for ice cream!",
+      "start_ms": 261816.0,
+      "end_ms": 266712.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，那今天節目就到這裡，記得把這些酷知識分享給好朋友聽，我們下次見喽！",
+      "start_ms": 267192.0,
+      "end_ms": 273624.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, that is all for today. Share these cool facts with your friends!",
+      "start_ms": 274008.0,
+      "end_ms": 278448.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "大家掰掰喽！",
+      "start_ms": 278928.0,
+      "end_ms": 280272.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye everyone!",
+      "start_ms": 280656.0,
+      "end_ms": 282528.0
+    }
+  ]
 }

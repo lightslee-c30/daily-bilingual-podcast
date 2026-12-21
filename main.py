@@ -13,6 +13,7 @@ from src.cover_generator import generate_episode_cover
 from src.feed_generator import update_feed_and_website
 from src.scraper import collect_daily_topics, finalize_used_prepared_topics
 from src.script_generator import generate_bilingual_script
+from src.transcript_generator import write_webvtt
 
 
 def setup_logging() -> None:
@@ -103,7 +104,16 @@ def main() -> int:
         config=config,
     )
 
-    # Step 3.5: 產生單集專屬 1400x1400 封面圖 (供 Spotify / Apple Podcasts 每集顯示不同封面)
+    # Step 3.2: 產生毫秒級精準時間軸雙語滾動字幕檔 (docs/episodes/YYYY-MM-DD.vtt)
+    cues = audio_stats.get("cues", [])
+    vtt_filename = f"{date_str}.vtt"
+    vtt_path = episodes_dir / vtt_filename
+    has_vtt = False
+    if cues:
+        write_webvtt(cues=cues, output_vtt_path=vtt_path)
+        has_vtt = True
+
+    # Step 3.5: 產生單集專屬 1600x1600 封面圖 (供 Spotify / Apple Podcasts 每集顯示不同封面)
     cover_filename = f"{date_str}.jpg"
     cover_path = episodes_dir / cover_filename
     generated_cover = generate_episode_cover(
@@ -121,9 +131,11 @@ def main() -> int:
         "episode_summary": script_data.get("episode_summary", ""),
         "cover_prompt": script_data.get("cover_prompt", ""),
         "cover_filename": cover_filename if generated_cover else "",
+        "transcript_vtt": vtt_filename if has_vtt else "",
         "used_topic_ids": script_data.get("used_topic_ids", []),
         "selected_links": script_data.get("selected_links", []),
         "segments": script_data.get("segments", []),
+        "cues": cues,
         "mp3_filename": mp3_filename,
         "file_size": audio_stats["file_size"],
         "duration_seconds": audio_stats["duration_seconds"],

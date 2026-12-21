@@ -163,8 +163,425 @@
   ],
   "mp3_filename": "2026-12-12.mp3",
   "file_size": 1617844,
-  "duration_seconds": 270,
+  "duration_seconds": 269,
   "pub_date_rfc2822": "Sat, 12 Dec 2026 12:15:44 +0000",
   "cover_filename": "2026-12-12.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of dazzling huge glowing golden shooting stars streaking across a deep indigo starry night sky above a happy child peeking through a brass telescope"
+  "cover_prompt": "2D cartoon storybook illustration of dazzling huge glowing golden shooting stars streaking across a deep indigo starry night sky above a happy child peeking through a brass telescope",
+  "transcript_vtt": "2026-12-12.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈喽大家好，我是李子！歡迎回到我和小蜜的雙語知識秀，今天我們要帶大家去看流星雨、蝙蝠豪宅和生活中的數學小秘密！",
+      "start_ms": 288.0,
+      "end_ms": 11184.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hello everyone, I'm Lee! Welcome back to our bilingual knowledge show!",
+      "start_ms": 11568.0,
+      "end_ms": 17064.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我最喜歡看流星雨了，許願機會來喽！",
+      "start_ms": 17544.0,
+      "end_ms": 22248.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I love meteor showers! It is time to make a wish!",
+      "start_ms": 22632.0,
+      "end_ms": 27840.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯！第一個要說的就是大家期待已久的雙子座流星雨準備要劃過夜空了，這可是冬天的超級大秀噢！",
+      "start_ms": 28320.0,
+      "end_ms": 37536.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The Geminid meteor shower is coming soon for a big winter show!",
+      "start_ms": 37920.0,
+      "end_ms": 42384.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！那今晚的天空會不會有超多亮晶晶的星星掉下來啊？",
+      "start_ms": 42864.0,
+      "end_ms": 48576.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Will there be many bright shooting stars in the night sky?",
+      "start_ms": 48960.0,
+      "end_ms": 52608.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，不是星星掉下來啦，是太空中的小碎石飛進地球，摩擦燃燒後發出漂亮的光芒！",
+      "start_ms": 53088.0,
+      "end_ms": 61440.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Space rocks fly into Earth and burn up to make bright light.",
+      "start_ms": 61824.0,
+      "end_ms": 66528.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....聽起來就像太空人在辦一場超華麗的煙火派對噢！",
+      "start_ms": 67008.0,
+      "end_ms": 72624.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "It sounds like a super cool fireworks party in space!",
+      "start_ms": 73008.0,
+      "end_ms": 76920.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "答對了，只要找一個沒有路燈干擾的暗黑角落，抬頭就能看到超美的流星畫過天際！",
+      "start_ms": 77400.0,
+      "end_ms": 84768.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Find a dark place and look up to see shooting stars.",
+      "start_ms": 85152.0,
+      "end_ms": 89160.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...那我今晚一定要抱著枕頭在陽台看個夠！",
+      "start_ms": 89640.0,
+      "end_ms": 93984.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I will stay on the balcony tonight to watch them all!",
+      "start_ms": 94368.0,
+      "end_ms": 97632.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，記得穿暖一點才不會感冒喔！接下來第二個故事，我們要去英國看看超級高級的動物豪宅！",
+      "start_ms": 98112.0,
+      "end_ms": 107064.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Remember to wear warm clothes so you do not catch a cold!",
+      "start_ms": 107448.0,
+      "end_ms": 111240.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "動物豪宅？難道是給小狗住的別墅嗎？",
+      "start_ms": 111720.0,
+      "end_ms": 116280.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "An animal mansion? Is it a fancy villa for cute puppies?",
+      "start_ms": 116664.0,
+      "end_ms": 121176.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，不是狗狗啦！英國最近花了大筆錢把舊石頭屋重新裝潢，竟然是為了給稀有的蝙蝠住！",
+      "start_ms": 121656.0,
+      "end_ms": 130176.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Britain spent money to renovate old stone houses for rare bats.",
+      "start_ms": 130560.0,
+      "end_ms": 135264.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!蝙蝠也太幸福了吧，居然有專屬的高級別墅噢！",
+      "start_ms": 135744.0,
+      "end_ms": 140976.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Bats are so lucky to get their own luxury villas!",
+      "start_ms": 141360.0,
+      "end_ms": 145728.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "因為這些稀有蝙蝠找不到安全的家，人類只好幫牠們打造完美的避風港，讓牠們安心住下來！",
+      "start_ms": 146208.0,
+      "end_ms": 153552.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "People help build safe homes for these rare bats to live.",
+      "start_ms": 153936.0,
+      "end_ms": 157920.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那我也好想搬進去住，每天只要倒掛著睡覺就好！",
+      "start_ms": 158400.0,
+      "end_ms": 162936.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I want to move in and just sleep upside down all day!",
+      "start_ms": 163320.0,
+      "end_ms": 167232.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，想得美喔！你又不會像蝙蝠一樣用耳朵聽聲音來抓蚊子！",
+      "start_ms": 167712.0,
+      "end_ms": 172920.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "You cannot catch bugs with your ears like bats do.",
+      "start_ms": 173304.0,
+      "end_ms": 176976.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "說得也是噢！蝙蝠可是夜晚的超級補蟲小英雄呢！",
+      "start_ms": 177456.0,
+      "end_ms": 182496.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "That is true! Bats are great little heroes at night.",
+      "start_ms": 182880.0,
+      "end_ms": 186960.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯！最後第三個秘密，我們要回到每天走路上學都會踩到的街道上，大家有沒有想過為什麼馬路上的鐵人孔蓋都是圓形的呢？",
+      "start_ms": 187440.0,
+      "end_ms": 197928.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Now let us talk about why street manhole covers are round.",
+      "start_ms": 198312.0,
+      "end_ms": 202152.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！對耶，我從來沒想過這個問題，難道是因為圓形比較古錐嗎？",
+      "start_ms": 202632.0,
+      "end_ms": 208560.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I never thought about that before. Is it because they look cute?",
+      "start_ms": 208944.0,
+      "end_ms": 212856.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，才不是因為可愛！因為圓形的直徑到處都一樣長，不管怎麼轉都不會掉進水溝洞裡！",
+      "start_ms": 213336.0,
+      "end_ms": 220896.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "No! A round cover will never fall down into the hole.",
+      "start_ms": 221280.0,
+      "end_ms": 225696.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...如果做成正方形，斜著轉一下真的就會掉下去砸到工人噢！",
+      "start_ms": 226176.0,
+      "end_ms": 232008.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "If it was a square, it could fall right into the hole.",
+      "start_ms": 232392.0,
+      "end_ms": 235824.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "對呀！這可是國小幾何課學過的超強生活智慧，連科技公司面試都愛考這個呢！",
+      "start_ms": 236304.0,
+      "end_ms": 243528.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This smart geometry idea is very useful in our daily life.",
+      "start_ms": 243912.0,
+      "end_ms": 248784.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...數學果然到處都有用，下次走路我一定要好好觀察路上的蓋子！",
+      "start_ms": 249264.0,
+      "end_ms": 254640.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Math is everywhere! I will check the covers on my way home.",
+      "start_ms": 255024.0,
+      "end_ms": 259608.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了！只要用心觀察，生活處處都是好玩的科學噢，我們下次見喽！",
+      "start_ms": 260088.0,
+      "end_ms": 265608.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Keep exploring and see you next time!",
+      "start_ms": 265992.0,
+      "end_ms": 268800.0
+    }
+  ]
 }

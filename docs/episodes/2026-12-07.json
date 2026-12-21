@@ -166,5 +166,422 @@
   "duration_seconds": 287,
   "pub_date_rfc2822": "Mon, 07 Dec 2026 04:08:58 +0000",
   "cover_filename": "2026-12-07.jpg",
-  "cover_prompt": "A funny cute cat wearing a tiny cap steering a miniature wooden car past a warm sunlit countryside bakery filled with fluffy golden bread loaves"
+  "cover_prompt": "A funny cute cat wearing a tiny cap steering a miniature wooden car past a warm sunlit countryside bakery filled with fluffy golden bread loaves",
+  "transcript_vtt": "2026-12-07.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的秘密要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 7272.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I'm Lee! Today Mia and I have three super cool secrets for you!",
+      "start_ms": 7656.0,
+      "end_ms": 13152.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天又有好多好玩的故事噢！",
+      "start_ms": 13632.0,
+      "end_ms": 17712.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like we have lots of fun stories today!",
+      "start_ms": 18096.0,
+      "end_ms": 22272.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，首先我們要來聊聊可怕又帥氣的蠍子，牠們身上竟然藏著偵測生病的超強祕密。",
+      "start_ms": 22752.0,
+      "end_ms": 30648.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, let's talk about scorpions. They have a secret to help us check for sickness.",
+      "start_ms": 31032.0,
+      "end_ms": 36840.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "科學家發現，蠍子身體上有超級敏感的小毛髮，能在黑暗中感覺到微小的風吹草動。",
+      "start_ms": 37512.0,
+      "end_ms": 44520.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists found that scorpions have very sensitive hairs to feel tiny movements in the dark.",
+      "start_ms": 44904.0,
+      "end_ms": 51504.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....難道牠們是在黑暗中玩躲貓貓嗎？",
+      "start_ms": 51984.0,
+      "end_ms": 57024.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... are they playing hide and seek in the dark?",
+      "start_ms": 57408.0,
+      "end_ms": 60936.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，不是啦，這些毛髮可以幫牠們找獵物，現在工程師還把它拿來做成檢查呼吸的感應器。",
+      "start_ms": 61416.0,
+      "end_ms": 68832.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "No, these hairs help them find food, and engineers use them to make breathing sensors.",
+      "start_ms": 69216.0,
+      "end_ms": 75840.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "只要對著機器吸一口氣，它就能幫忙檢查身體有沒有健康問題，就像隨身帶著一個小小健康超能力。",
+      "start_ms": 76512.0,
+      "end_ms": 84432.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "You just breathe into it, and it can check if your body is healthy.",
+      "start_ms": 84816.0,
+      "end_ms": 88800.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我也希望有一根這種毛髮幫我檢查功課寫完沒喽！",
+      "start_ms": 89280.0,
+      "end_ms": 95184.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... I want a hair like that to check if my homework is done!",
+      "start_ms": 95568.0,
+      "end_ms": 99888.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔，功課還是要自己乖乖寫完才行！接下來我們來看第二個超有趣的動物新聞。",
+      "start_ms": 100368.0,
+      "end_ms": 107784.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, nice try! You still need to finish your homework by yourself.",
+      "start_ms": 108168.0,
+      "end_ms": 112680.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最近有一篇世界趣聞報導，竟然有貓咪學會開車、翻滾還願，還掉進了美食陷阱裡。",
+      "start_ms": 113352.0,
+      "end_ms": 120552.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "There is a fun news story about cats driving cars and falling into food traps.",
+      "start_ms": 120936.0,
+      "end_ms": 126528.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "天啊！貓咪會開車？那牠們上路前要不要先考駕照啊？",
+      "start_ms": 127008.0,
+      "end_ms": 132936.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Oh no! Cats can drive? Do they need a driver license first?",
+      "start_ms": 133320.0,
+      "end_ms": 138624.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，這當然只是好玩的比喻啦，不過這告訴我們動物比想像中還要聰明又搞笑。",
+      "start_ms": 139104.0,
+      "end_ms": 146304.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Well, it is just for fun, but it shows animals are much smarter than we think.",
+      "start_ms": 146688.0,
+      "end_ms": 151872.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "世界各地總是有好多讓人笑出來的神奇故事，每天看一點就能知道外面的世界有多奇妙。",
+      "start_ms": 152544.0,
+      "end_ms": 159408.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "There are always funny stories around the world, making our life very interesting.",
+      "start_ms": 159792.0,
+      "end_ms": 164928.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？如果我家的小狗也會開車，我是不是就不用走路去上學了噢？",
+      "start_ms": 165408.0,
+      "end_ms": 171816.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? If my dog can drive, do I not need to walk to school?",
+      "start_ms": 172200.0,
+      "end_ms": 176376.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…狗狗可能只想開去公園追球吧！最後，我們來複習一下國小自然課本學過的發酵魔法。",
+      "start_ms": 176856.0,
+      "end_ms": 184296.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe... dogs probably just want to drive to the park to catch balls!",
+      "start_ms": 184680.0,
+      "end_ms": 188568.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家喜歡吃香噴噴的麵包嗎？其實麵包能變得蓬鬆軟綿，全都要感謝神奇的小微生物酵母菌。",
+      "start_ms": 189240.0,
+      "end_ms": 197160.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Do you like eating bread? Yeast is a tiny helper that makes bread soft.",
+      "start_ms": 197544.0,
+      "end_ms": 202896.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!原來麵包裡的小洞洞是酵母菌吹出來的汽水泡泡嗎？",
+      "start_ms": 203376.0,
+      "end_ms": 209208.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Are the small holes in bread made by yeast blowing bubbles?",
+      "start_ms": 209592.0,
+      "end_ms": 214488.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，酵母菌吃掉糖分之後會吐出二氧化碳，這就是讓麵包膨起來的小祕密。",
+      "start_ms": 214968.0,
+      "end_ms": 222576.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes! Yeast eats sugar and makes gas, which makes the bread rise high.",
+      "start_ms": 222960.0,
+      "end_ms": 228696.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "除了麵包之外，像乳酸菌把牛奶變成優格，還有好吃的臭豆腐，統統都是靠微生物來幫忙的。",
+      "start_ms": 229368.0,
+      "end_ms": 237312.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Besides bread, bacteria make yogurt and yummy stinky tofu for us too.",
+      "start_ms": 237696.0,
+      "end_ms": 243216.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來微生物就像是廚房裡看不見的小小魔法師噢！",
+      "start_ms": 243696.0,
+      "end_ms": 249624.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... microbes sound like magic helpers hiding in the kitchen!",
+      "start_ms": 250008.0,
+      "end_ms": 255288.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，說得對極了，科學其實就藏在我們的生活和食物裡面，只要多觀察就能發現很多寶藏。",
+      "start_ms": 255768.0,
+      "end_ms": 263520.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right! Science is all around us if you look closely.",
+      "start_ms": 263904.0,
+      "end_ms": 269400.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀就到這裡，喜歡的話記得跟爸爸媽媽一起分享給好朋友聽喔。",
+      "start_ms": 270072.0,
+      "end_ms": 275424.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is all for today. If you like the show, please share it with friends!",
+      "start_ms": 275808.0,
+      "end_ms": 280608.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "大家下次見喽，拜拜！",
+      "start_ms": 281088.0,
+      "end_ms": 283584.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "See you next time, bye bye!",
+      "start_ms": 283968.0,
+      "end_ms": 285984.0
+    }
+  ]
 }

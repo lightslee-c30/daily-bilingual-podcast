@@ -16,6 +16,8 @@ import edge_tts
 import numpy as np
 import requests
 
+from src.transcript_generator import measure_mp3_duration_ms
+
 logger = logging.getLogger(__name__)
 
 # Edge-TTS & Azure Official REST API & Gemini-converted MP3: MPEG-2 Layer III, 24000 Hz, 48 kbps, Mono (144 bytes / 24ms frame)
@@ -933,9 +935,13 @@ async def generate_episode_audio_async(
 
     output_mp3_path.parent.mkdir(parents=True, exist_ok=True)
     combined_mp3 = bytearray()
+    cues: List[Dict[str, Any]] = []
+    cursor_ms: float = 0.0
 
     # 開頭先留 300ms 緩衝靜音
-    combined_mp3.extend(make_silence_mp3_bytes(300, engine="edge"))
+    intro_silence = make_silence_mp3_bytes(300, engine="edge")
+    combined_mp3.extend(intro_silence)
+    cursor_ms += measure_mp3_duration_ms(intro_silence)
 
     used_engine = "edge"
     total = len(segments)
@@ -961,10 +967,24 @@ async def generate_episode_audio_async(
                     preferred_engine=preferred_engine,
                     override_preset=override_preset,
                 )
-            combined_mp3.extend(zh_bytes)
-            combined_mp3.extend(
-                make_silence_mp3_bytes(pause_between_ms, engine=used_engine)
+            zh_dur_ms = measure_mp3_duration_ms(zh_bytes)
+            cues.append(
+                {
+                    "segment_index": idx_zero,
+                    "lang": "zh",
+                    "speaker": spk_id,
+                    "speaker_name": spk_name,
+                    "text": zh_text,
+                    "start_ms": round(cursor_ms, 1),
+                    "end_ms": round(cursor_ms + zh_dur_ms, 1),
+                }
             )
+            combined_mp3.extend(zh_bytes)
+            cursor_ms += zh_dur_ms
+
+            between_sil = make_silence_mp3_bytes(pause_between_ms, engine=used_engine)
+            combined_mp3.extend(between_sil)
+            cursor_ms += measure_mp3_duration_ms(between_sil)
 
         if en_text:
             en_bytes, used_engine = await synthesize_with_fallback_chain(
@@ -974,7 +994,20 @@ async def generate_episode_audio_async(
                 preferred_engine=preferred_engine,
                 override_preset=None if unify_en else override_preset,
             )
+            en_dur_ms = measure_mp3_duration_ms(en_bytes)
+            cues.append(
+                {
+                    "segment_index": idx_zero,
+                    "lang": "en",
+                    "speaker": spk_id,
+                    "speaker_name": spk_name,
+                    "text": en_text,
+                    "start_ms": round(cursor_ms, 1),
+                    "end_ms": round(cursor_ms + en_dur_ms, 1),
+                }
+            )
             combined_mp3.extend(en_bytes)
+            cursor_ms += en_dur_ms
 
             next_spk = (
                 str(segments[idx].get("speaker") or "A").strip()
@@ -984,9 +1017,9 @@ async def generate_episode_audio_async(
             gap_ms = (
                 pause_speaker_change_ms if next_spk != spk_id else pause_after_ms
             )
-            combined_mp3.extend(
-                make_silence_mp3_bytes(gap_ms, engine=used_engine)
-            )
+            after_sil = make_silence_mp3_bytes(gap_ms, engine=used_engine)
+            combined_mp3.extend(after_sil)
+            cursor_ms += measure_mp3_duration_ms(after_sil)
 
     try:
         output_mp3_path.write_bytes(bytes(combined_mp3))
@@ -1001,16 +1034,21 @@ async def generate_episode_audio_async(
 
     file_size = actual_path.stat().st_size
     bytes_per_sec = 6000 if used_engine in ("edge", "azure", "gemini") else 8000
-    estimated_duration_sec = max(1, round(file_size / bytes_per_sec))
+    estimated_duration_sec = (
+        max(1, round(cursor_ms / 1000.0))
+        if cursor_ms > 0
+        else max(1, round(file_size / bytes_per_sec))
+    )
 
     logger.info(
         f"音檔合成完成: {actual_path} "
-        f"(大小: {file_size / 1024:.1f} KB, 長度約: {estimated_duration_sec // 60}分{estimated_duration_sec % 60:02d}秒)"
+        f"(大小: {file_size / 1024:.1f} KB, 長度約: {estimated_duration_sec // 60}分{estimated_duration_sec % 60:02d}秒, 精準字幕條數: {len(cues)})"
     )
 
     return {
         "file_size": file_size,
         "duration_seconds": estimated_duration_sec,
+        "cues": cues,
     }
 
 

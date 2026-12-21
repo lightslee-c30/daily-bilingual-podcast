@@ -157,8 +157,407 @@
   ],
   "mp3_filename": "2026-12-10.mp3",
   "file_size": 1875560,
-  "duration_seconds": 313,
+  "duration_seconds": 312,
   "pub_date_rfc2822": "Thu, 10 Dec 2026 11:11:21 +0000",
   "cover_filename": "2026-12-10.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of a cute bright emerald green baby snake with big joyful eyes curling into a playful round wheel rolling down a sunny meadow with comic motion swirls"
+  "cover_prompt": "2D cartoon storybook illustration of a cute bright emerald green baby snake with big joyful eyes curling into a playful round wheel rolling down a sunny meadow with comic motion swirls",
+  "transcript_vtt": "2026-12-10.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的有趣話題要帶大家一起探索！",
+      "start_ms": 288.0,
+      "end_ms": 8232.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Welcome back to our show with Mia. Today we have three super cool topics!",
+      "start_ms": 8616.0,
+      "end_ms": 16104.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天的故事一定超好玩噢！",
+      "start_ms": 16584.0,
+      "end_ms": 23472.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like today's stories will be super fun!",
+      "start_ms": 23856.0,
+      "end_ms": 28128.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，我們馬上來看看第一個超神奇的動物冷知識，你知道有些小蛇遇到危險時，竟然會像體操選手一樣用翻滾的嗎？",
+      "start_ms": 28608.0,
+      "end_ms": 38760.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, let us look at a cool animal fact. Some tiny snakes cartwheel away from danger!",
+      "start_ms": 39144.0,
+      "end_ms": 46128.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "科學家在東南亞發現了一種可愛的小蛇，當牠們遇到敵人或是覺得害怕時，不會只顧著往前爬。",
+      "start_ms": 46800.0,
+      "end_ms": 54624.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists found small snakes in Asia. When they feel scared, they do not just crawl away.",
+      "start_ms": 55008.0,
+      "end_ms": 61896.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "牠們會把身體捲成一個圓圈，然後像車輪一樣瘋狂側翻，用超快的速度滾走，讓天敵看了都傻眼。",
+      "start_ms": 62568.0,
+      "end_ms": 71280.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "They roll their bodies into a circle and cartwheel fast to escape.",
+      "start_ms": 71664.0,
+      "end_ms": 76248.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我也想要在體育課考試的時候用翻滾的過關噢！",
+      "start_ms": 76728.0,
+      "end_ms": 84864.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I want to cartwheel past my PE test too!",
+      "start_ms": 85248.0,
+      "end_ms": 89280.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔，老師可能會叫你先練習健康操才對。",
+      "start_ms": 89760.0,
+      "end_ms": 94776.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, think again! The teacher would ask you to practice regular exercises first.",
+      "start_ms": 95160.0,
+      "end_ms": 101328.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這隻會翻滾的小蛇告訴我們，大自然的生存絕招真的千奇百怪，英文我們可以說：Small snakes cartwheel to escape danger.",
+      "start_ms": 102000.0,
+      "end_ms": 112176.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Small snakes cartwheel to escape danger.",
+      "start_ms": 112560.0,
+      "end_ms": 115800.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來我們把鏡頭轉到好吃的水果上面，大家知道台灣的紅肉紅龍果最近紅到哪裡去了嗎？",
+      "start_ms": 116472.0,
+      "end_ms": 124200.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us talk about fruit. Where did Taiwan's sweet dragon fruit go recently?",
+      "start_ms": 124584.0,
+      "end_ms": 130296.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "告訴你們，日本的小學生現在在學校的營養午餐裡，竟然也能吃到來自台灣超甜又多汁的紅肉紅龍果了噢！",
+      "start_ms": 130968.0,
+      "end_ms": 140256.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Japanese students can now eat sweet red dragon fruit from Taiwan at school.",
+      "start_ms": 140640.0,
+      "end_ms": 145896.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "因為台灣的紅龍果不僅外表紅通通超漂亮，切開來還有滿滿像芝麻一樣的小黑籽，吃起來又軟又甜超好吃。",
+      "start_ms": 146568.0,
+      "end_ms": 156648.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "They look very red and bright. They are soft and taste very sweet.",
+      "start_ms": 157032.0,
+      "end_ms": 162456.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那日本小朋友吃完嘴巴是不是也會變成紅色的吸血鬼呀？",
+      "start_ms": 162936.0,
+      "end_ms": 171744.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... will the kids' mouths turn red like vampires?",
+      "start_ms": 172128.0,
+      "end_ms": 176280.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…很有可能喔，吃完記得要照鏡子擦嘴巴才不會被嚇到。",
+      "start_ms": 176760.0,
+      "end_ms": 181920.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, probably! You should look in the mirror after eating one.",
+      "start_ms": 182304.0,
+      "end_ms": 186288.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這告訴我們台灣的水果實力真的超強，英文我們就這樣說：Taiwan's dragon fruit is loved by students.",
+      "start_ms": 186960.0,
+      "end_ms": 196848.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Taiwan's dragon fruit is loved by students.",
+      "start_ms": 197232.0,
+      "end_ms": 200952.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後一個主題是我們國小六年級數學課一定會遇到的好朋友，也就是永遠背不完的圓周率三點一四！",
+      "start_ms": 201624.0,
+      "end_ms": 212160.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Our last topic is Pi, which we learn in math class at school.",
+      "start_ms": 212544.0,
+      "end_ms": 216984.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家在算圓形面積或圓周長時，老師一定叫你們背三點一四一五九，但其實它是一個永遠算不完的數字喔！",
+      "start_ms": 217656.0,
+      "end_ms": 227424.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Teachers tell us Pi is three point one four, but it never ends!",
+      "start_ms": 227808.0,
+      "end_ms": 233232.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "不管超級電腦幫我們算到後面幾兆位數，這個數字後面的小數點永遠都不會重複，是不是很像數學老師出的惡夢考卷？",
+      "start_ms": 233904.0,
+      "end_ms": 244344.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Supercomputers can calculate many digits, but the numbers never repeat.",
+      "start_ms": 244728.0,
+      "end_ms": 250560.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！所以我只要一直寫考卷，就能寫出永遠寫不完的數字喽？",
+      "start_ms": 251040.0,
+      "end_ms": 259920.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? So I can write endless numbers if I just keep doing math tests?",
+      "start_ms": 260304.0,
+      "end_ms": 265872.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，但你可能寫到肚子餓了還沒寫完第一萬個數字。",
+      "start_ms": 266352.0,
+      "end_ms": 271632.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, right, but you might get hungry before finishing.",
+      "start_ms": 272016.0,
+      "end_ms": 275832.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "數學的世界就是這麼神奇又有趣，今天的英文金句我們一起唸：Pi is a fun and endless math number.",
+      "start_ms": 276504.0,
+      "end_ms": 286320.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Pi is a fun and endless math number.",
+      "start_ms": 286704.0,
+      "end_ms": 290088.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的故事是不是都超好玩呢？希望你們會喜歡今天的雙語知識秀，我們下次見喽！",
+      "start_ms": 290760.0,
+      "end_ms": 297576.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Did you enjoy today's stories? We hope you liked our show. See you next time!",
+      "start_ms": 297960.0,
+      "end_ms": 303480.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "拜拜喽！記得明天也要準時收聽噢！",
+      "start_ms": 303960.0,
+      "end_ms": 307944.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye! Remember to listen again tomorrow!",
+      "start_ms": 308328.0,
+      "end_ms": 311760.0
+    }
+  ]
 }

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -28,7 +29,7 @@
     <itunes:category text="Kids &amp; Family">
       <itunes:category text="Education for Kids"/>
     </itunes:category>
-    <lastBuildDate>Sun, 20 Dec 2026 01:46:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:03:31 +0000</lastBuildDate>
     <item>
       <title>今日雙語知識秀：奇蹟奧利諾科巨鱷重返河川、海豚左右腦輪流睡覺，以及微波爐加熱便當的秘密！</title>
       <itunes:title>今日雙語知識秀：奇蹟奧利諾科巨鱷重返河川、海豚左右腦輪流睡覺，以及微波爐加熱便當的秘密！</itunes:title>
@@ -67,6 +68,7 @@
 <p><strong>24. [李子 (Lee)] </strong>今天的雙語知識秀是不是超級好玩呢？我們下次見喽，拜拜！<br/><em>Did you enjoy our show today? See you next time, bye bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-20.mp3" length="1826400" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-20.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-20.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 01:46:31 +0000</pubDate>
       <itunes:duration>05:04</itunes:duration>
@@ -111,6 +113,7 @@
 <p><strong>24. [小蜜 (Mia)] </strong>大家拜拜喽！<br/><em>Goodbye everyone!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-19.mp3" length="1921584" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-19.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-19.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 01:58:27 +0000</pubDate>
       <itunes:duration>05:20</itunes:duration>
@@ -155,6 +158,7 @@
 <p><strong>24. [小蜜 (Mia)] </strong>拜拜喽！<br/><em>Goodbye everyone!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-18.mp3" length="1825824" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-18.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-18.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 02:02:07 +0000</pubDate>
       <itunes:duration>05:04</itunes:duration>
@@ -196,6 +200,7 @@
 <p><strong>21. [小蜜 (Mia)] </strong>對呀！記得明天也要準時收聽我們的雙語知識秀噢，拜拜！<br/><em>Yes! Remember to listen to our show tomorrow too, bye bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-17.mp3" length="1744620" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-17.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-17.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 03:07:27 +0000</pubDate>
       <itunes:duration>04:51</itunes:duration>
@@ -240,9 +245,10 @@
 <p><strong>24. [小蜜 (Mia)] </strong>拜拜喽！<br/><em>Bye-bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-16.mp3" length="1845696" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-16.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-16.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 10:09:21 +0000</pubDate>
-      <itunes:duration>05:08</itunes:duration>
+      <itunes:duration>05:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -281,6 +287,7 @@
 <p><strong>21. [小蜜 (Mia)] </strong>大家掰掰喽！<br/><em>Goodbye everyone!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-15.mp3" length="1700124" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-15.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-15.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 16:34:06 +0000</pubDate>
       <itunes:duration>04:43</itunes:duration>
@@ -322,6 +329,7 @@
 <p><strong>21. [小蜜 (Mia)] </strong>大家掰掰喽！<br/><em>Goodbye everyone!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-14.mp3" length="1613868" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-14.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-14.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 10:35:42 +0000</pubDate>
       <itunes:duration>04:29</itunes:duration>
@@ -367,6 +375,7 @@
 <p><strong>25. [李子 (Lee)] </strong>哈哈，玩沙沒問題，記得保持好奇心。今天的雙語知識秀就到這裡，我們下次見喽！<br/><em>Haha, playing with sand is fine. Keep your curiosity, and see you next time!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-13.mp3" length="2000252" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-13.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-13.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 09:57:47 +0000</pubDate>
       <itunes:duration>05:33</itunes:duration>
@@ -410,9 +419,10 @@
 <p><strong>23. [李子 (Lee)] </strong>太棒了！只要用心觀察，生活處處都是好玩的科學噢，我們下次見喽！<br/><em>Keep exploring and see you next time!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-12.mp3" length="1617844" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-12.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-12.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 12:15:44 +0000</pubDate>
-      <itunes:duration>04:30</itunes:duration>
+      <itunes:duration>04:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -452,9 +462,10 @@
 <p><strong>22. [小蜜 (Mia)] </strong>拜拜喽！明天記得繼續收聽我們的雙語知識秀噢！<br/><em>Goodbye! Remember to listen to our show tomorrow!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-11.mp3" length="1665320" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-11.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-11.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:26 +0000</pubDate>
-      <itunes:duration>04:38</itunes:duration>
+      <itunes:duration>04:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -494,9 +505,10 @@
 <p><strong>22. [小蜜 (Mia)] </strong>拜拜喽！記得明天也要準時收聽噢！<br/><em>Goodbye! Remember to listen again tomorrow!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-10.mp3" length="1875560" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-10.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-10.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 11:11:21 +0000</pubDate>
-      <itunes:duration>05:13</itunes:duration>
+      <itunes:duration>05:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -536,6 +548,7 @@
 <p><strong>22. [李子 (Lee)] </strong>太棒了，大家明天去學校記得跟好朋友分享這些酷知識，我們下次見喽，拜拜！<br/><em>Awesome! Share these cool facts with friends at school tomorrow. See you next time, bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-09.mp3" length="1862888" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-09.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-09.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 07:34:54 +0000</pubDate>
       <itunes:duration>05:10</itunes:duration>
@@ -577,6 +590,7 @@
 <p><strong>21. [小蜜 (Mia)] </strong>我們下次見喽，拜拜！<br/><em>See you next time. Bye bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-08.mp3" length="1729932" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-08.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-08.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 08:06:41 +0000</pubDate>
       <itunes:duration>04:48</itunes:duration>
@@ -620,6 +634,7 @@
 <p><strong>23. [小蜜 (Mia)] </strong>大家下次見喽，拜拜！<br/><em>See you next time, bye bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-07.mp3" length="1720948" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-07.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-07.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 04:08:58 +0000</pubDate>
       <itunes:duration>04:47</itunes:duration>
@@ -664,9 +679,10 @@
 <p><strong>24. [李子 (Lee)] </strong>今天的雙語知識秀就到這裡，大家明天去學校記得把這些酷知識分享給好朋友聽哦，我們下次見！<br/><em>That is all for today! Share these cool facts with your friends tomorrow, and see you next time!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-05.mp3" length="1881552" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-05.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-05.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 04:12:38 +0000</pubDate>
-      <itunes:duration>05:14</itunes:duration>
+      <itunes:duration>05:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -708,6 +724,7 @@
 <p><strong>24. [小蜜 (Mia)] </strong>拜拜喽！<br/><em>Bye bye!</em></p>]]></content:encoded>
       <enclosure url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-04.mp3" length="1829280" type="audio/mpeg"/>
       <itunes:image href="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-04.jpg"/>
+      <podcast:transcript url="https://daily-bilingual-podcast.pages.dev/episodes/2026-12-04.vtt" type="text/vtt" language="zh-TW" rel="captions"/>
       <guid isPermaLink="false">daily-bilingual-podcast-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 11:31:21 +0000</pubDate>
       <itunes:duration>05:05</itunes:duration>

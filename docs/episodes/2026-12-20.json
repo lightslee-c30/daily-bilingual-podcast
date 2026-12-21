@@ -172,5 +172,440 @@
   "mp3_filename": "2026-12-20.mp3",
   "file_size": 1826400,
   "duration_seconds": 304,
-  "pub_date_rfc2822": "Sun, 20 Dec 2026 01:46:31 +0000"
+  "pub_date_rfc2822": "Sun, 20 Dec 2026 01:46:31 +0000",
+  "transcript_vtt": "2026-12-20.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的秘密要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 7824.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Today Mia and I have three super cool secrets for you!",
+      "start_ms": 8208.0,
+      "end_ms": 14040.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天又有好多好玩的故事噢！",
+      "start_ms": 14520.0,
+      "end_ms": 18744.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like we have lots of fun stories today!",
+      "start_ms": 19128.0,
+      "end_ms": 23352.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一個主題我們要去南美洲的大河，看看重返大自然的超級巨鱷！",
+      "start_ms": 23832.0,
+      "end_ms": 29856.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, let us go to a big river in South America to see giant crocodiles!",
+      "start_ms": 30240.0,
+      "end_ms": 36072.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哥倫比亞最近成功野放了十九隻巨大的奧利諾科鱷魚，每隻都超過五百磅重噢！",
+      "start_ms": 36744.0,
+      "end_ms": 43944.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Colombia recently released nineteen giant Orinoco crocodiles back into the wild.",
+      "start_ms": 44328.0,
+      "end_ms": 50520.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!超過五百磅重！那牠們一轉身不就把小船撞翻了嗎？",
+      "start_ms": 51000.0,
+      "end_ms": 58032.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Over five hundred pounds! Would they flip a small boat?",
+      "start_ms": 58416.0,
+      "end_ms": 63792.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，牠們是世界上最大又最稀有的爬行動物之一，這次回家被大家叫作奧利諾科奇蹟！",
+      "start_ms": 64272.0,
+      "end_ms": 73464.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "They are one of the biggest and rarest reptiles in the world today.",
+      "start_ms": 73848.0,
+      "end_ms": 78096.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那當地的魚蝦看到這群巨無霸霸主，一定嚇得趕快搬家吧？",
+      "start_ms": 78576.0,
+      "end_ms": 85872.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... the fish must be very scared of these big new neighbors!",
+      "start_ms": 86256.0,
+      "end_ms": 91080.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，保護動物本來就很不容易，希望牠們能在河裡快樂長大！我們一起來唸簡單的英文金句：巨鱷回到河裡了！",
+      "start_ms": 91560.0,
+      "end_ms": 101448.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "We hope they grow up happy and safe in the big river!",
+      "start_ms": 101832.0,
+      "end_ms": 105840.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "巨鱷回到河裡了！",
+      "start_ms": 106512.0,
+      "end_ms": 108648.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The giant crocodiles are back in the river!",
+      "start_ms": 109032.0,
+      "end_ms": 111888.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個主題是海洋裡的睡眠大師，大家知道海豚怎麼睡覺嗎？",
+      "start_ms": 112560.0,
+      "end_ms": 118824.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us talk about smart dolphins and how they sleep.",
+      "start_ms": 119208.0,
+      "end_ms": 123144.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "海豚在海裡如果完全睡著會淹死，所以牠們演化出單半球睡眠的超強本領！",
+      "start_ms": 123816.0,
+      "end_ms": 130848.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Dolphins cannot sleep deeply in the water, so they use single hemisphere sleep.",
+      "start_ms": 131232.0,
+      "end_ms": 136704.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！單半球睡眠是什麼意思？難道牠們可以一邊上課一邊打瞌睡喽？",
+      "start_ms": 137184.0,
+      "end_ms": 146496.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? What does that mean? Can they sleep with only half a brain?",
+      "start_ms": 146880.0,
+      "end_ms": 151944.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…差不多就是這樣！海豚睡覺時左腦關機、右腦保持清醒，還會睜開一隻眼睛看有沒有鯊魚！",
+      "start_ms": 152424.0,
+      "end_ms": 160872.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes! When the left brain sleeps, the right brain stays awake to watch for sharks.",
+      "start_ms": 161256.0,
+      "end_ms": 167424.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...牠聽起來比我還會分心上課噢！",
+      "start_ms": 167904.0,
+      "end_ms": 172512.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... it sounds even better at multitasking than me!",
+      "start_ms": 172896.0,
+      "end_ms": 177264.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，過幾小時牠們就會換另外一邊腦袋休息，真的超聰明的！我們用英文唸：海豚睜著一隻眼睛睡覺！",
+      "start_ms": 177744.0,
+      "end_ms": 186864.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "They switch sides later. Let us say: Dolphins sleep with one eye open!",
+      "start_ms": 187248.0,
+      "end_ms": 193032.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "海豚睜著一隻眼睛睡覺！",
+      "start_ms": 193704.0,
+      "end_ms": 196800.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Dolphins sleep with one eye open!",
+      "start_ms": 197184.0,
+      "end_ms": 199800.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題是我們每天都會用到的微波爐，為什麼便當熱到發燙，陶瓷碗卻還是冷的？",
+      "start_ms": 200472.0,
+      "end_ms": 209112.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Finally, why does a microwave heat your food, but the ceramic bowl stays cool?",
+      "start_ms": 209496.0,
+      "end_ms": 215472.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "微波爐會發射特殊的電磁波，讓食物裡的水分子每秒震動好幾億次互相摩擦生熱！",
+      "start_ms": 216144.0,
+      "end_ms": 224304.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Microwaves send out special waves that make water molecules in food vibrate fast.",
+      "start_ms": 224688.0,
+      "end_ms": 230448.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!水分子每秒震動好幾億次？那不就跟我在學校跑操場一樣累嗎？",
+      "start_ms": 230928.0,
+      "end_ms": 238656.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! That sounds even more tired than running around the school playground!",
+      "start_ms": 239040.0,
+      "end_ms": 244392.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，對啊！所以含水量高的飯菜馬上就變燙了，而乾燥的陶瓷碗沒有水分子就不會發熱喽！",
+      "start_ms": 244872.0,
+      "end_ms": 252696.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Wet food gets hot fast, but dry bowls do not have water to heat up.",
+      "start_ms": 253080.0,
+      "end_ms": 258360.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那千萬不能把金屬湯匙放進去，不然就會像放煙火一樣砰砰叫喽？",
+      "start_ms": 258840.0,
+      "end_ms": 265152.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... so we must never put metal spoons inside, right?",
+      "start_ms": 265536.0,
+      "end_ms": 269496.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，答對了！金屬會反射電磁波產生火花，非常危險喔！我們一起來唸簡單的英文：微波爐加熱水分子！",
+      "start_ms": 269976.0,
+      "end_ms": 279960.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Right! Metal makes sparks. Let us say: Microwaves heat up water molecules!",
+      "start_ms": 280344.0,
+      "end_ms": 286968.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "微波爐加熱水分子！",
+      "start_ms": 287640.0,
+      "end_ms": 290520.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Microwaves heat up water molecules!",
+      "start_ms": 290904.0,
+      "end_ms": 293808.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀是不是超級好玩呢？我們下次見喽，拜拜！",
+      "start_ms": 294480.0,
+      "end_ms": 299064.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Did you enjoy our show today? See you next time, bye bye!",
+      "start_ms": 299448.0,
+      "end_ms": 303552.0
+    }
+  ]
 }

@@ -172,5 +172,440 @@
   "mp3_filename": "2026-12-18.mp3",
   "file_size": 1825824,
   "duration_seconds": 304,
-  "pub_date_rfc2822": "Fri, 18 Dec 2026 02:02:07 +0000"
+  "pub_date_rfc2822": "Fri, 18 Dec 2026 02:02:07 +0000",
+  "transcript_vtt": "2026-12-18.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超級好玩的故事要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 8880.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Welcome back to our bilingual knowledge show with Mia!",
+      "start_ms": 9264.0,
+      "end_ms": 14832.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....今天又有哪些神奇的大自然秘密呢？",
+      "start_ms": 15312.0,
+      "end_ms": 19752.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! What amazing secrets of nature do we have today?",
+      "start_ms": 20136.0,
+      "end_ms": 25176.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一個故事我們要去南美洲的大溼地，看看一千隻美洲豹最近有了超大新家！",
+      "start_ms": 25656.0,
+      "end_ms": 33336.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, we go to South America to see a huge new home for jaguars!",
+      "start_ms": 33720.0,
+      "end_ms": 39888.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "科學家在巴西建立了一個超大的野生動物保護區，把分散各處的森林連結起來。",
+      "start_ms": 40560.0,
+      "end_ms": 48168.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists built a big wildlife reserve to connect forest areas.",
+      "start_ms": 48552.0,
+      "end_ms": 53808.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這樣一來，大約有一千隻美洲豹就可以開心在森林裡散步、找朋友，不用被馬路擋住喽！",
+      "start_ms": 54480.0,
+      "end_ms": 63504.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Now about one thousand jaguars can walk and play freely.",
+      "start_ms": 63888.0,
+      "end_ms": 68520.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我也想要有一條超大走廊可以不用上學直接去公園玩。",
+      "start_ms": 69000.0,
+      "end_ms": 75000.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I want a big hallway to go play in the park.",
+      "start_ms": 75384.0,
+      "end_ms": 79200.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔，動物們是為了找食物和建立新家庭才需要大走廊的啦。",
+      "start_ms": 79680.0,
+      "end_ms": 87432.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Animals need it to find food and build new families.",
+      "start_ms": 87816.0,
+      "end_ms": 91752.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "讓我們用簡單英文說這個酷消息：大貓咪現在有很大的新家可以散步！",
+      "start_ms": 92424.0,
+      "end_ms": 99192.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Big cats now have a very big new home to walk.",
+      "start_ms": 99576.0,
+      "end_ms": 103800.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個主題，我們要來聊聊台灣最長的河流，也就是全長一百八十六點六公里的濁水溪！",
+      "start_ms": 104472.0,
+      "end_ms": 114528.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us talk about the longest river in Taiwan.",
+      "start_ms": 114912.0,
+      "end_ms": 118608.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "很多小朋友去溪邊看，都會發現濁水溪的水總是灰灰濁濁的，好像有一層黑泥沙。",
+      "start_ms": 119280.0,
+      "end_ms": 127200.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The water in this river always looks gray and muddy.",
+      "start_ms": 127584.0,
+      "end_ms": 131592.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "其實這不是水很髒噢，是因為河流流經容易碎裂的岩石，夾帶了滿滿的天然礦物質黑泥沙！",
+      "start_ms": 132264.0,
+      "end_ms": 142656.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This is not dirty. It has many natural minerals inside.",
+      "start_ms": 143040.0,
+      "end_ms": 147504.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這些肥沃的泥沙沖積出來，才養出了超好吃的西螺米和香甜的水果呢！",
+      "start_ms": 148176.0,
+      "end_ms": 155136.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "These rich soils help us grow delicious rice and fruit.",
+      "start_ms": 155520.0,
+      "end_ms": 159624.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....難怪每次吃便當的白米飯都這麼香，原來有神祕黑泥沙的功勞噢！",
+      "start_ms": 160104.0,
+      "end_ms": 168024.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh, no wonder the rice in my lunch box tastes so good.",
+      "start_ms": 168408.0,
+      "end_ms": 172224.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯，泥沙裡有豐富的營養，對農作物超級有幫助的。",
+      "start_ms": 172704.0,
+      "end_ms": 179760.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The mud has great nutrients for growing delicious crops.",
+      "start_ms": 180144.0,
+      "end_ms": 184368.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "讓我們用簡單英文說這個地理小秘密：河裡的泥沙讓土地變得非常肥沃！",
+      "start_ms": 185040.0,
+      "end_ms": 192840.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The river mud makes the land very rich and good.",
+      "start_ms": 193224.0,
+      "end_ms": 197280.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，我們來聊聊大家上體育課最怕的噩夢，就是運動完隔天的「鐵腿」！",
+      "start_ms": 197952.0,
+      "end_ms": 206064.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Finally, let us talk about muscle soreness after sports.",
+      "start_ms": 206448.0,
+      "end_ms": 210504.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "很多人小時候都聽過大人說，鐵腿是因為運動流汗累積了太多「乳酸」，這是真的嗎？",
+      "start_ms": 211176.0,
+      "end_ms": 219936.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Many people think sore legs come from lactic acid.",
+      "start_ms": 220320.0,
+      "end_ms": 224376.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最新的運動科學告訴我們：其實乳酸在一小時內就會被代謝掉，根本不是乳酸害你的！",
+      "start_ms": 225048.0,
+      "end_ms": 233400.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Science tells us lactic acid goes away very fast.",
+      "start_ms": 233784.0,
+      "end_ms": 238320.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "隔天讓你走路軟腳的真正原因，是肌肉纖維在運動時有一點點微小撕裂，正在努力修復長大呢！",
+      "start_ms": 238992.0,
+      "end_ms": 248808.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Your muscles are just fixing themselves to become stronger.",
+      "start_ms": 249192.0,
+      "end_ms": 253152.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！原來我的腳不是累壞了，是在偷偷升級變成超級賽亞人喽？",
+      "start_ms": 253632.0,
+      "end_ms": 259872.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? So my legs are just upgrading to be stronger?",
+      "start_ms": 260256.0,
+      "end_ms": 264264.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…可以這麼說啦，所以運動完要記得好好休息吃蛋白質，肌肉才會長得更壯喔！",
+      "start_ms": 264744.0,
+      "end_ms": 273240.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes, so rest and healthy food help your body grow strong.",
+      "start_ms": 273624.0,
+      "end_ms": 277872.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "讓我們用簡單英文說這個健康小知識：運動後肌肉休息就會變得更強壯！",
+      "start_ms": 278544.0,
+      "end_ms": 285696.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Muscles get stronger after you rest well from sports.",
+      "start_ms": 286080.0,
+      "end_ms": 290040.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀是不是超有趣呢？我們下次見喽！",
+      "start_ms": 290712.0,
+      "end_ms": 295968.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Was today's show fun? See you next time!",
+      "start_ms": 296352.0,
+      "end_ms": 299568.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "拜拜喽！",
+      "start_ms": 300048.0,
+      "end_ms": 301200.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye everyone!",
+      "start_ms": 301584.0,
+      "end_ms": 303456.0
+    }
+  ]
 }

@@ -157,8 +157,407 @@
   ],
   "mp3_filename": "2026-12-11.mp3",
   "file_size": 1665320,
-  "duration_seconds": 278,
+  "duration_seconds": 277,
   "pub_date_rfc2822": "Fri, 11 Dec 2026 12:00:26 +0000",
   "cover_filename": "2026-12-11.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of a cute colorful Jurassic cricket and glowing dragonfly conducting an orchestra with shimmering golden musical notes among giant prehistoric ferns"
+  "cover_prompt": "2D cartoon storybook illustration of a cute colorful Jurassic cricket and glowing dragonfly conducting an orchestra with shimmering golden musical notes among giant prehistoric ferns",
+  "transcript_vtt": "2026-12-11.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈喽大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的自然科學秘密要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 8928.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee. Welcome back to our bilingual knowledge show!",
+      "start_ms": 9312.0,
+      "end_ms": 14448.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽說今天要聊恐龍時代的音樂會，還有超級可愛的大象寶寶噢！",
+      "start_ms": 14928.0,
+      "end_ms": 21624.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I heard we are talking about dinosaur music and cute baby elephants today!",
+      "start_ms": 22008.0,
+      "end_ms": 27672.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，我們馬上來看看第一則來自億萬年前侏羅紀雨林的奇妙故事！",
+      "start_ms": 28152.0,
+      "end_ms": 34944.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right. Let us look at the first cool story from the Jurassic period!",
+      "start_ms": 35328.0,
+      "end_ms": 40584.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "科學家最近透過化石翅膀上面的特殊紋路，竟然成功還原了恐龍時代古老昆蟲的求愛歌聲！",
+      "start_ms": 41256.0,
+      "end_ms": 50136.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists used fossil wings to recreate old insect songs from the dinosaur age.",
+      "start_ms": 50520.0,
+      "end_ms": 56568.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！古代昆蟲在森林裡面唱歌，聽起來會不會像是在辦演唱會啊？",
+      "start_ms": 57048.0,
+      "end_ms": 62616.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Did ancient insects sing like they were having a big concert?",
+      "start_ms": 63000.0,
+      "end_ms": 67608.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，差不多就是這樣！牠們摩擦翅膀發出聲音，就像森林裡天然的交響樂團一樣神奇。",
+      "start_ms": 68088.0,
+      "end_ms": 75600.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "They rubbed their wings to make sound like a natural forest orchestra.",
+      "start_ms": 75984.0,
+      "end_ms": 80544.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...如果我去森林裡露營，一直聽到昆蟲唱歌我一定會覺得超吵的啦。",
+      "start_ms": 81024.0,
+      "end_ms": 87672.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, if I heard bugs singing all night while camping, it would be too loud!",
+      "start_ms": 88056.0,
+      "end_ms": 93672.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這可是大自然最古老的音樂呢！讓我們一起用簡單英文記住這個酷冷知識：遠古昆蟲會唱歌。",
+      "start_ms": 94152.0,
+      "end_ms": 103536.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ancient insects could sing in the old forest.",
+      "start_ms": 103920.0,
+      "end_ms": 107424.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接著我們來看看第二個故事，發生在泰國森林裡的暖心動物救援行動！",
+      "start_ms": 108096.0,
+      "end_ms": 114576.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us look at a heartwarming animal rescue story in Thailand.",
+      "start_ms": 114960.0,
+      "end_ms": 120120.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "有一隻調皮的小象不小心卡在一個剛剛好跟牠身體一樣大的岩石縫隙裡面動彈不得。",
+      "start_ms": 120792.0,
+      "end_ms": 127920.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A cute baby elephant got stuck in a narrow rock crack and could not move.",
+      "start_ms": 128304.0,
+      "end_ms": 133464.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那小象一定超級緊張，牠的媽媽一定在旁邊急得團團轉吧？",
+      "start_ms": 133944.0,
+      "end_ms": 140328.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... the baby elephant must be scared, and its mom must be worried.",
+      "start_ms": 140712.0,
+      "end_ms": 145800.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，被你猜對了！幸好森林管理員及時趕到，幫忙把小象救出來，最後順利回到象媽媽的懷抱。",
+      "start_ms": 146280.0,
+      "end_ms": 154296.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Park rangers arrived just in time to save the baby and reunite it with mom.",
+      "start_ms": 154680.0,
+      "end_ms": 160056.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "太棒啦！大象寶寶回家了，這絕對是今天最棒的好消息！",
+      "start_ms": 160536.0,
+      "end_ms": 165984.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "That is wonderful! The baby elephant is finally safe with its family.",
+      "start_ms": 166368.0,
+      "end_ms": 172008.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，動物們的親情真的很感人。讓我們用英文這樣說：管理員救了小象寶寶。",
+      "start_ms": 172488.0,
+      "end_ms": 179568.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The rangers saved the baby elephant.",
+      "start_ms": 179952.0,
+      "end_ms": 182784.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後一個主題是我們國小自然課本常見的重點：台灣的板塊運動！",
+      "start_ms": 183456.0,
+      "end_ms": 189216.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Our last topic is about plate tectonics right here in Taiwan.",
+      "start_ms": 189600.0,
+      "end_ms": 193944.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "你知道嗎？因為歐亞板塊跟菲律賓海板塊互相擠壓，我們踩著的台灣土地每年都在默默長高喔！",
+      "start_ms": 194616.0,
+      "end_ms": 202584.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Because of moving plates, the land of Taiwan grows taller every year.",
+      "start_ms": 202968.0,
+      "end_ms": 208560.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸等等...照這樣長下去，幾萬年後我們是不是不用搭飛機就能摸到月亮了啊？",
+      "start_ms": 209040.0,
+      "end_ms": 215088.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wait a minute. Will we touch the moon without taking a plane one day?",
+      "start_ms": 215472.0,
+      "end_ms": 220224.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔！雖然玉山每年都在長高，但風雨也會把山風化變矮，所以高度差不多會保持平衡啦。",
+      "start_ms": 220704.0,
+      "end_ms": 229056.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Rain and wind wear mountains down, so the height stays balanced.",
+      "start_ms": 229440.0,
+      "end_ms": 233952.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？原來大自然有一種自動幫高山瘦身的神奇魔法噢！",
+      "start_ms": 234432.0,
+      "end_ms": 239808.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "So nature has a magic trick to keep mountains from getting too tall.",
+      "start_ms": 240192.0,
+      "end_ms": 245016.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，這個比喻很有創意！讓我們用簡單英文複習這個地理知識：台灣的土地一直在移動。",
+      "start_ms": 245496.0,
+      "end_ms": 254712.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The land of Taiwan is always moving.",
+      "start_ms": 255096.0,
+      "end_ms": 258216.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的三個超酷秘密大家都記住了嗎？我們下次見喽！",
+      "start_ms": 258888.0,
+      "end_ms": 262728.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Did you remember all three cool secrets today? See you next time!",
+      "start_ms": 263112.0,
+      "end_ms": 267648.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "拜拜喽！明天記得繼續收聽我們的雙語知識秀噢！",
+      "start_ms": 268128.0,
+      "end_ms": 272568.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye! Remember to listen to our show tomorrow!",
+      "start_ms": 272952.0,
+      "end_ms": 276720.0
+    }
+  ]
 }

@@ -171,6 +171,441 @@
   ],
   "mp3_filename": "2026-12-16.mp3",
   "file_size": 1845696,
-  "duration_seconds": 308,
-  "pub_date_rfc2822": "Wed, 16 Dec 2026 10:09:21 +0000"
+  "duration_seconds": 307,
+  "pub_date_rfc2822": "Wed, 16 Dec 2026 10:09:21 +0000",
+  "transcript_vtt": "2026-12-16.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子！歡迎收聽今天的雙語知識秀，今天我們要帶大家探索校園的小螃蟹與台灣宮廟的大秘密！",
+      "start_ms": 288.0,
+      "end_ms": 11040.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Welcome to our bilingual show today to explore fun secrets!",
+      "start_ms": 11424.0,
+      "end_ms": 18120.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....我最喜歡聽有趣的故事了，快告訴我今天有什麼好玩的！",
+      "start_ms": 18600.0,
+      "end_ms": 24768.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I love fun stories, tell me what we have today!",
+      "start_ms": 25152.0,
+      "end_ms": 29496.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "第一個超酷主題來自台灣趣味科學，你知道大學校園裡竟然有稀奇可愛的小螃蟹嗎？",
+      "start_ms": 29976.0,
+      "end_ms": 38112.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Our first cool topic is about cute little crabs living right on a school campus!",
+      "start_ms": 38496.0,
+      "end_ms": 44232.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "在銘傳大學的桃園校區，最近大家發現了台灣特有的顯齒澤蟹，牠們喜歡住在草地和水溝旁邊喔！",
+      "start_ms": 44904.0,
+      "end_ms": 53544.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "At a university in Taiwan, students found a special local crab living near the grass.",
+      "start_ms": 53928.0,
+      "end_ms": 60528.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!螃蟹不在海裡，竟然跑去讀大學了噢？",
+      "start_ms": 61008.0,
+      "end_ms": 65640.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! The crabs are going to college instead of living in the sea?",
+      "start_ms": 66024.0,
+      "end_ms": 70392.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，牠們才不是去讀書啦！澤蟹是淡水螃蟹，不需要跑到海裡去生寶寶，所以校園就是牠們的家！",
+      "start_ms": 70872.0,
+      "end_ms": 78792.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, they do not study! They are freshwater crabs and live right on land.",
+      "start_ms": 79176.0,
+      "end_ms": 84888.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那牠們上課會不會肚子餓，想吃營養午餐啊？",
+      "start_ms": 85368.0,
+      "end_ms": 91200.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... do they get hungry during class and want school lunch?",
+      "start_ms": 91584.0,
+      "end_ms": 95736.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，牠們會吃草和昆蟲啦！記得下次去校園散步時，走路要小心不要踩到這些可愛的小訪客喔！",
+      "start_ms": 96216.0,
+      "end_ms": 104256.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, they eat grass and small bugs! Watch your step so you do not hurt them.",
+      "start_ms": 104640.0,
+      "end_ms": 110400.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個主題是我們一定要知道的國小社會課本冷知識：台灣的宮、廟、寺到底有什麼差別呢？",
+      "start_ms": 111072.0,
+      "end_ms": 120960.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us learn a cool secret about traditional temples in Taiwan.",
+      "start_ms": 121344.0,
+      "end_ms": 126216.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "很多人以為只要拜拜的建築都叫廟，其實按照主神和歷史背景，名字可是分得很清楚的喔！",
+      "start_ms": 126888.0,
+      "end_ms": 135120.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Many people think all prayer buildings are the same, but they have different names.",
+      "start_ms": 135504.0,
+      "end_ms": 140088.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！不都是拿香拜拜的地方嗎？難道還有分等級噢？",
+      "start_ms": 140568.0,
+      "end_ms": 146592.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Are they not all places for praying? Are there different levels?",
+      "start_ms": 146976.0,
+      "end_ms": 151992.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯！簡單來說，「廟」通常是用來祭拜歷史英雄或民間神明，像是關公或是媽祖娘娘。",
+      "start_ms": 152472.0,
+      "end_ms": 160344.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, yes! A Miao usually honors historical heroes or traditional folk gods.",
+      "start_ms": 160728.0,
+      "end_ms": 167280.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....那「宮」聽起來好像比較高級，是不是住著國王啊？",
+      "start_ms": 167760.0,
+      "end_ms": 174096.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... and what about a Gong? Does a king live inside there?",
+      "start_ms": 174480.0,
+      "end_ms": 179328.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔！「宮」通常是規模比較大、或是造型比較華麗的神明住所，很多媽祖廟也會叫天后宮。",
+      "start_ms": 179808.0,
+      "end_ms": 188856.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, no kings! A Gong is just a larger and more gorgeous home for gods.",
+      "start_ms": 189240.0,
+      "end_ms": 195696.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那最後的「寺」又是拜誰的呢？",
+      "start_ms": 196176.0,
+      "end_ms": 201168.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... then who is inside a Si?",
+      "start_ms": 201552.0,
+      "end_ms": 204264.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，「寺」原本是用來住官員的官署，後來佛教傳入台灣後，祭拜佛祖和菩薩的地方就叫做寺啦！",
+      "start_ms": 204744.0,
+      "end_ms": 213456.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, a Si is usually a peaceful place where people pray to Buddha.",
+      "start_ms": 213840.0,
+      "end_ms": 218712.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，我們要走到全球暖心故事，看看兩個好朋友帶給世界的快樂秘密！",
+      "start_ms": 219384.0,
+      "end_ms": 226608.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "For our third topic, let us look at a heartwarming story about two good friends.",
+      "start_ms": 226992.0,
+      "end_ms": 232872.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "世界上有兩位很有名的諾貝爾和平獎得主，他們雖然工作很忙，但總是充滿笑容帶給別人希望。",
+      "start_ms": 233544.0,
+      "end_ms": 241584.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Two Nobel Prize winners shared a wonderful friendship filled with big smiles.",
+      "start_ms": 241968.0,
+      "end_ms": 247824.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！笑口常開是不是就會像他們一樣聰明又厲害呀？",
+      "start_ms": 248304.0,
+      "end_ms": 252648.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Does smiling all the time make us smart and successful?",
+      "start_ms": 253032.0,
+      "end_ms": 257976.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，笑口常開不一定會考試考一百分，但快樂真的會傳染給身邊的所有人喔！",
+      "start_ms": 258456.0,
+      "end_ms": 264456.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, smiling will not help your tests, but happiness spreads to everyone!",
+      "start_ms": 264840.0,
+      "end_ms": 270744.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....那我今天也要一直笑嘻嘻，當大家的快樂小天使噢！",
+      "start_ms": 271224.0,
+      "end_ms": 276912.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Then I will smile all day and be everyone's happy angel!",
+      "start_ms": 277296.0,
+      "end_ms": 282984.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這主意太棒了！今天我們學到了校園澤蟹、宮廟差別和快樂的秘密，下次記得跟好朋友分享喔！",
+      "start_ms": 283464.0,
+      "end_ms": 291624.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, that is a great idea! Remember to share these fun facts with your friends!",
+      "start_ms": 292008.0,
+      "end_ms": 297960.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "我們下次見喽，拜拜！",
+      "start_ms": 298632.0,
+      "end_ms": 300672.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "See you next time, goodbye!",
+      "start_ms": 301056.0,
+      "end_ms": 303048.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "拜拜喽！",
+      "start_ms": 303528.0,
+      "end_ms": 304512.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Bye-bye!",
+      "start_ms": 304896.0,
+      "end_ms": 306768.0
+    }
+  ]
 }

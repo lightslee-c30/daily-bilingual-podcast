@@ -154,5 +154,386 @@
   "duration_seconds": 288,
   "pub_date_rfc2822": "Tue, 08 Dec 2026 08:06:41 +0000",
   "cover_filename": "2026-12-08.jpg",
-  "cover_prompt": "2D cartoon storybook illustration of a cute chubby green Komodo dragon giant lizard closing its eyes in pure bliss with a happy relaxed smile, basking in warm sunlight on tropical leaves"
+  "cover_prompt": "2D cartoon storybook illustration of a cute chubby green Komodo dragon giant lizard closing its eyes in pure bliss with a happy relaxed smile, basking in warm sunlight on tropical leaves",
+  "transcript_vtt": "2026-12-08.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈喽大家好，我是李子，歡迎來到我和小蜜的雙語知識秀！",
+      "start_ms": 288.0,
+      "end_ms": 5376.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hello everyone, I am Lee. Welcome to our bilingual knowledge show with Mia!",
+      "start_ms": 5760.0,
+      "end_ms": 11376.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!今天又要帶大家去探索超級好玩的動物跟科學世界喽！",
+      "start_ms": 11856.0,
+      "end_ms": 17304.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Today we will explore super fun animals and science worlds!",
+      "start_ms": 17688.0,
+      "end_ms": 23520.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯！我們要先來聊聊動物園裡讓人意想不到的可愛大秘密。你們知道世界上最兇猛的爬蟲類之一，竟然也有超級怕癢的死穴嗎？",
+      "start_ms": 24000.0,
+      "end_ms": 37344.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right! Let us talk about a big secret in the zoo. Do you know fierce lizards can be ticklish?",
+      "start_ms": 37728.0,
+      "end_ms": 45336.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最近網路上一支影片超紅，飼養員輕輕幫一隻巨大的科摩多巨蜥抓背，結果牠居然舒服到瞇起眼睛、眼神整個變得很迷茫，完全沒有平常兇狠的樣子！",
+      "start_ms": 46008.0,
+      "end_ms": 58416.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A keeper scratched a big lizard's back. The lizard closed its eyes and looked so happy!",
+      "start_ms": 58800.0,
+      "end_ms": 65568.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那我也想去幫恐龍抓背，看牠們會不會也融化！",
+      "start_ms": 66048.0,
+      "end_ms": 70440.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... I want to scratch a dinosaur's back too!",
+      "start_ms": 70824.0,
+      "end_ms": 74256.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，恐龍已經絕種了啦！不過這告訴我們，不管動物有多凶，只要抓到牠們最舒服的癢處，都會變成溫柔的大寶貝喔。",
+      "start_ms": 74736.0,
+      "end_ms": 84840.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Dinosaurs are gone! But finding the right spot makes any animal nice.",
+      "start_ms": 85224.0,
+      "end_ms": 90624.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "讓我們用簡單英文說這個趣事：The big lizard loves the scratch, and it looks so happy.",
+      "start_ms": 91296.0,
+      "end_ms": 98568.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The big lizard loves the scratch, and it looks so happy.",
+      "start_ms": 98952.0,
+      "end_ms": 103440.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！所以牠其實比我養的貓還要乖喽？",
+      "start_ms": 103920.0,
+      "end_ms": 107832.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? So it is more well-behaved than my cat?",
+      "start_ms": 108216.0,
+      "end_ms": 111960.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這可不一定喔！接下來我們要進入第二個超酷話題，是關於打電動的！",
+      "start_ms": 112440.0,
+      "end_ms": 119208.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, maybe not! Now let us talk about playing video games.",
+      "start_ms": 119592.0,
+      "end_ms": 125040.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "你們平常玩麥塊的時候，有沒有辦法一個人打敗最強的終界龍？科學家最近讓人工智慧機器人組隊去挑戰麥塊，牠們花了二十七小時，死掉六百多次，最後竟然真的把終界龍打敗了！",
+      "start_ms": 125712.0,
+      "end_ms": 141192.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists made AI robots play Minecraft. They fought the Ender Dragon and won after many tries!",
+      "start_ms": 141576.0,
+      "end_ms": 149304.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!死掉六百多次也太慘了吧，換作是我早就把電腦砸了！",
+      "start_ms": 149784.0,
+      "end_ms": 155880.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Dying so many times is tough. I would quit fast!",
+      "start_ms": 156264.0,
+      "end_ms": 161544.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，這就是AI厲害的地方，牠們不會生氣，還會互相合作找出過關的方法。",
+      "start_ms": 162024.0,
+      "end_ms": 168312.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "AI never gets angry, and they learn how to work together.",
+      "start_ms": 168696.0,
+      "end_ms": 172968.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "我們用英文來練習這句：The AI robots worked together to win the game.",
+      "start_ms": 173640.0,
+      "end_ms": 179760.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The AI robots worked together to win the game.",
+      "start_ms": 180144.0,
+      "end_ms": 183528.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...所以結論就是，多練習跟失敗也沒有關係喽？",
+      "start_ms": 184008.0,
+      "end_ms": 188616.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "So the lesson is practice and failure are okay?",
+      "start_ms": 189000.0,
+      "end_ms": 192264.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，完全答對！失敗就是成功的好朋友。最後我們要回到國小自然課本，來瞧瞧超級神奇的海馬爸爸！",
+      "start_ms": 192744.0,
+      "end_ms": 203616.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, yes! Failure helps you learn. Finally, let us look at sea horses.",
+      "start_ms": 204000.0,
+      "end_ms": 211128.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "在動物世界裡通常都是媽媽負責生小孩，但是在海馬的家庭裡，竟然是由海馬爸爸負責懷孕！海馬媽媽會把卵產在爸爸的肚子袋子裡，由爸爸辛苦照顧並生出一大堆可愛的小海馬。",
+      "start_ms": 211800.0,
+      "end_ms": 226728.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "In sea horses, the dad gets pregnant and carries the babies!",
+      "start_ms": 227112.0,
+      "end_ms": 232224.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!海馬爸爸也太辛苦了吧，回家我要頒發模範爸爸獎給老爸！",
+      "start_ms": 232704.0,
+      "end_ms": 238920.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! The sea horse dad works so hard. I should give my dad a prize!",
+      "start_ms": 239304.0,
+      "end_ms": 245376.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，記得順便幫爸爸搥搥背喔！我們用簡單英文來複習：The sea horse dad carries the babies in his pouch.",
+      "start_ms": 245856.0,
+      "end_ms": 254688.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The sea horse dad carries the babies in his pouch.",
+      "start_ms": 255072.0,
+      "end_ms": 258864.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...那爸爸生完小孩是不是也需要吃大餐補一補？",
+      "start_ms": 259344.0,
+      "end_ms": 263616.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Does the dad need a big meal after that?",
+      "start_ms": 264000.0,
+      "end_ms": 267216.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，這主意真不錯！今天我們聊了巨蜥抓癢、AI打電動和海馬爸爸，希望大家喜歡今天的雙語知識秀。",
+      "start_ms": 267696.0,
+      "end_ms": 276984.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is a great idea! We hope you enjoyed our show today.",
+      "start_ms": 277368.0,
+      "end_ms": 281832.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "我們下次見喽，拜拜！",
+      "start_ms": 282312.0,
+      "end_ms": 284616.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "See you next time. Bye bye!",
+      "start_ms": 285000.0,
+      "end_ms": 287496.0
+    }
+  ]
 }

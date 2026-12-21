@@ -172,5 +172,440 @@
   "mp3_filename": "2026-12-19.mp3",
   "file_size": 1921584,
   "duration_seconds": 320,
-  "pub_date_rfc2822": "Sat, 19 Dec 2026 01:58:27 +0000"
+  "pub_date_rfc2822": "Sat, 19 Dec 2026 01:58:27 +0000",
+  "transcript_vtt": "2026-12-19.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們準備了三個超級精彩的科學與歷史大發現要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 10416.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Welcome back to our bilingual show with Mia.",
+      "start_ms": 10800.0,
+      "end_ms": 15840.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽說今天有關於星星和望遠鏡的超酷秘密噢！",
+      "start_ms": 16320.0,
+      "end_ms": 22920.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I heard we have super cool secrets about stars and telescopes today!",
+      "start_ms": 23304.0,
+      "end_ms": 29640.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，我們馬上來揭開第一個大秘密！你知道大科學家伽利略嗎？最近研究人員在西班牙的檔案庫裡，竟然找到了他親手寫下的驚人筆記！",
+      "start_ms": 30120.0,
+      "end_ms": 43176.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Researchers found an old notebook about Galileo in Spain.",
+      "start_ms": 43560.0,
+      "end_ms": 47880.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....難道他在筆記本裡畫了神奇的時光機嗎？",
+      "start_ms": 48360.0,
+      "end_ms": 53808.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... did he draw a magic time machine in it?",
+      "start_ms": 54192.0,
+      "end_ms": 57192.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔！這本四百年前的古老檔案上面記載著，伽利略其實很早就設計出了擁有四個鏡片的超級望遠鏡，比大家原本知道的時間還要早了幾十年！",
+      "start_ms": 57672.0,
+      "end_ms": 71256.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "He designed a four lens telescope many years earlier than people thought.",
+      "start_ms": 71640.0,
+      "end_ms": 76560.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!那他是不是用這個望遠鏡看到外星人吃披薩了？",
+      "start_ms": 77040.0,
+      "end_ms": 83280.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Did he use it to see aliens eating pizza?",
+      "start_ms": 83664.0,
+      "end_ms": 87744.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，外星人披薩可能沒有，但他看清楚了遙遠神祕的星空，這讓我們對宇宙的認識大大往前跨了一步！我們一起用簡單英文記住這句話：伽利略改變了歷史！",
+      "start_ms": 88224.0,
+      "end_ms": 103272.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Galileo changed the history of telescopes.",
+      "start_ms": 103656.0,
+      "end_ms": 107016.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！所以古老的文件也能藏著這麼大的秘密噢！",
+      "start_ms": 107496.0,
+      "end_ms": 112344.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? So old papers can hide such big secrets!",
+      "start_ms": 112728.0,
+      "end_ms": 117432.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "對呀！接下來我們要進入第二個主題，也是大家小學自然課常問的問題：為什麼天上的星星看起來會一閃一閃地眨眼睛呢？",
+      "start_ms": 117912.0,
+      "end_ms": 128040.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Why do stars in the sky look like they are twinkling?",
+      "start_ms": 128424.0,
+      "end_ms": 132000.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦...因為牠們晚上沒睡飽，所以一直打哈欠喽？",
+      "start_ms": 132480.0,
+      "end_ms": 137256.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh... because they are sleepy and keep yawning?",
+      "start_ms": 137640.0,
+      "end_ms": 140832.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，當然不是啦！其實是因為星星距離地球超級遠，光線要穿過地球外面厚厚又流動的大氣層，才會被空氣吹得歪來扭去。",
+      "start_ms": 141312.0,
+      "end_ms": 152832.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Starlight passes through moving air around Earth.",
+      "start_ms": 153216.0,
+      "end_ms": 156936.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...所以空氣就像一塊晃來晃去的果凍喽！",
+      "start_ms": 157416.0,
+      "end_ms": 162888.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... so the air is like a shaking jelly!",
+      "start_ms": 163272.0,
+      "end_ms": 166632.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這個比喻太生動了！沒錯，光線在空氣裡晃來晃去，我們眼睛看到的星光就會一閃一閃的。我們用英文這樣說：大氣層讓星星眨眼！",
+      "start_ms": 167112.0,
+      "end_ms": 180288.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The air makes starlight twinkle.",
+      "start_ms": 180672.0,
+      "end_ms": 183168.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...那我如果在太空中看星星，牠們就不會眨眼了吧？",
+      "start_ms": 183648.0,
+      "end_ms": 188424.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "So if I look at stars in space, they won't twinkle?",
+      "start_ms": 188808.0,
+      "end_ms": 192672.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，答對了！太空中沒有空氣，所以星星會發出穩定又明亮的光芒喔！最後我們要聊聊第三個超級實用的生活防災小常識。",
+      "start_ms": 193152.0,
+      "end_ms": 204792.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right! There is no air in space.",
+      "start_ms": 205176.0,
+      "end_ms": 209088.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!聽起來跟我們在廚房煮飯點心有關噢！",
+      "start_ms": 209568.0,
+      "end_ms": 214824.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like it is about cooking in the kitchen!",
+      "start_ms": 215208.0,
+      "end_ms": 219096.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯！大家在自然課都學過燃燒需要三個好朋友，也就是可燃物、氧氣和達到燃點。如果廚房的油鍋不小心起火了，你千萬不能直接倒水進去！",
+      "start_ms": 219576.0,
+      "end_ms": 232584.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Never pour water into a burning oil pan.",
+      "start_ms": 232968.0,
+      "end_ms": 236256.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....用水把火澆熄不是最快的辦法嗎？為什麼不行？",
+      "start_ms": 236736.0,
+      "end_ms": 241176.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... isn't water the fastest way to put out fire?",
+      "start_ms": 241560.0,
+      "end_ms": 244872.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，這就是最危險的地方！因為油比水輕而且溫度超級高，你如果倒水進去，水沉到鍋底會瞬間變成一千七百倍的蒸氣，把滾燙的油全部炸飛到天花板！",
+      "start_ms": 245352.0,
+      "end_ms": 261648.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hot oil and water make a big explosion.",
+      "start_ms": 262032.0,
+      "end_ms": 265584.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "天啊！那樣不就變成可怕的炸彈煙火秀了嗎？",
+      "start_ms": 266064.0,
+      "end_ms": 270864.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Oh no! That sounds like a dangerous firework show!",
+      "start_ms": 271248.0,
+      "end_ms": 275400.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，真的超級危險！正確的做法是趕快把鍋蓋蓋上去，把氧氣隔絕掉，火就會自己熄滅喽。我們用簡單英文學這句救命觀念：蓋上鍋蓋滅火！",
+      "start_ms": 275880.0,
+      "end_ms": 288600.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Put a lid on the pan to stop the fire.",
+      "start_ms": 288984.0,
+      "end_ms": 291744.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...今天學到好多科學知識，我明天去學校一定要跟同學炫耀一下！",
+      "start_ms": 292224.0,
+      "end_ms": 298656.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I learned so much science today and I will share it at school!",
+      "start_ms": 299040.0,
+      "end_ms": 304632.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了，記得隨時保持好奇心，我們下次見喽，拜拜！",
+      "start_ms": 305112.0,
+      "end_ms": 310008.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is wonderful! Stay curious and see you next time. Bye!",
+      "start_ms": 310392.0,
+      "end_ms": 315648.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "大家拜拜喽！",
+      "start_ms": 316128.0,
+      "end_ms": 317160.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye everyone!",
+      "start_ms": 317544.0,
+      "end_ms": 319416.0
+    }
+  ]
 }

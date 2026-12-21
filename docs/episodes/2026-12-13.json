@@ -178,5 +178,458 @@
   "duration_seconds": 333,
   "pub_date_rfc2822": "Sun, 13 Dec 2026 09:57:47 +0000",
   "cover_filename": "2026-12-13.jpg",
-  "cover_prompt": "Cute colorful river filled with happy jumping fish and an ancient wooden sailboat harbor under a sunny pastel blue sky"
+  "cover_prompt": "Cute colorful river filled with happy jumping fish and an ancient wooden sailboat harbor under a sunny pastel blue sky",
+  "transcript_vtt": "2026-12-13.vtt",
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天要跟大家分享三個超棒的好消息！",
+      "start_ms": 288.0,
+      "end_ms": 8064.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee. Welcome back to our bilingual knowledge show with Mia!",
+      "start_ms": 8448.0,
+      "end_ms": 14112.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天的故事都充滿了活力跟驚喜噢！",
+      "start_ms": 14592.0,
+      "end_ms": 19872.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like today's stories are full of energy and surprises!",
+      "start_ms": 20256.0,
+      "end_ms": 25896.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，首先我們要帶大家去英國的河流看看，那裡的淡水魚寶寶竟然越來越多喽！",
+      "start_ms": 26376.0,
+      "end_ms": 33504.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right! First, we go to English rivers to see more freshwater fish.",
+      "start_ms": 33888.0,
+      "end_ms": 39744.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "科學家最近做了一個長達二十五年的大調查，發現河流裡面的魚類種類和數量都明顯變多了。",
+      "start_ms": 40416.0,
+      "end_ms": 49008.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists did a big study and found more fish species and numbers.",
+      "start_ms": 49392.0,
+      "end_ms": 54384.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！是因為大家現在都不把珍珠奶茶杯丟進河裡了嗎？",
+      "start_ms": 54864.0,
+      "end_ms": 61200.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Is it because people do not throw bubble tea cups into rivers?",
+      "start_ms": 61584.0,
+      "end_ms": 66384.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，雖然減少垃圾很主要，但主要是因為大家更努力保護環境，讓河流變乾淨了。",
+      "start_ms": 66864.0,
+      "end_ms": 74544.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, cleaning up trash helps, but people worked hard to keep rivers clean.",
+      "start_ms": 74928.0,
+      "end_ms": 80184.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這告訴我們只要好好愛護大自然，動物們就會快樂地回到牠們的家噢！",
+      "start_ms": 80856.0,
+      "end_ms": 87144.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This tells us that nature heals when we take good care of it.",
+      "start_ms": 87528.0,
+      "end_ms": 91344.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...希望我家後面的水溝也能變成魚群的快樂天堂喽！",
+      "start_ms": 91824.0,
+      "end_ms": 98184.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I hope my neighborhood ditch can become a happy home for fish too!",
+      "start_ms": 98568.0,
+      "end_ms": 103872.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，這個願望可能有點挑戰性。接下來我們要講第二個超勵志的酷故事！",
+      "start_ms": 104352.0,
+      "end_ms": 111456.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, that wish might be tricky. Next, we have a very inspiring story!",
+      "start_ms": 111840.0,
+      "end_ms": 117792.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "有一位八歲的小男孩叫做巴爾塔薩，雖然他的眼睛看不見，但他卻成為世界上跑得最快的盲人小朋友！",
+      "start_ms": 118464.0,
+      "end_ms": 127392.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "An eight-year-old blind boy named Balthazar became the fastest runner in the world.",
+      "start_ms": 127776.0,
+      "end_ms": 133344.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!眼睛看不見還能跑步破紀錄？這實在是太神奇了吧！",
+      "start_ms": 133824.0,
+      "end_ms": 140592.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! He cannot see and still broke records? That is so amazing!",
+      "start_ms": 140976.0,
+      "end_ms": 147504.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，因為以前沒有專門給視障小朋友比賽的紀錄，他就自己去挑戰四百公尺跟八百公尺的跑步。",
+      "start_ms": 147984.0,
+      "end_ms": 156456.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes! He ran the 400 and 800 meters to set new records for kids.",
+      "start_ms": 156840.0,
+      "end_ms": 163008.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那他跑步的時候會不會不小心撞到樹呢？",
+      "start_ms": 163488.0,
+      "end_ms": 168456.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... will he crash into trees while running?",
+      "start_ms": 168840.0,
+      "end_ms": 172032.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，他有大人在旁邊溫柔地引導幫忙，而且他靠著勇敢的步伐創造了全新的歷史紀錄噢！",
+      "start_ms": 172512.0,
+      "end_ms": 180840.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "He had adults to help him, and he made history with brave steps.",
+      "start_ms": 181224.0,
+      "end_ms": 186312.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這個故事告訴我們，只要有夢想，任何困難都不能阻止我們往前跑！",
+      "start_ms": 186984.0,
+      "end_ms": 193584.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "This story tells us that dreams can help us beat any hard problem.",
+      "start_ms": 193968.0,
+      "end_ms": 198768.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...那他跑步的帥氣模樣一定就像超級英雄一樣喽！",
+      "start_ms": 199248.0,
+      "end_ms": 204456.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... he must look just like a super hero when he runs!",
+      "start_ms": 204840.0,
+      "end_ms": 209520.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，說得對極了！最後我們要回到台灣的社會課本，複習一下古早味的大秘密。",
+      "start_ms": 210000.0,
+      "end_ms": 218016.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, totally right! Finally, let us talk about a fun history lesson in Taiwan.",
+      "start_ms": 218400.0,
+      "end_ms": 224592.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家還記得社會課本背過的口訣嗎？就是一府二鹿三艋舺，這代表台灣早期的三個超級大港口。",
+      "start_ms": 225264.0,
+      "end_ms": 234528.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Do you remember the old saying about Taiwan's three big historical ports?",
+      "start_ms": 234912.0,
+      "end_ms": 239520.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！我有背！不就是台南、鹿港跟台北萬華嗎？",
+      "start_ms": 240000.0,
+      "end_ms": 245664.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? I know that! It is Tainan, Lukang, and Wanhua!",
+      "start_ms": 246048.0,
+      "end_ms": 251400.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，答對了！不過你知道為什麼這些繁榮的港口後來都沒辦法當第一名了嗎？",
+      "start_ms": 251880.0,
+      "end_ms": 258672.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, correct! But do you know why these ports changed over time?",
+      "start_ms": 259056.0,
+      "end_ms": 263952.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....難道是因為河裡的泥沙太多，把港口塞得像我們的撲滿一樣滿嗎？",
+      "start_ms": 264432.0,
+      "end_ms": 271488.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... is it because rivers got filled with too much silt and sand?",
+      "start_ms": 271872.0,
+      "end_ms": 276600.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，賓果！就是因為泥沙淤積讓水變淺，大船進不去，再加上後來有了火車鐵路，商業重心就搬家啦。",
+      "start_ms": 277080.0,
+      "end_ms": 286848.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Bingo! Silt made the water shallow, and trains changed the trade routes.",
+      "start_ms": 287232.0,
+      "end_ms": 293424.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "所以地理環境和交通改變，真的可以直接改變一座城市的命運呢！",
+      "start_ms": 294096.0,
+      "end_ms": 300360.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "So geography and transportation can truly change the fate of a city.",
+      "start_ms": 300744.0,
+      "end_ms": 306168.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...原來泥沙的力量這麼大，下次我去河邊玩沙要小心一點喽！",
+      "start_ms": 306648.0,
+      "end_ms": 312552.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... sand and mud are so powerful. I will be careful next time!",
+      "start_ms": 312936.0,
+      "end_ms": 319008.0
+    },
+    {
+      "segment_index": 24,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，玩沙沒問題，記得保持好奇心。今天的雙語知識秀就到這裡，我們下次見喽！",
+      "start_ms": 319488.0,
+      "end_ms": 326376.0
+    },
+    {
+      "segment_index": 24,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, playing with sand is fine. Keep your curiosity, and see you next time!",
+      "start_ms": 326760.0,
+      "end_ms": 332520.0
+    }
+  ]
 }
