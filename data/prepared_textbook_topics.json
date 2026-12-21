@@ -2415,27 +2415,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_74ad6235",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "數學與生活",
-    "grade": "國小高年級",
-    "title": "機率與「生日悖論」：一個班級只要 23 個人，就超過一半機率有人同月同日生！",
-    "summary": "一年有 365 天，直覺上會以為一個班要有 180 人才容易撞生日，但其實每個人都要跟其他 22 人配對比較，總共產生 253 組配對！所以台灣一個 28 人的國小班級，出現「同月同日生」同學的機率高達 65%！",
-    "talking_points": [
-      "回想看看你以前國小或國中的班上，是不是真的常常有兩個同學同一天生日？",
-      "這就是數學機率最迷人、最反直覺的地方"
-    ],
-    "english_keywords": [
-      "birthday paradox",
-      "probability",
-      "combination"
-    ],
-    "priority": 90,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_644f5e8a",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",

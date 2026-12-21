@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-21",
+  "episode_title": "今日雙語知識秀：NASA星空耶誕樹、神奇生日悖論，還有海灘上的維京人頭骨秘密！",
+  "episode_summary": "本集收錄：1. NASA 用宇宙望遠鏡拍到像極了馴鹿和耶誕樹的星空奇觀。2. 只要班上有23個人，竟然就有超過一半機率有人同月同日生。3. 散步時意外在海灘撿到維京人下巴骨頭的有趣驚奇故事！",
+  "cover_prompt": "2D cartoon storybook illustration of a bright glowing red-nosed reindeer constellation sparkling in the dark starry outer space, NO photorealism, NO text",
+  "cover_filename": "2026-12-21.jpg",
+  "transcript_vtt": "2026-12-21.vtt",
+  "used_topic_ids": [
+    "rss:Good News Network:1:Seasons Greetings, E",
+    "textbook_subject_analyzer_74ad6235",
+    "rss:Good News Network:0:Human Jawbone Found"
+  ],
+  "selected_links": [
+    {
+      "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+      "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/"
+    },
+    {
+      "title": "機率與生日悖論",
+      "url": ""
+    },
+    {
+      "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
+      "url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/"
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天準備了三個超級酷的奇妙故事要送給大家！",
+      "en": "Hi everyone, I am Lee! Welcome back to our show, and we have three cool stories today.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...聽起來今天的故事一定超好玩，快點告訴我第一個秘密是什麼！",
+      "en": "Wow! These stories sound super fun. Tell me the first secret right now!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "太棒了，我們馬上來看第一個故事！你知道 NASA 最近在遙遠的太空中，竟然拍到了耶誕樹跟紅鼻子馴鹿嗎？",
+      "en": "NASA took pictures of a Christmas tree and a reindeer in deep space!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！太空裡怎麼可能會有耶誕樹，難道外星人也要過耶誕節喽？",
+      "en": "Huh? How can there be a Christmas tree in space?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，當然不是外星人布置的啦！這是天文學家利用特殊的宇宙望遠鏡，看到許多發光的恆星組合在一起，形狀剛好超級像一隻可愛的馴鹿跟一棵漂亮的耶誕樹。",
+      "en": "Starlight forms shapes that look just like a reindeer and a tree.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....宇宙也太浪漫了吧，那我也要找找看有沒有珍奶星座！",
+      "en": "Wow! That is so romantic and cool.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，珍奶星座可能要問天文學家才知道了！我們趕快來看第一個英文金句：NASA helps us see the stars. 意思是，NASA 幫助我們看見星星。",
+      "en": "NASA helps us see the stars.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哈哈，NASA 真像是宇宙的大魔法師噢！",
+      "en": "NASA is like a big space magician!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來我們要進入第二個主題，是一個關於機率的數學小秘密。大家覺得在一個班級裡面，要有多少人才能找到兩個同一天生日的同學呢？",
+      "en": "How many students in a class share the same birthday?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "一年有三百六十五天耶！我覺得至少要兩百個人吧？",
+      "en": "There are three hundred days! Maybe two hundred people?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，錯喽！其實只要一個班級有二十三個人，就有一半以上的機會有人同月同日生，這在數學上叫做生日悖論噢！",
+      "en": "Only twenty-three people are needed to match birthdays.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....這數字也太少了吧！我每次都以為不可能發生呢！",
+      "en": "Uh, that number is so small!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，因為大家互相配對的組合非常多呀！我們來學第二個英文金句：Math is full of surprises. 意思是，數學充滿了驚奇。",
+      "en": "Math is full of surprises.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...數學真的太神奇了，簡像會變魔術一樣！",
+      "en": "Math is truly magical.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題超級刺激，是發生在海灘上的真實尋寶奇事！有一個人在英國的海邊散步時，竟然在沙灘上撿到了一塊有人類牙齒的骨頭噢！",
+      "en": "A man found a human jawbone with teeth on a beach!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！太可怕了吧！難道那是恐怖電影裡的道具嗎？",
+      "en": "Huh? Is that from a spooky movie?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，不是啦！科學家後來研究發現，這塊下巴骨頭的主人超級古老，竟然是好幾百年前可怕又厲害的維京人戰士呢！",
+      "en": "Scientists found out it belonged to an ancient Viking.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....散步也能撿到古代戰士，我也要去海邊找寶藏！",
+      "en": "Wow, I want to find treasure on the beach too!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，沙灘上大部分只有貝殼跟寶特瓶啦！我們來學最後一個英文金句：History is all around us. 意思是，歷史就在我們的身邊。",
+      "en": "History is all around us.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸...那我下次去海邊也要好好低頭看一下沙子了噢！",
+      "en": "I will look closely at the sand next time.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，只要張大眼睛，處處都有好玩的知識等著大家去發現。我們今天的雙語知識秀就到這裡結束喽！",
+      "en": "Keep your eyes open and discover fun things everywhere.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "大家掰掰，我們下次見喽！",
+      "en": "Goodbye everyone, see you next time!",
+      "speaker_name": "小蜜 (Mia)"
+    }
+  ],
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天準備了三個超級酷的奇妙故事要送給大家！",
+      "start_ms": 288.0,
+      "end_ms": 8688.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Welcome back to our show, and we have three cool stories today.",
+      "start_ms": 9072.0,
+      "end_ms": 15888.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天的故事一定超好玩，快點告訴我第一個秘密是什麼！",
+      "start_ms": 16368.0,
+      "end_ms": 21456.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! These stories sound super fun. Tell me the first secret right now!",
+      "start_ms": 21840.0,
+      "end_ms": 27816.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了，我們馬上來看第一個故事！你知道 NASA 最近在遙遠的太空中，竟然拍到了耶誕樹跟紅鼻子馴鹿嗎？",
+      "start_ms": 28296.0,
+      "end_ms": 38352.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "NASA took pictures of a Christmas tree and a reindeer in deep space!",
+      "start_ms": 38736.0,
+      "end_ms": 43512.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！太空裡怎麼可能會有耶誕樹，難道外星人也要過耶誕節喽？",
+      "start_ms": 43992.0,
+      "end_ms": 50112.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? How can there be a Christmas tree in space?",
+      "start_ms": 50496.0,
+      "end_ms": 54096.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，當然不是外星人布置的啦！這是天文學家利用特殊的宇宙望遠鏡，看到許多發光的恆星組合在一起，形狀剛好超級像一隻可愛的馴鹿跟一棵漂亮的耶誕樹。",
+      "start_ms": 54576.0,
+      "end_ms": 69072.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Starlight forms shapes that look just like a reindeer and a tree.",
+      "start_ms": 69456.0,
+      "end_ms": 73944.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....宇宙也太浪漫了吧，那我也要找找看有沒有珍奶星座！",
+      "start_ms": 74424.0,
+      "end_ms": 80472.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! That is so romantic and cool.",
+      "start_ms": 80856.0,
+      "end_ms": 84600.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，珍奶星座可能要問天文學家才知道了！我們趕快來看第一個英文金句：NASA helps us see the stars. 意思是，NASA 幫助我們看見星星。",
+      "start_ms": 85080.0,
+      "end_ms": 96936.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "NASA helps us see the stars.",
+      "start_ms": 97320.0,
+      "end_ms": 99960.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哈哈，NASA 真像是宇宙的大魔法師噢！",
+      "start_ms": 100440.0,
+      "end_ms": 104448.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "NASA is like a big space magician!",
+      "start_ms": 104832.0,
+      "end_ms": 108048.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來我們要進入第二個主題，是一個關於機率的數學小秘密。大家覺得在一個班級裡面，要有多少人才能找到兩個同一天生日的同學呢？",
+      "start_ms": 108528.0,
+      "end_ms": 120480.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "How many students in a class share the same birthday?",
+      "start_ms": 120864.0,
+      "end_ms": 124512.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "一年有三百六十五天耶！我覺得至少要兩百個人吧？",
+      "start_ms": 124992.0,
+      "end_ms": 130464.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "There are three hundred days! Maybe two hundred people?",
+      "start_ms": 130848.0,
+      "end_ms": 134664.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，錯喽！其實只要一個班級有二十三個人，就有一半以上的機會有人同月同日生，這在數學上叫做生日悖論噢！",
+      "start_ms": 135144.0,
+      "end_ms": 145272.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Only twenty-three people are needed to match birthdays.",
+      "start_ms": 145656.0,
+      "end_ms": 149280.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....這數字也太少了吧！我每次都以為不可能發生呢！",
+      "start_ms": 149760.0,
+      "end_ms": 155856.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh, that number is so small!",
+      "start_ms": 156240.0,
+      "end_ms": 159312.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，因為大家互相配對的組合非常多呀！我們來學第二個英文金句：Math is full of surprises. 意思是，數學充滿了驚奇。",
+      "start_ms": 159792.0,
+      "end_ms": 170568.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Math is full of surprises.",
+      "start_ms": 170952.0,
+      "end_ms": 173376.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...數學真的太神奇了，簡像會變魔術一樣！",
+      "start_ms": 173856.0,
+      "end_ms": 178416.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Math is truly magical.",
+      "start_ms": 178800.0,
+      "end_ms": 181440.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題超級刺激，是發生在海灘上的真實尋寶奇事！有一個人在英國的海邊散步時，竟然在沙灘上撿到了一塊有人類牙齒的骨頭噢！",
+      "start_ms": 181920.0,
+      "end_ms": 195624.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "A man found a human jawbone with teeth on a beach!",
+      "start_ms": 196008.0,
+      "end_ms": 200016.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！太可怕了吧！難道那是恐怖電影裡的道具嗎？",
+      "start_ms": 200496.0,
+      "end_ms": 206640.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Is that from a spooky movie?",
+      "start_ms": 207024.0,
+      "end_ms": 209784.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，不是啦！科學家後來研究發現，這塊下巴骨頭的主人超級古老，竟然是好幾百年前可怕又厲害的維京人戰士呢！",
+      "start_ms": 210264.0,
+      "end_ms": 221520.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists found out it belonged to an ancient Viking.",
+      "start_ms": 221904.0,
+      "end_ms": 225816.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....散步也能撿到古代戰士，我也要去海邊找寶藏！",
+      "start_ms": 226296.0,
+      "end_ms": 232032.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, I want to find treasure on the beach too!",
+      "start_ms": 232416.0,
+      "end_ms": 236136.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，沙灘上大部分只有貝殼跟寶特瓶啦！我們來學最後一個英文金句：History is all around us. 意思是，歷史就在我們的身邊。",
+      "start_ms": 236616.0,
+      "end_ms": 248064.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "History is all around us.",
+      "start_ms": 248448.0,
+      "end_ms": 250872.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...那我下次去海邊也要好好低頭看一下沙子了噢！",
+      "start_ms": 251352.0,
+      "end_ms": 255576.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I will look closely at the sand next time.",
+      "start_ms": 255960.0,
+      "end_ms": 258816.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，只要張大眼睛，處處都有好玩的知識等著大家去發現。我們今天的雙語知識秀就到這裡結束喽！",
+      "start_ms": 259296.0,
+      "end_ms": 267408.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Keep your eyes open and discover fun things everywhere.",
+      "start_ms": 267792.0,
+      "end_ms": 271680.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "大家掰掰，我們下次見喽！",
+      "start_ms": 272160.0,
+      "end_ms": 274176.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Goodbye everyone, see you next time!",
+      "start_ms": 274560.0,
+      "end_ms": 277416.0
+    }
+  ],
+  "mp3_filename": "2026-12-21.mp3",
+  "file_size": 1669496,
+  "duration_seconds": 278,
+  "pub_date_rfc2822": "Mon, 21 Dec 2026 01:56:25 +0000"
+}
