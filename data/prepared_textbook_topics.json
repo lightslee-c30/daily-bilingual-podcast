@@ -1806,27 +1806,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_4bafcb26",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "健康與生活",
-    "grade": "國小中年級",
-    "title": "為什麼眼睛眨不停？人類一天竟然眨眼超過一萬五千次！",
-    "summary": "健康課教用眼 30 分鐘休息 10 分鐘。每次眨眼就像汽車雨刷幫角膜塗上一層薄薄的淚膜防乾澀，但我們盯著手機或電腦螢幕時，眨眼次數會不知不覺掉到原本的三分之一，這就是乾眼症跟近視加深的主因。",
-    "talking_points": [
-      "為什麼近視一定要多看遠方綠樹或戶外陽光？因為戶外自然光會刺激視網膜分泌多巴胺抑制眼軸拉長",
-      "眨眼瞬間大腦會自動幫你把黑畫面「剪接掉」，所以我們不會覺得眼前一直閃黑"
-    ],
-    "english_keywords": [
-      "blinking",
-      "nearsightedness",
-      "eye strain"
-    ],
-    "priority": 85,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_5cd526b7",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
@@ -2115,27 +2094,6 @@
       "chlorophyll",
       "autumn foliage",
       "pigment"
-    ],
-    "priority": 86,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
-    "topic_id": "textbook_subject_analyzer_b83e99c4",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "自然科學",
-    "grade": "國小中年級",
-    "title": "為什麼貓咪從高處掉下來幾乎都能四腳落地？翻正反射的物理奇蹟！",
-    "summary": "貓咪的脊椎極度柔軟且沒有硬鎖骨限制，內耳平衡系統在墜落瞬間就會偵測上下方向，先縮起前腳轉動上半身、再伸展後腳轉動下半身，在空中靠角動量守恆完成 180 度轉體穩穩緩衝落地。",
-    "talking_points": [
-      "千萬別在家拿貓咪做實驗喔！高度太低來不及轉身或太高衝擊力太大一樣會受傷",
-      "科學家甚至研究貓咪翻正動作來設計太空人微重力轉身技巧"
-    ],
-    "english_keywords": [
-      "righting reflex",
-      "angular momentum",
-      "flexible spine"
     ],
     "priority": 86,
     "origin": "seed",

@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-22",
+  "episode_title": "今日雙語知識秀：水上太陽能漂浮大發明、貓咪空中翻正的超狂物理，還有眼睛眨眼的大秘密！",
+  "episode_summary": "本集收錄：1. 美國俄亥俄州水庫上的漂浮太陽能板發電大發明 2. 為什麼貓咪從高處掉下來幾乎都能四腳完美落地的驚人祕密 3. 國小健康課教你眼睛為什麼一天要眨超過一萬次！",
+  "cover_prompt": "2D cartoon storybook illustration of a cute gray cat spinning gracefully in mid-air with glowing magic physics lines, blue sky background",
+  "cover_filename": "2026-12-22.jpg",
+  "transcript_vtt": "2026-12-22.vtt",
+  "used_topic_ids": [
+    "rss:Good News Network:0:Solar Panels Power O",
+    "textbook_subject_analyzer_b83e99c4",
+    "textbook_subject_analyzer_4bafcb26"
+  ],
+  "selected_links": [
+    {
+      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+      "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/"
+    },
+    {
+      "title": "為什麼貓咪從高處掉下來幾乎都能四腳落地？",
+      "url": ""
+    },
+    {
+      "title": "為什麼眼睛眨不停？人類一天竟然眨眼超過一萬五千次！",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的科學秘密要告訴大家！",
+      "en": "Hi everyone, I am Lee! Today Mia and I have three super cool science secrets for you!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...聽起來今天又有好多好玩的故事噢！",
+      "en": "Wow! It sounds like we have lots of fun stories today!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，首先我們要去美國看看一個超聰明的水上大發明，太陽能板竟然會游泳！",
+      "en": "First, let us look at a smart invention in America. Solar panels can swim on water!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "在美國俄亥俄州的一個水庫上，工程師把太陽能板放在水面上，這樣不僅能發電，還能省下超多陸地空間！",
+      "en": "Engineers put solar panels on a water reservoir to make power and save land.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!那太陽能板如果游到一半累了，需不需要喝珍奶休息呀？",
+      "en": "Wow! If the solar panels get tired swimming, do they need bubble tea to rest?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，想得美喔，牠們不用喝珍奶，但是水可以幫牠們降溫，讓發電效率變得更高呢！",
+      "en": "Haha, no bubble tea needed! The cool water helps them make power even better.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這個漂浮太陽能發電站真的很厲害，讓我們用英文說：Floating solar panels save a lot of space.",
+      "en": "Floating solar panels save a lot of space.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來第二個主題，大家一定都很好奇，為什麼貓咪從高處掉下來，幾乎都能四腳穩穩落地呢？",
+      "en": "Next, why do cats almost always land on their feet when they fall?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "因為貓咪有超級柔軟的脊椎，而且內耳平衡感超強，能在空中瞬間轉身完成完美的著陸動作！",
+      "en": "Because cats have a very flexible spine and strong balance to turn in the air.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！那我如果從沙發上滾下來，也可以在空中轉一圈嗎？",
+      "en": "Huh? Can I also spin in the air if I roll off the sofa?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呃…咳咳，你可能會直接撞到沙發腳喔，我們人類可沒有貓咪那麼厲害的柔軟身段！",
+      "en": "Ahem, you might just hit the sofa leg! We humans are not as flexible as cats.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "貓咪的這項本領叫做翻正反射，英文我們這樣說：Cats have a amazing righting reflex.",
+      "en": "Cats have an amazing righting reflex.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題，我們要來聊聊每天都在做、卻常常被忽略的小動作，那就是眨眼睛！",
+      "en": "Finally, let us talk about blinking, a small action we do every day.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "你知道嗎？人類一天眨眼竟然超過一萬五千次，就像是幫眼睛擦雨刷一樣，能保持眼睛濕潤不乾澀！",
+      "en": "Humans blink over fifteen thousand times a day to keep our eyes wet.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸...所以我打電動盯著螢幕太專心的時候，是不是就忘記眨眼了呀？",
+      "en": "So when I play video games, do I forget to blink?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵…完全答對！當你看手機或電腦時，眨眼次數會變少，這就是為什麼眼睛容易酸痛的原因喔！",
+      "en": "Hehe, totally right! When you look at screens, you blink less and your eyes get tired.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "所以記得要讓眼睛多休息，英文簡單說就是：Blink your eyes and take a rest.",
+      "en": "Blink your eyes and take a rest.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "今天的雙語知識秀是不是超級有趣呢？水上發電、貓咪翻身還有眨眼秘密，你最喜歡哪一個呢？",
+      "en": "Was today's show fun? Which secret do you like the best?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "我最喜歡貓咪的超能力，希望我寫功課也能像貓咪一樣靈活！",
+      "en": "I love the cat's superpower the most!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，寫功課可不能靠超能力，要靠認真和努力啦！那我們下次見喽！",
+      "en": "Haha, homework needs hard work, not magic! See you next time!",
+      "speaker_name": "李子 (Lee)"
+    }
+  ],
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天有三個超酷的科學秘密要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 8016.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Today Mia and I have three super cool science secrets for you!",
+      "start_ms": 8400.0,
+      "end_ms": 15120.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天又有好多好玩的故事噢！",
+      "start_ms": 15600.0,
+      "end_ms": 20160.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! It sounds like we have lots of fun stories today!",
+      "start_ms": 20544.0,
+      "end_ms": 24768.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，首先我們要去美國看看一個超聰明的水上大發明，太陽能板竟然會游泳！",
+      "start_ms": 25248.0,
+      "end_ms": 32568.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "First, let us look at a smart invention in America. Solar panels can swim on water!",
+      "start_ms": 32952.0,
+      "end_ms": 39600.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "在美國俄亥俄州的一個水庫上，工程師把太陽能板放在水面上，這樣不僅能發電，還能省下超多陸地空間！",
+      "start_ms": 40272.0,
+      "end_ms": 50064.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Engineers put solar panels on a water reservoir to make power and save land.",
+      "start_ms": 50448.0,
+      "end_ms": 56208.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!那太陽能板如果游到一半累了，需不需要喝珍奶休息呀？",
+      "start_ms": 56688.0,
+      "end_ms": 63384.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! If the solar panels get tired swimming, do they need bubble tea to rest?",
+      "start_ms": 63768.0,
+      "end_ms": 69432.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，想得美喔，牠們不用喝珍奶，但是水可以幫牠們降溫，讓發電效率變得更高呢！",
+      "start_ms": 69912.0,
+      "end_ms": 77160.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, no bubble tea needed! The cool water helps them make power even better.",
+      "start_ms": 77544.0,
+      "end_ms": 83304.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這個漂浮太陽能發電站真的很厲害，讓我們用英文說：Floating solar panels save a lot of space.",
+      "start_ms": 83976.0,
+      "end_ms": 92856.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Floating solar panels save a lot of space.",
+      "start_ms": 93240.0,
+      "end_ms": 96696.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來第二個主題，大家一定都很好奇，為什麼貓咪從高處掉下來，幾乎都能四腳穩穩落地呢？",
+      "start_ms": 97368.0,
+      "end_ms": 105144.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, why do cats almost always land on their feet when they fall?",
+      "start_ms": 105528.0,
+      "end_ms": 110688.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "因為貓咪有超級柔軟的脊椎，而且內耳平衡感超強，能在空中瞬間轉身完成完美的著陸動作！",
+      "start_ms": 111360.0,
+      "end_ms": 120048.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Because cats have a very flexible spine and strong balance to turn in the air.",
+      "start_ms": 120432.0,
+      "end_ms": 125784.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！那我如果從沙發上滾下來，也可以在空中轉一圈嗎？",
+      "start_ms": 126264.0,
+      "end_ms": 132312.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Can I also spin in the air if I roll off the sofa?",
+      "start_ms": 132696.0,
+      "end_ms": 137400.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呃…咳咳，你可能會直接撞到沙發腳喔，我們人類可沒有貓咪那麼厲害的柔軟身段！",
+      "start_ms": 137880.0,
+      "end_ms": 145200.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Ahem, you might just hit the sofa leg! We humans are not as flexible as cats.",
+      "start_ms": 145584.0,
+      "end_ms": 152040.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "貓咪的這項本領叫做翻正反射，英文我們這樣說：Cats have a amazing righting reflex.",
+      "start_ms": 152712.0,
+      "end_ms": 160680.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Cats have an amazing righting reflex.",
+      "start_ms": 161064.0,
+      "end_ms": 164424.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，我們要來聊聊每天都在做、卻常常被忽略的小動作，那就是眨眼睛！",
+      "start_ms": 165096.0,
+      "end_ms": 172608.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Finally, let us talk about blinking, a small action we do every day.",
+      "start_ms": 172992.0,
+      "end_ms": 178176.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "你知道嗎？人類一天眨眼竟然超過一萬五千次，就像是幫眼睛擦雨刷一樣，能保持眼睛濕潤不乾澀！",
+      "start_ms": 178848.0,
+      "end_ms": 187728.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Humans blink over fifteen thousand times a day to keep our eyes wet.",
+      "start_ms": 188112.0,
+      "end_ms": 192888.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...所以我打電動盯著螢幕太專心的時候，是不是就忘記眨眼了呀？",
+      "start_ms": 193368.0,
+      "end_ms": 200040.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "So when I play video games, do I forget to blink?",
+      "start_ms": 200424.0,
+      "end_ms": 203784.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵…完全答對！當你看手機或電腦時，眨眼次數會變少，這就是為什麼眼睛容易酸痛的原因喔！",
+      "start_ms": 204264.0,
+      "end_ms": 212784.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hehe, totally right! When you look at screens, you blink less and your eyes get tired.",
+      "start_ms": 213168.0,
+      "end_ms": 219336.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "所以記得要讓眼睛多休息，英文簡單說就是：Blink your eyes and take a rest.",
+      "start_ms": 220008.0,
+      "end_ms": 226584.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Blink your eyes and take a rest.",
+      "start_ms": 226968.0,
+      "end_ms": 229608.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀是不是超級有趣呢？水上發電、貓咪翻身還有眨眼秘密，你最喜歡哪一個呢？",
+      "start_ms": 230280.0,
+      "end_ms": 238104.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Was today's show fun? Which secret do you like the best?",
+      "start_ms": 238488.0,
+      "end_ms": 242448.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "我最喜歡貓咪的超能力，希望我寫功課也能像貓咪一樣靈活！",
+      "start_ms": 242928.0,
+      "end_ms": 248472.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I love the cat's superpower the most!",
+      "start_ms": 248856.0,
+      "end_ms": 252096.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，寫功課可不能靠超能力，要靠認真和努力啦！那我們下次見喽！",
+      "start_ms": 252576.0,
+      "end_ms": 258504.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha, homework needs hard work, not magic! See you next time!",
+      "start_ms": 258888.0,
+      "end_ms": 264696.0
+    }
+  ],
+  "mp3_filename": "2026-12-22.mp3",
+  "file_size": 1593088,
+  "duration_seconds": 265,
+  "pub_date_rfc2822": "Tue, 22 Dec 2026 03:45:53 +0000"
+}
