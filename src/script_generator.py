@@ -87,17 +87,47 @@ def parse_json_safely(raw_text: str) -> Dict[str, Any]:
         raise
 
 
+DEFAULT_VARIANT_WORD_REPLACEMENTS = {
+    "沈在": "沉在",
+    "沈入": "沉入",
+    "沈沒": "沉沒",
+    "沈船": "沉船",
+    "沈重": "沉重",
+    "沈睡": "沉睡",
+    "沈底": "沉底",
+    "下沈": "下沉",
+    "浮沈": "浮沉",
+    "深沈": "深沉",
+    "低沈": "低沉",
+    "沈默": "沉默",
+    "沈澱": "沉澱",
+    "沈思": "沉思",
+    "沈迷": "沉迷",
+    "沈浸": "沉浸",
+    "沈靜": "沉靜",
+    "沈著": "沉著",
+    "沈積": "沉積",
+    "沈降": "沉降",
+    "着": "著",
+}
+
+
 def clean_zh_transcript_text(text: str, script_cfg: Dict[str, Any] | None = None) -> str:
     """
-    對輸出的中文講稿進行語助詞與用字清理（確保送交 TTS 語音合成與寫入逐字稿前皆已替換）：
-    1. 語句末端（含句尾標點符號前）若出現「耶」則改為「噢」（例如：「省了耶！」➔「省了噢！」）
-    2. 出現「囉」皆改為「喽」（例如：「最貴囉？」➔「最貴喽？」）
+    對輸出的中文講稿進行語助詞與異體字清理（確保送交 TTS 語音合成與寫入逐字稿前皆已替換）：
+    1. 異體字詞組正規化（例如「沈在海底」➔「沉在海底」，防止 TTS 誤讀姓氏音 ㄕㄣˇ）
+    2. 語句末端（含句尾標點符號前）若出現「耶」則改為「噢」
+    3. 出現「囉」皆改為「喽」
     亦支援從 config.yaml 的 script.text_cleanup 動態擴充自訂替換規則。
     """
     if not text:
         return text
 
     cleanup_cfg = (script_cfg or {}).get("text_cleanup", {})
+
+    variant_rep = dict(DEFAULT_VARIANT_WORD_REPLACEMENTS)
+    variant_rep.update(cleanup_cfg.get("variant_word_replacements", {}) or {})
+
     global_rep = {"囉": "喽"}
     global_rep.update(cleanup_cfg.get("global_replacements", {}) or {})
 
@@ -105,6 +135,11 @@ def clean_zh_transcript_text(text: str, script_cfg: Dict[str, Any] | None = None
     end_rep.update(cleanup_cfg.get("sentence_end_replacements", {}) or {})
 
     cleaned = text.strip()
+    # 先依詞組長度由長到短進行異體字正規化（同步修正字幕與發音）
+    for src, dst in sorted(variant_rep.items(), key=lambda kv: len(str(kv[0])), reverse=True):
+        if src:
+            cleaned = cleaned.replace(str(src), str(dst))
+
     for src, dst in global_rep.items():
         if src:
             cleaned = cleaned.replace(str(src), str(dst))
@@ -338,6 +373,7 @@ def build_prompt(
 4. 注意事項：
    - 嚴禁在 `"zh"` 或 `"en"` 句子中出現 Markdown 符號（如 `*`, `#`, `-`）、括號註解、角色名稱前綴或網址，所有數字與縮寫請寫成適合語音合成 (TTS) 直接唸出來的文字。
    - `"zh"` 內請勿夾雜英文單字（專有名詞可音譯或直接用中文表達），讓中文發音純粹自然；英文則放在 `"en"`。
+   - **【台灣標準正體字與防破音誤讀】**：`"zh"` 務必使用台灣教育部標準正體字，嚴禁使用易造成語音合成唸錯音的異體字（例如：表示下沉一律寫「**沉**在、**沉**沒、**沉**重、**沉**睡」絕不寫「沈」；「着」一律寫「著」），並盡量採用 11 歲小朋友熟悉、讀音明確的白話詞彙。
    - 請務必在輸出的 JSON 中填入 `"used_topic_ids"` 陣列，精準列出你本集實際選用的候選題目 `TopicID`（這會用來將已講過的預選題目移至已完成清單！）。
 
 請嚴格輸出符合以下格式的 JSON 物件：

@@ -16,12 +16,33 @@ podcast:
   base_url: "https://daily-bilingual-podcast.pages.dev"
   # 國際標準 Podcast 搬家標籤 (<itunes:new-feed-url>)：讓 Spotify / Apple Podcasts 自動把訂閱來源切換至 Cloudflare Pages
   new_feed_url: "https://daily-bilingual-podcast.pages.dev/feed.xml"
-  max_episodes_to_keep: 30                 # 最多保留最近幾集音檔（避免 GitHub Repo 體積過大）
+  max_episodes_to_keep: 365                # 最多保留最近一年 (365 集) 音檔、封面與字幕
   # 每集專屬封面圖設定（支援 Spotify / Apple Podcasts 單集獨立封面 <itunes:image>）
   episode_cover:
     enabled: true
     use_ai_art: true                       # 使用免費 Pollinations.ai 依當集主題繪製統一風格繪本插畫（連線失敗時自動退回同色系漸層封面）
     art_style: "2D hand-drawn Studio Ghibli anime children's picture book illustration, soft watercolor and gouache brushwork, clean gentle ink outlines, large expressive hero subject centered prominently in upper half of frame, warm pastel colors, simple softly painted background, no photorealism, no 3D render, no text, no letters, no watermark"
+
+  # 每日全自動 YouTube Shorts 導流短片設定（透過官方 YouTube Data API v3 上傳，影片不寫入 Git）
+  youtube_shorts:
+    enabled: true
+    privacy_status: "public"               # public (公開) / unlisted (不公開) / private (私人)
+    category_id: "27"                      # 27 = 教育 (Education)
+    made_for_kids: false                   # 建議 false（親子通用科普，保留留言、鈴鐺通知與 Shorts 推薦流量）
+    target_min_sec: 30                     # 精華短片最短秒數
+    target_max_sec: 48                     # 精華短片最長秒數（嚴格 < 60 秒確保歸類為 YouTube Shorts）
+    generate_ai_scenes: true               # 依每日精華劇情自動生成 3 張滿版 9:16 吉卜力分鏡圖
+    spotify_show_url: ""                   # 可填入你的 Spotify 節目主頁網址，會自動附在 Shorts 說明欄導流
+    apple_show_url: ""                     # 可填入你的 Apple Podcasts 節目網址，會自動附在 Shorts 說明欄導流
+    default_tags:
+      - "Shorts"
+      - "每日雙語知識秀"
+      - "親子英文"
+      - "國小英文"
+      - "科普冷知識"
+      - "李子與小蜜"
+      - "英文聽力"
+      - "Podcast"
 
 # ==========================================
 # 模組化多來源資料蒐集外掛設定 (Pluggable Collectors)
@@ -219,6 +240,29 @@ script:
     # 2. 針對整句任何位置出現皆替換的規則：
     global_replacements:
       "囉": "喽"                           # 例如：「咦？坐著不動的人...果然最貴囉？」➔「咦？坐著不動的人...果然最貴喽？」
+    # 3. 【第二層防呆】異體字詞組正規化（會同步修正「字幕」與「語音」，避免 TTS 把異體字誤判為姓氏破音）
+    variant_word_replacements:
+      "沈在": "沉在"
+      "沈入": "沉入"
+      "沈沒": "沉沒"
+      "沈船": "沉船"
+      "沈重": "沉重"
+      "沈睡": "沉睡"
+      "沈底": "沉底"
+      "下沈": "下沉"
+      "浮沈": "浮沉"
+      "深沈": "深沉"
+      "低沈": "低沉"
+      "沈默": "沉默"
+      "沈澱": "沉澱"
+      "沈思": "沉思"
+      "沈迷": "沉迷"
+      "沈浸": "沉浸"
+      "沈靜": "沉靜"
+      "沈著": "沉著"
+      "沈積": "沉積"
+      "沈降": "沉降"
+      "着": "著"
 
 tts:
   # 語音通道模式:
@@ -251,6 +295,49 @@ tts:
   pause_between_zh_and_en_ms: 380          # 中文講完到英文之間的停頓
   pause_after_pair_ms: 680                 # 同一位主持人連續講下一句之前的停頓
   pause_on_speaker_change_ms: 480          # 主持人切換（A 換 B 插話）時的停頓
+
+  # 【第三層防呆：字幕與發音分離】台灣破音字 TTS 發音修正表
+  # 僅在送進 Gemini TTS / Edge-TTS 唸聲音前替換，完全不改變 .vtt 字幕、逐字稿與影片畫面上的正確國字！
+  # 未來聽節目若發現任何新破音字唸錯，直接在此新增一行「"原詞": "同音同調唸法"」即可永久根治。
+  pronunciation_overrides:
+    "沉在": "陳在"
+    "沉入": "陳入"
+    "沉沒": "陳沒"
+    "沉船": "陳船"
+    "沉底": "陳底"
+    "下沉": "下陳"
+    "沉澱": "陳澱"
+    "沈在": "陳在"
+    "沈沒": "陳沒"
+    "角色": "決色"
+    "酵母": "叫母"
+    "發酵": "發叫"
+    "液體": "意體"
+    "血液": "血意"
+    "唾液": "唾意"
+    "黏液": "黏意"
+    "毒液": "毒意"
+    "重返": "蟲返"
+    "重複": "蟲複"
+    "重新": "蟲新"
+    "重溫": "蟲溫"
+    "重疊": "蟲疊"
+    "蝸牛": "瓜牛"
+    "微風": "維風"
+    "微波": "維波"
+    "微生物": "維生物"
+    "數一數": "暑一暑"
+    "倒數": "倒暑"
+    "投降": "投祥"
+    "自傳": "自撰"
+    "彈簧": "談簧"
+    "彈跳": "談跳"
+    "彈性": "談性"
+    "反彈": "反談"
+    "長大": "掌大"
+    "生長": "生掌"
+    "成長": "成掌"
+    "長高": "掌高"
 
   # 聲音方案清單（已加入 Gemini 3.8 Flash TTS 台灣自然語調方案 + 原有 6 大微軟方案）
   presets:

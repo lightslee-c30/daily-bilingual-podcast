@@ -828,6 +828,75 @@ async def synthesize_with_fallback_chain(
     return synthesize_google_tts_bytes(text, lang=lang), "google"
 
 
+DEFAULT_ZH_TTS_PRONUNCIATION_OVERRIDES: Dict[str, str] = {
+    "沉在": "陳在",
+    "沉入": "陳入",
+    "沉沒": "陳沒",
+    "沉船": "陳船",
+    "沉底": "陳底",
+    "下沉": "下陳",
+    "沉澱": "陳澱",
+    "沈在": "陳在",
+    "沈沒": "陳沒",
+    "角色": "決色",
+    "酵母": "叫母",
+    "發酵": "發叫",
+    "液體": "意體",
+    "血液": "血意",
+    "唾液": "唾意",
+    "黏液": "黏意",
+    "毒液": "毒意",
+    "重返": "蟲返",
+    "重複": "蟲複",
+    "重新": "蟲新",
+    "重溫": "蟲溫",
+    "重疊": "蟲疊",
+    "蝸牛": "瓜牛",
+    "微風": "維風",
+    "微波": "維波",
+    "微生物": "維生物",
+    "數一數": "暑一暑",
+    "倒數": "倒暑",
+    "投降": "投祥",
+    "自傳": "自撰",
+    "彈簧": "談簧",
+    "彈跳": "談跳",
+    "彈性": "談性",
+    "反彈": "反談",
+    "長大": "掌大",
+    "生長": "生掌",
+    "成長": "成掌",
+    "長高": "掌高",
+}
+
+
+def apply_tts_pronunciation_overrides(
+    text: str,
+    tts_config: Dict[str, Any] | None = None,
+) -> str:
+    """
+    【第三層防呆：字幕與發音分離】
+    僅在將中文送進 Gemini TTS / Edge-TTS 合成語音前套用破音字同音替換表，
+    完全不修改顯示於 .vtt 字幕、逐字稿 JSON 與影片畫面上的正確國字。
+    """
+    if not text:
+        return text
+    overrides = dict(DEFAULT_ZH_TTS_PRONUNCIATION_OVERRIDES)
+    custom = (tts_config or {}).get("pronunciation_overrides") or {}
+    if isinstance(custom, dict):
+        overrides.update({str(k): str(v) for k, v in custom.items() if k and v})
+
+    spoken = text
+    applied: List[str] = []
+    for src, dst in sorted(overrides.items(), key=lambda kv: len(kv[0]), reverse=True):
+        if src in spoken:
+            spoken = spoken.replace(src, dst)
+            applied.append(f"{src}->{dst}")
+    if applied:
+        logger.info(f"🔊 套用破音字發音修正 (僅供 TTS 唸稿，字幕保留原字): {', '.join(applied)}")
+    return spoken
+
+
 async def generate_episode_audio_async(
     segments: List[Dict[str, str]],
     output_mp3_path: Path,
@@ -909,7 +978,7 @@ async def generate_episode_audio_async(
                 continue
 
             spk_name = speaker_names.get(spk_id, f"Host {spk_id}")
-            zh_texts = [t for _, t in items]
+            zh_texts = [apply_tts_pronunciation_overrides(t, tts_config) for _, t in items]
             try:
                 batch_mp3_list = await asyncio.to_thread(
                     synthesize_gemini_speaker_batch_mp3s,
@@ -960,8 +1029,9 @@ async def generate_episode_audio_async(
                 zh_bytes = precomputed_zh_mp3[idx_zero]
                 used_engine = "gemini"
             else:
+                zh_spoken = apply_tts_pronunciation_overrides(zh_text, tts_config)
                 zh_bytes, used_engine = await synthesize_with_fallback_chain(
-                    text=zh_text,
+                    text=zh_spoken,
                     is_zh=True,
                     tts_config=tts_config,
                     preferred_engine=preferred_engine,

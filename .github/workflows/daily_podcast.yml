@@ -24,9 +24,9 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
-      - name: Install dependencies and CJK fonts
+      - name: Install dependencies, FFmpeg, and CJK fonts
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg
           pip install -r requirements.txt
 
       - name: Generate Today's Bilingual Episode & RSS Feed
@@ -53,3 +53,15 @@ jobs:
             git commit -m "chore(podcast): publish episode $(date +'%Y-%m-%d')"
             git push
           fi
+
+      - name: Generate & Upload Daily YouTube Short (0 bytes committed to Git)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python publish_youtube_short.py
