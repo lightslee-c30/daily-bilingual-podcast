@@ -1,160 +1,172 @@
 {
   "date": "2026-12-23",
-  "episode_title": "今日雙語知識秀：深海神祕海底森林、八田與一水利奇蹟，還有九九乘法表的心算超能力！",
-  "episode_summary": "本集收錄：1. 海底深處竟然藏著古代森林變成的大堡礁！2. 台灣課本必學的嘉南大圳與烏山頭水庫奇蹟。3. 為什麼說中文背九九乘法表是地表最強的數學外掛？快來聽李子和小蜜輕鬆聊科學與歷史！",
-  "cover_prompt": "2D cartoon storybook illustration of a friendly engineer in a hard hat standing next to a huge sparkling water reservoir with cute little fish swimming around.",
+  "episode_title": "今日雙語知識秀：外星奇幻極光與強大磁場、台灣水果王國的氣候魔法，還有歷史大翻車成語大解密！",
+  "episode_summary": "本集節目精選三個超有趣知識：1. 探索遙遠太陽系外行星如何像地球一樣發出美麗的極光；2. 揭開台灣身為水果王國的氣候與高山魔法；3. 帶你認識淝水之戰中流傳千古的有趣成語！適合11歲小孩與家長一起收聽。",
+  "cover_prompt": "2D cartoon storybook illustration of a bright glowing purple exoplanet with sparkling northern lights in deep space",
   "cover_filename": "2026-12-23.jpg",
   "transcript_vtt": "2026-12-23.vtt",
   "used_topic_ids": [
-    "rss:Good News Network:0:Ancient Forests Swal",
-    "textbook_subject_analyzer_104a2072",
-    "textbook_subject_analyzer_4650434a"
+    "rss:Science News Explores:1:A planet beyond our ",
+    "textbook_subject_analyzer_6b33a173",
+    "textbook_subject_analyzer_c2e5ca37"
   ],
   "selected_links": [
     {
-      "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
-      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/"
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow"
     },
     {
-      "title": "八田與一與嘉南大圳：把看天田變成台灣最大穀倉的水利奇蹟",
+      "title": "台灣為什麼是水果王國",
       "url": ""
     },
     {
-      "title": "九九乘法表：為什麼亞洲小孩心算這麼快，歐美小孩還要按計算機？",
+      "title": "草木皆兵與風聲鶴唳成語故事",
       "url": ""
     }
   ],
   "segments": [
     {
       "speaker": "A",
-      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們要探索三個超酷的大秘密！",
-      "en": "Hi everyone, I am Lee! Today Mia and I have three super cool secrets for you!",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們要帶大家去外太空看極光！",
+      "en": "Hi everyone, I am Lee! Today Mia and I will take you to space to see auroras!",
       "speaker_name": "李子 (Lee)"
     },
     {
       "speaker": "B",
-      "zh": "哇....聽起來今天的故事聽完，我們在學校一定會變成最聰明的小達人噢！",
-      "en": "Wow! These stories will make us the smartest kids at school today!",
+      "zh": "哇!!!!外太空也有漂亮的極光可以看嗎？那是不是要穿很厚的太空衣？",
+      "en": "Wow! Can we see beautiful auroras in outer space too?",
       "speaker_name": "小蜜 (Mia)"
     },
     {
       "speaker": "A",
-      "zh": "沒錯，首先我們要帶大家潛入深海，去看一個讓科學家都嚇一大跳的超神奇海底大森林！",
-      "en": "First, we dive deep under the sea to see a magical ancient forest.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "你一定覺得樹木只能長在陸地上對不對？其實很久以前，有些陸地森林被海水淹沒了，變成海底泥炭礁！",
-      "en": "Trees only grow on land, right? But long ago, some land forests sank under the sea.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "這些沉在海底的老樹木沒有爛掉，反而變成魚蝦和海洋生物最喜歡住的豪華五星級大飯店！",
-      "en": "These underwater trees did not rot. They became cozy homes for many sea animals.",
+      "zh": "咳咳，沒錯，科學家最近在很遠的氣體星球發現，那裡有超級強大的磁場，會發出神奇的無線電波！",
+      "en": "Scientists found a gas planet far away with a super strong magnetic field!",
       "speaker_name": "李子 (Lee)"
     },
     {
       "speaker": "B",
-      "zh": "哇!!!!我也好想去海底森林參觀，順便找可愛的小魚一起玩捉迷藏噢！",
-      "en": "Wow! I want to visit the undersea forest and play hide and seek with cute fish.",
+      "zh": "呃....所以這顆星球就像是一個巨大又會發光的夜燈喽？",
+      "en": "Uh... so this planet is like a huge glowing night light?",
       "speaker_name": "小蜜 (Mia)"
     },
     {
       "speaker": "A",
-      "zh": "哈哈，想得美喔，那裡水壓很大又很黑，你只能在旁邊跟鯊魚打招呼啦！",
-      "en": "Haha, the water down there is very deep and dark!",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "所以科學家覺得，海底搞不好還藏著更多這種神奇的小祕密等著我們去發現喔！",
-      "en": "So scientists think there are many more hidden secrets waiting to be found.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "接著第二個秘密，我們要回到台灣的小學社會課本，講一個超厲害的水利大工程！",
-      "en": "Next, let us talk about a super cool water project in Taiwan's history.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "一百年前的嘉南平原以前是只能靠天吃飯的看天田，夏天常淹水，冬天乾到泥土都裂開了！",
-      "en": "Long ago, the farmlands had no steady water. They were very dry in winter.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "後來日本工程師八田與一帶領大家花了十年，建造了烏山頭水庫和一萬六千公里的超長水圳！",
-      "en": "Then engineer Yoichi Hatta built a huge reservoir and long water channels.",
+      "zh": "哈哈，差不多是這樣！當太空中的能量撞擊磁場時，就會像地球一樣閃爍漂亮的綠色光芒。",
+      "en": "When energy hits the magnetic field, it shines like green lights on Earth.",
       "speaker_name": "李子 (Lee)"
     },
     {
       "speaker": "B",
-      "zh": "呃....一萬六千公里長？這水圳簡直可以繞地球好幾圈了吧！",
-      "en": "Uh... sixteen thousand kilometers? That is super long!",
+      "zh": "咦？！那外星人如果晚上在外面散步，一定覺得超酷又不用開手電筒！",
+      "en": "Huh? Aliens do not need flashlights for a night walk!",
       "speaker_name": "小蜜 (Mia)"
     },
     {
       "speaker": "A",
-      "zh": "咳咳，沒錯，而且從空中看下去，烏山頭水庫長得超像一株漂亮的綠色珊瑚呢！",
-      "en": "Ahem, yes! From the sky, the reservoir looks just like a green coral.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "這個偉大的工程把荒地變成了台灣最大的米倉，讓農民伯伯再也不用擔心沒有水灌溉了！",
-      "en": "This big project helped farmers grow lots of food for everyone.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "最後第三個秘密，我們要來聊聊每天寫數學作業都會用到的九九乘法表！",
-      "en": "Finally, let us talk about the multiplication table we use in math class.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "你有沒有發現，我們背七八五十六的時候，嘴巴只要動一下，不到一秒鐘就背完了！",
-      "en": "Have you noticed how fast we can say our math times tables in Chinese?",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "可是外國人背乘法表要說 seven times eight equals fifty-six，音節長了好幾倍呢！",
-      "en": "But saying it in English takes a lot more time and longer words.",
+      "zh": "沒錯，宇宙中真的充滿各種讓人驚奇的酷炫能量，讓我們用簡單的英文記住這個神奇發現：The planet glows in space.",
+      "en": "The planet glows in space.",
       "speaker_name": "李子 (Lee)"
     },
     {
       "speaker": "B",
-      "zh": "哇...原來我們講中文不小心開了這麼厲害的數學外掛噢！",
-      "en": "Wow... so speaking Chinese is like having a superpower for math!",
+      "zh": "哇...外太空發光真的太酷了噢！",
+      "en": "Wow... glowing in outer space is so cool!",
       "speaker_name": "小蜜 (Mia)"
     },
     {
       "speaker": "A",
-      "zh": "哈哈，對啊，這就是為什麼外國人看到我們不用計算機就能算錢，會覺得超不可思議！",
-      "en": "Haha, yes! That is why foreigners are amazed when we do mental math so fast.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "所以中文母語就是我們最好用的數學超能力，大家上數學課要更有信心喔！",
-      "en": "So your language is a great tool for doing fast math every day.",
-      "speaker_name": "李子 (Lee)"
-    },
-    {
-      "speaker": "A",
-      "zh": "今天的雙語知識秀是不是超好玩又學到好多新知識呢？我們下次見喽！",
-      "en": "Did you enjoy our fun science and history show today? See you next time!",
+      "zh": "接下來的第二個主題，我們要來聊聊台灣為什麼是超厲害的水果王國！",
+      "en": "Next, let us talk about why Taiwan is a super fruit kingdom!",
       "speaker_name": "李子 (Lee)"
     },
     {
       "speaker": "B",
-      "zh": "拜拜喽！大家明天上學記得跟同學分享海底森林的故事噢！",
-      "en": "Bye bye! Remember to share these cool stories with your friends!",
+      "zh": "耶！我最愛吃香甜的金鑽鳳梨跟芒果了，每次吃都覺得幸福到轉圈圈！",
+      "en": "Yay! I love eating sweet pineapples and mangoes every single day!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，你知道台灣雖然面積不大，但因為有很高的山，所以從平地到高山有不同的氣候魔法！",
+      "en": "Taiwan has high mountains, so it has different climates for growing fruits.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....難怪我們在平地可以吃熱帶水果，上山還能吃到好吃的蘋果跟水蜜桃！",
+      "en": "Uh... no wonder we can eat tropical fruit down here and apples on high mountains!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "完全答對！再加上農夫叔叔超強的農業改良技術，讓大家一年四季都有吃不完的美味水果。",
+      "en": "Yes! Smart farming technology helps grow delicious fruits all year round.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "欸...所以台灣簡直就是水果的天堂喽？",
+      "en": "So Taiwan is basically a fruit paradise!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，我們用一句簡單的英文來記住這個特色：Taiwan grows sweet tropical fruit.",
+      "en": "Taiwan grows sweet tropical fruit.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!聽完肚子都覺得好餓噢！",
+      "en": "Wow! Hearing this makes me feel so hungry.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題，我們要回到國語課本裡，來看看一場超級搞笑又刺激的古代歷史大戰！",
+      "en": "Finally, let us look at a funny and exciting historical battle in textbooks!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！歷史課本裡的大戰該不會也有像卡通一樣好笑的橋段吧？",
+      "en": "Huh? Are there funny stories in our history textbook too?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，真的有！在東晉的淝水之戰中，落敗逃跑的軍隊實在太害怕了，竟然把山上的草木都當成敵人！",
+      "en": "In an ancient war, a scared losing army thought bushes were enemy soldiers!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....連花草樹木都怕成這樣，這膽子也太小了吧？",
+      "en": "Uh... they were so scared of plants and trees?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，對啊！他們甚至連聽到風吹和鶴叫聲都嚇得半死，直接貢獻了草木皆兵跟風聲鶴唳這兩個成語！",
+      "en": "Yes! Hearing wind and birds made them panic, creating famous Chinese idioms.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...原來成語是這樣來的，下次考試我絕對不會忘記這題了噢！",
+      "en": "Wow... so that is how idioms start! I will never forget this for tests.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "太棒了，我們一起用一句簡單的英文為今天節目做個結尾：History is full of fun stories.",
+      "en": "History is full of fun stories.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "今天的故事真的超級好玩，我們下次見喽！",
+      "en": "Today stories are so fun, see you next time!",
       "speaker_name": "小蜜 (Mia)"
     }
   ],
@@ -164,400 +176,436 @@
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們要探索三個超酷的大秘密！",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們要帶大家去外太空看極光！",
       "start_ms": 288.0,
-      "end_ms": 9096.0
+      "end_ms": 8472.0
     },
     {
       "segment_index": 0,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Hi everyone, I am Lee! Today Mia and I have three super cool secrets for you!",
-      "start_ms": 9480.0,
-      "end_ms": 15744.0
+      "text": "Hi everyone, I am Lee! Today Mia and I will take you to space to see auroras!",
+      "start_ms": 8856.0,
+      "end_ms": 15600.0
     },
     {
       "segment_index": 1,
       "lang": "zh",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "哇....聽起來今天的故事聽完，我們在學校一定會變成最聰明的小達人噢！",
-      "start_ms": 16224.0,
-      "end_ms": 23640.0
+      "text": "哇!!!!外太空也有漂亮的極光可以看嗎？那是不是要穿很厚的太空衣？",
+      "start_ms": 16080.0,
+      "end_ms": 22824.0
     },
     {
       "segment_index": 1,
       "lang": "en",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "Wow! These stories will make us the smartest kids at school today!",
-      "start_ms": 24024.0,
-      "end_ms": 28920.0
+      "text": "Wow! Can we see beautiful auroras in outer space too?",
+      "start_ms": 23208.0,
+      "end_ms": 27888.0
     },
     {
       "segment_index": 2,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "沒錯，首先我們要帶大家潛入深海，去看一個讓科學家都嚇一大跳的超神奇海底大森林！",
-      "start_ms": 29400.0,
-      "end_ms": 39000.0
+      "text": "咳咳，沒錯，科學家最近在很遠的氣體星球發現，那裡有超級強大的磁場，會發出神奇的無線電波！",
+      "start_ms": 28368.0,
+      "end_ms": 38280.0
     },
     {
       "segment_index": 2,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "First, we dive deep under the sea to see a magical ancient forest.",
-      "start_ms": 39384.0,
-      "end_ms": 45408.0
+      "text": "Scientists found a gas planet far away with a super strong magnetic field!",
+      "start_ms": 38664.0,
+      "end_ms": 44760.0
     },
     {
       "segment_index": 3,
       "lang": "zh",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "你一定覺得樹木只能長在陸地上對不對？其實很久以前，有些陸地森林被海水淹沒了，變成海底泥炭礁！",
-      "start_ms": 46080.0,
-      "end_ms": 57600.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....所以這顆星球就像是一個巨大又會發光的夜燈喽？",
+      "start_ms": 45240.0,
+      "end_ms": 52224.0
     },
     {
       "segment_index": 3,
       "lang": "en",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "Trees only grow on land, right? But long ago, some land forests sank under the sea.",
-      "start_ms": 57984.0,
-      "end_ms": 64128.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... so this planet is like a huge glowing night light?",
+      "start_ms": 52608.0,
+      "end_ms": 56760.0
     },
     {
       "segment_index": 4,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "這些沉在海底的老樹木沒有爛掉，反而變成魚蝦和海洋生物最喜歡住的豪華五星級大飯店！",
-      "start_ms": 64800.0,
-      "end_ms": 73920.0
+      "text": "哈哈，差不多是這樣！當太空中的能量撞擊磁場時，就會像地球一樣閃爍漂亮的綠色光芒。",
+      "start_ms": 57240.0,
+      "end_ms": 65136.0
     },
     {
       "segment_index": 4,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "These underwater trees did not rot. They became cozy homes for many sea animals.",
-      "start_ms": 74304.0,
-      "end_ms": 80712.0
+      "text": "When energy hits the magnetic field, it shines like green lights on Earth.",
+      "start_ms": 65520.0,
+      "end_ms": 71184.0
     },
     {
       "segment_index": 5,
       "lang": "zh",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "哇!!!!我也好想去海底森林參觀，順便找可愛的小魚一起玩捉迷藏噢！",
-      "start_ms": 81192.0,
-      "end_ms": 88128.0
+      "text": "咦？！那外星人如果晚上在外面散步，一定覺得超酷又不用開手電筒！",
+      "start_ms": 71664.0,
+      "end_ms": 78288.0
     },
     {
       "segment_index": 5,
       "lang": "en",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "Wow! I want to visit the undersea forest and play hide and seek with cute fish.",
-      "start_ms": 88512.0,
-      "end_ms": 94728.0
+      "text": "Huh? Aliens do not need flashlights for a night walk!",
+      "start_ms": 78672.0,
+      "end_ms": 82992.0
     },
     {
       "segment_index": 6,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "哈哈，想得美喔，那裡水壓很大又很黑，你只能在旁邊跟鯊魚打招呼啦！",
-      "start_ms": 95208.0,
-      "end_ms": 102528.0
+      "text": "沒錯，宇宙中真的充滿各種讓人驚奇的酷炫能量，讓我們用簡單的英文記住這個神奇發現：The planet glows in space.",
+      "start_ms": 83472.0,
+      "end_ms": 94320.0
     },
     {
       "segment_index": 6,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Haha, the water down there is very deep and dark!",
-      "start_ms": 102912.0,
-      "end_ms": 107304.0
+      "text": "The planet glows in space.",
+      "start_ms": 94704.0,
+      "end_ms": 97200.0
     },
     {
       "segment_index": 7,
       "lang": "zh",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "所以科學家覺得，海底搞不好還藏著更多這種神奇的小祕密等著我們去發現喔！",
-      "start_ms": 107976.0,
-      "end_ms": 116112.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...外太空發光真的太酷了噢！",
+      "start_ms": 97680.0,
+      "end_ms": 100848.0
     },
     {
       "segment_index": 7,
       "lang": "en",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "So scientists think there are many more hidden secrets waiting to be found.",
-      "start_ms": 116496.0,
-      "end_ms": 121656.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... glowing in outer space is so cool!",
+      "start_ms": 101232.0,
+      "end_ms": 104760.0
     },
     {
       "segment_index": 8,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "接著第二個秘密，我們要回到台灣的小學社會課本，講一個超厲害的水利大工程！",
-      "start_ms": 122328.0,
-      "end_ms": 130128.0
+      "text": "接下來的第二個主題，我們要來聊聊台灣為什麼是超厲害的水果王國！",
+      "start_ms": 105240.0,
+      "end_ms": 111384.0
     },
     {
       "segment_index": 8,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Next, let us talk about a super cool water project in Taiwan's history.",
-      "start_ms": 130512.0,
-      "end_ms": 136176.0
+      "text": "Next, let us talk about why Taiwan is a super fruit kingdom!",
+      "start_ms": 111768.0,
+      "end_ms": 116136.0
     },
     {
       "segment_index": 9,
       "lang": "zh",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "一百年前的嘉南平原以前是只能靠天吃飯的看天田，夏天常淹水，冬天乾到泥土都裂開了！",
-      "start_ms": 136848.0,
-      "end_ms": 146496.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "耶！我最愛吃香甜的金鑽鳳梨跟芒果了，每次吃都覺得幸福到轉圈圈！",
+      "start_ms": 116616.0,
+      "end_ms": 124728.0
     },
     {
       "segment_index": 9,
       "lang": "en",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "Long ago, the farmlands had no steady water. They were very dry in winter.",
-      "start_ms": 146880.0,
-      "end_ms": 152976.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Yay! I love eating sweet pineapples and mangoes every single day!",
+      "start_ms": 125112.0,
+      "end_ms": 130608.0
     },
     {
       "segment_index": 10,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "後來日本工程師八田與一帶領大家花了十年，建造了烏山頭水庫和一萬六千公里的超長水圳！",
-      "start_ms": 153648.0,
-      "end_ms": 163464.0
+      "text": "呵呵，你知道台灣雖然面積不大，但因為有很高的山，所以從平地到高山有不同的氣候魔法！",
+      "start_ms": 131088.0,
+      "end_ms": 139344.0
     },
     {
       "segment_index": 10,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Then engineer Yoichi Hatta built a huge reservoir and long water channels.",
-      "start_ms": 163848.0,
-      "end_ms": 169608.0
+      "text": "Taiwan has high mountains, so it has different climates for growing fruits.",
+      "start_ms": 139728.0,
+      "end_ms": 144576.0
     },
     {
       "segment_index": 11,
       "lang": "zh",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "呃....一萬六千公里長？這水圳簡直可以繞地球好幾圈了吧！",
-      "start_ms": 170088.0,
-      "end_ms": 178032.0
+      "text": "呃....難怪我們在平地可以吃熱帶水果，上山還能吃到好吃的蘋果跟水蜜桃！",
+      "start_ms": 145056.0,
+      "end_ms": 152424.0
     },
     {
       "segment_index": 11,
       "lang": "en",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "Uh... sixteen thousand kilometers? That is super long!",
-      "start_ms": 178416.0,
-      "end_ms": 182952.0
+      "text": "Uh... no wonder we can eat tropical fruit down here and apples on high mountains!",
+      "start_ms": 152808.0,
+      "end_ms": 158544.0
     },
     {
       "segment_index": 12,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "咳咳，沒錯，而且從空中看下去，烏山頭水庫長得超像一株漂亮的綠色珊瑚呢！",
-      "start_ms": 183432.0,
-      "end_ms": 191712.0
+      "text": "完全答對！再加上農夫叔叔超強的農業改良技術，讓大家一年四季都有吃不完的美味水果。",
+      "start_ms": 159024.0,
+      "end_ms": 167280.0
     },
     {
       "segment_index": 12,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Ahem, yes! From the sky, the reservoir looks just like a green coral.",
-      "start_ms": 192096.0,
-      "end_ms": 198384.0
+      "text": "Yes! Smart farming technology helps grow delicious fruits all year round.",
+      "start_ms": 167664.0,
+      "end_ms": 174024.0
     },
     {
       "segment_index": 13,
       "lang": "zh",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "這個偉大的工程把荒地變成了台灣最大的米倉，讓農民伯伯再也不用擔心沒有水灌溉了！",
-      "start_ms": 199056.0,
-      "end_ms": 207024.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "欸...所以台灣簡直就是水果的天堂喽？",
+      "start_ms": 174504.0,
+      "end_ms": 178728.0
     },
     {
       "segment_index": 13,
       "lang": "en",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "This big project helped farmers grow lots of food for everyone.",
-      "start_ms": 207408.0,
-      "end_ms": 211728.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "So Taiwan is basically a fruit paradise!",
+      "start_ms": 179112.0,
+      "end_ms": 183024.0
     },
     {
       "segment_index": 14,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "最後第三個秘密，我們要來聊聊每天寫數學作業都會用到的九九乘法表！",
-      "start_ms": 212400.0,
-      "end_ms": 219624.0
+      "text": "沒錯，我們用一句簡單的英文來記住這個特色：Taiwan grows sweet tropical fruit.",
+      "start_ms": 183504.0,
+      "end_ms": 190368.0
     },
     {
       "segment_index": 14,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Finally, let us talk about the multiplication table we use in math class.",
-      "start_ms": 220008.0,
-      "end_ms": 224808.0
+      "text": "Taiwan grows sweet tropical fruit.",
+      "start_ms": 190752.0,
+      "end_ms": 193704.0
     },
     {
       "segment_index": 15,
       "lang": "zh",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "你有沒有發現，我們背七八五十六的時候，嘴巴只要動一下，不到一秒鐘就背完了！",
-      "start_ms": 225480.0,
-      "end_ms": 232752.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!聽完肚子都覺得好餓噢！",
+      "start_ms": 194184.0,
+      "end_ms": 198432.0
     },
     {
       "segment_index": 15,
       "lang": "en",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "Have you noticed how fast we can say our math times tables in Chinese?",
-      "start_ms": 233136.0,
-      "end_ms": 237984.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Hearing this makes me feel so hungry.",
+      "start_ms": 198816.0,
+      "end_ms": 203352.0
     },
     {
       "segment_index": 16,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "可是外國人背乘法表要說 seven times eight equals fifty-six，音節長了好幾倍呢！",
-      "start_ms": 238656.0,
-      "end_ms": 246600.0
+      "text": "最後第三個主題，我們要回到國語課本裡，來看看一場超級搞笑又刺激的古代歷史大戰！",
+      "start_ms": 203832.0,
+      "end_ms": 211608.0
     },
     {
       "segment_index": 16,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "But saying it in English takes a lot more time and longer words.",
-      "start_ms": 246984.0,
-      "end_ms": 251760.0
+      "text": "Finally, let us look at a funny and exciting historical battle in textbooks!",
+      "start_ms": 211992.0,
+      "end_ms": 217992.0
     },
     {
       "segment_index": 17,
       "lang": "zh",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "哇...原來我們講中文不小心開了這麼厲害的數學外掛噢！",
-      "start_ms": 252240.0,
-      "end_ms": 257784.0
+      "text": "咦？！歷史課本裡的大戰該不會也有像卡通一樣好笑的橋段吧？",
+      "start_ms": 218472.0,
+      "end_ms": 224664.0
     },
     {
       "segment_index": 17,
       "lang": "en",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "Wow... so speaking Chinese is like having a superpower for math!",
-      "start_ms": 258168.0,
-      "end_ms": 263040.0
+      "text": "Huh? Are there funny stories in our history textbook too?",
+      "start_ms": 225048.0,
+      "end_ms": 229440.0
     },
     {
       "segment_index": 18,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "哈哈，對啊，這就是為什麼外國人看到我們不用計算機就能算錢，會覺得超不可思議！",
-      "start_ms": 263520.0,
-      "end_ms": 271080.0
+      "text": "咳咳，真的有！在東晉的淝水之戰中，落敗逃跑的軍隊實在太害怕了，竟然把山上的草木都當成敵人！",
+      "start_ms": 229920.0,
+      "end_ms": 238728.0
     },
     {
       "segment_index": 18,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Haha, yes! That is why foreigners are amazed when we do mental math so fast.",
-      "start_ms": 271464.0,
-      "end_ms": 277272.0
+      "text": "In an ancient war, a scared losing army thought bushes were enemy soldiers!",
+      "start_ms": 239112.0,
+      "end_ms": 245112.0
     },
     {
       "segment_index": 19,
       "lang": "zh",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "所以中文母語就是我們最好用的數學超能力，大家上數學課要更有信心喔！",
-      "start_ms": 277944.0,
-      "end_ms": 285528.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....連花草樹木都怕成這樣，這膽子也太小了吧？",
+      "start_ms": 245592.0,
+      "end_ms": 251448.0
     },
     {
       "segment_index": 19,
       "lang": "en",
-      "speaker": "A",
-      "speaker_name": "李子 (Lee)",
-      "text": "So your language is a great tool for doing fast math every day.",
-      "start_ms": 285912.0,
-      "end_ms": 290280.0
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... they were so scared of plants and trees?",
+      "start_ms": 251832.0,
+      "end_ms": 255192.0
     },
     {
       "segment_index": 20,
       "lang": "zh",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "今天的雙語知識秀是不是超好玩又學到好多新知識呢？我們下次見喽！",
-      "start_ms": 290952.0,
-      "end_ms": 296664.0
+      "text": "哈哈，對啊！他們甚至連聽到風吹和鶴叫聲都嚇得半死，直接貢獻了草木皆兵跟風聲鶴唳這兩個成語！",
+      "start_ms": 255672.0,
+      "end_ms": 264888.0
     },
     {
       "segment_index": 20,
       "lang": "en",
       "speaker": "A",
       "speaker_name": "李子 (Lee)",
-      "text": "Did you enjoy our fun science and history show today? See you next time!",
-      "start_ms": 297048.0,
-      "end_ms": 302304.0
+      "text": "Yes! Hearing wind and birds made them panic, creating famous Chinese idioms.",
+      "start_ms": 265272.0,
+      "end_ms": 272016.0
     },
     {
       "segment_index": 21,
       "lang": "zh",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "拜拜喽！大家明天上學記得跟同學分享海底森林的故事噢！",
-      "start_ms": 302784.0,
-      "end_ms": 307632.0
+      "text": "哇...原來成語是這樣來的，下次考試我絕對不會忘記這題了噢！",
+      "start_ms": 272496.0,
+      "end_ms": 277536.0
     },
     {
       "segment_index": 21,
       "lang": "en",
       "speaker": "B",
       "speaker_name": "小蜜 (Mia)",
-      "text": "Bye bye! Remember to share these cool stories with your friends!",
-      "start_ms": 308016.0,
-      "end_ms": 312384.0
+      "text": "Wow... so that is how idioms start! I will never forget this for tests.",
+      "start_ms": 277920.0,
+      "end_ms": 282984.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "太棒了，我們一起用一句簡單的英文為今天節目做個結尾：History is full of fun stories.",
+      "start_ms": 283464.0,
+      "end_ms": 290400.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "History is full of fun stories.",
+      "start_ms": 290784.0,
+      "end_ms": 293496.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "今天的故事真的超級好玩，我們下次見喽！",
+      "start_ms": 293976.0,
+      "end_ms": 297336.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Today stories are so fun, see you next time!",
+      "start_ms": 297720.0,
+      "end_ms": 301728.0
     }
   ],
   "mp3_filename": "2026-12-23.mp3",
-  "file_size": 1879304,
-  "duration_seconds": 313,
-  "pub_date_rfc2822": "Wed, 23 Dec 2026 03:13:14 +0000"
+  "file_size": 1815456,
+  "duration_seconds": 302,
+  "pub_date_rfc2822": "Wed, 23 Dec 2026 07:28:33 +0000"
 }

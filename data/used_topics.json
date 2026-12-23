@@ -752,5 +752,55 @@
     "episode_title": "今日雙語知識秀：深海神祕海底森林、八田與一水利奇蹟，還有九九乘法表的心算超能力！",
     "moved_at_utc": "2026-12-23T03:13:14.814013+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_6b33a173",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小中年級",
+    "title": "台灣為什麼是「水果王國」？從海拔零公尺到三千公尺的氣候魔法",
+    "summary": "台灣雖然面積小，卻因為高山林立涵蓋熱帶、亞熱帶到溫帶氣候，平地種芒果鳳梨釋迦、山坡種茶葉、梨山和武陵農場還能種出脆甜水蜜桃與蘋果，再加上農改場超強育種技術，一年四季水果吃不完。",
+    "talking_points": [
+      "台灣蓮霧、釋迦跟金鑽鳳梨的甜度常讓外國觀光客吃到懷疑人生",
+      "你知道「釋迦」名字是因為外表長得像釋迦牟尼佛的頭嗎？"
+    ],
+    "english_keywords": [
+      "altitude",
+      "agricultural breeding",
+      "tropical fruit"
+    ],
+    "priority": 86,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-23",
+    "episode_title": "今日雙語知識秀：外星奇幻極光與強大磁場、台灣水果王國的氣候魔法，還有歷史大翻車成語大解密！",
+    "moved_at_utc": "2026-12-23T07:28:33.958316+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_c2e5ca37",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "國語文",
+    "grade": "國小中年級",
+    "title": "「草木皆兵」與「風聲鶴唳」：一場歷史戰役竟然一口氣創造了四個成語！",
+    "summary": "東晉淝水之戰以少勝多，前秦符堅率號稱百萬大軍南下，戰前驕傲說「投鞭斷流」，戰敗逃亡時看到山上草木以為全是敵兵（草木皆兵），連聽到風聲跟白鶴叫聲都嚇破膽（風聲鶴唳），成為心理崩潰的經典寫照。",
+    "talking_points": [
+      "一個超大型歷史翻車現場，直接幫全體小學生貢獻了四題成語必考題",
+      "「東山再起」的主角謝安也是同一場戰役的淡定指揮官，邊下棋邊贏戰爭"
+    ],
+    "english_keywords": [
+      "paranoia",
+      "underdog victory",
+      "historical idiom"
+    ],
+    "priority": 85,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-23",
+    "episode_title": "今日雙語知識秀：外星奇幻極光與強大磁場、台灣水果王國的氣候魔法，還有歷史大翻車成語大解密！",
+    "moved_at_utc": "2026-12-23T07:28:33.958316+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
