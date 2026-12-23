@@ -702,5 +702,55 @@
     "episode_title": "今日雙語知識秀：水上太陽能漂浮大發明、貓咪空中翻正的超狂物理，還有眼睛眨眼的大秘密！",
     "moved_at_utc": "2026-12-22T03:45:53.270218+00:00",
     "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_104a2072",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "社會科",
+    "grade": "國小高年級",
+    "title": "八田與一與嘉南大圳：把「看天田」變成台灣最大穀倉的水利奇蹟",
+    "summary": "一百年前嘉南平原因為降雨不均，夏天淹大水、冬天乾到裂開，農民只能靠天吃飯。日本技師八田與一耗時十年打造烏山頭水庫與一萬六千公里水圳，搭配「三年輪作制」，讓嘉南平原搖身一變成為全台最富饒的稻米產區。",
+    "talking_points": [
+      "烏山頭水庫從空中看像一株珊瑚，所以又叫「珊瑚潭」",
+      "什麼是「三年輪作制」？水稻、甘蔗、雜糧輪流供水超聰明"
+    ],
+    "english_keywords": [
+      "irrigation",
+      "reservoir",
+      "crop rotation"
+    ],
+    "priority": 88,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531108+00:00",
+    "used_date": "2026-12-23",
+    "episode_title": "今日雙語知識秀：深海神祕海底森林、八田與一水利奇蹟，還有九九乘法表的心算超能力！",
+    "moved_at_utc": "2026-12-23T03:13:14.814013+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
+  },
+  {
+    "topic_id": "textbook_subject_analyzer_4650434a",
+    "analyzer": "textbook_subject_analyzer",
+    "category": "台灣國小教科書重溫",
+    "subject": "數學與生活",
+    "grade": "國小高年級",
+    "title": "九九乘法表：為什麼亞洲小孩心算這麼快，歐美小孩還要按計算機？",
+    "summary": "中文數字每個音節都只有一個字，「七八五十六」唸起來像順口溜不到一秒就背完；但英文發音是 seven times eight equals fifty-six，音節長達三倍，記憶工作負荷完全不同！原來中文母語自帶數學外掛。",
+    "talking_points": [
+      "這就是為什麼外國人看到台灣店員不用計算機直接心算找錢會目瞪口呆",
+      "古早中國戰國時代的竹簡上就已經寫著九九乘法表了"
+    ],
+    "english_keywords": [
+      "multiplication table",
+      "mental math",
+      "syllable"
+    ],
+    "priority": 92,
+    "origin": "seed",
+    "created_at_utc": "2026-12-01T06:28:00.531676+00:00",
+    "used_date": "2026-12-23",
+    "episode_title": "今日雙語知識秀：深海神祕海底森林、八田與一水利奇蹟，還有九九乘法表的心算超能力！",
+    "moved_at_utc": "2026-12-23T03:13:14.814013+00:00",
+    "source_prepared_file": "prepared_textbook_topics.json"
   }
 ]
