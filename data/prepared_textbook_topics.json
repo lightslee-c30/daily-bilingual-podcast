@@ -1470,27 +1470,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_b7f54c96",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "數學與生活",
-    "grade": "國小高年級",
-    "title": "「雞兔同籠」大魔王：為什麼古人要把雞跟兔子關在同一個籠子裡？",
-    "summary": "每個台灣小學生都被「籠子裡共有 35 個頭、94 隻腳，請問雞兔各有幾隻」折磨過！這題其實出自一千五百年前的《孫子算經》，用「叫所有動物抬起兩隻腳」的想像法，不用代數方程式十秒就能心算出來！",
-    "talking_points": [
-      "讓全部動物起立舉起兩隻腳，剩下站在地上的腳除以二就是兔子數量！",
-      "小時候總忍不住想吐槽：你既然都數了 94 隻腳，幹嘛不直接看幾隻雞就好？"
-    ],
-    "english_keywords": [
-      "math puzzle",
-      "logic",
-      "equation"
-    ],
-    "priority": 94,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_fb72c0f2",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",
