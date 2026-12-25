@@ -1827,27 +1827,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_840edf82",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "自然科學",
-    "grade": "國小中年級",
-    "title": "為什麼爆米花受熱會「砰」一聲開花，普通玉米卻只會烤焦？",
-    "summary": "爆米花用的特殊玉米外殼極度堅硬密封，內部含有一點水分與澱粉。加熱到攝氏 180 度時內部水分變成高壓水蒸氣，終於撐破硬殼瞬間把澱粉吹成蓬鬆泡泡，體積直接暴增 30 倍！",
-    "talking_points": [
-      "每一顆爆米花其實都是一顆迷你高壓鍋炸彈",
-      "電影院爆米花成本超低卻賣超貴，順便呼應社會科的商業利潤"
-    ],
-    "english_keywords": [
-      "popcorn",
-      "steam pressure",
-      "starch"
-    ],
-    "priority": 86,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_5ce8bbd6",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",

@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-25",
+  "episode_title": "今日雙語知識秀：漢江水 otter 大回歸、南極企鵝看聖誕話劇，以及爆米花變身的酷奇蹟！",
+  "episode_summary": "本集收錄：1. 首爾漢江睽違三十年迎來歐亞水獺大回歸。 2. 南極小島自製薑餅船屋，聖誕節籌演耶穌誕生劇給企鵝看。 3. 國小自然課重溫爆米花為什麼受熱會砰一聲開花的科學秘密。",
+  "cover_prompt": "2D cartoon storybook illustration of a cute chubby Eurasian river otter swimming happily in a sparkling blue river with green trees",
+  "cover_filename": "2026-12-25.jpg",
+  "transcript_vtt": "2026-12-25.vtt",
+  "used_topic_ids": [
+    "rss:Good News Network:1:Seoul Sees Return of",
+    "gnews:南極小島自製薑餅船屋聖誕籌演耶穌",
+    "textbook_subject_analyzer_840edf82"
+  ],
+  "selected_links": [
+    {
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
+    },
+    {
+      "title": "南極小島自製薑餅船屋 聖誕籌演耶穌誕生劇給千隻企鵝看",
+      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQRVpqRWxtcU5kUktGUXNhYXVYVEtWSVVHMFlKZnZmRloyZHlrT3pqMEtjNDE5bWxvRUJaUUpYWGFrdDI2SnlWSUloelg5UkdqeG9UMmdYT1VzQ2lxaDZRaDdUN2gzWVhaZktfUmM4VW5lQzQwMVpvWUZ4NXdmbmU2czVyVW9nT2RSdFJmc3JWY3pPMWpDYXhMY3dZRkp6bEdoSXE0VEU0SmwwMFBSRXZVajY4SmRCWU5BUWVEWUhZeTA4WGdyMFJ2ODBUQnljWGlDZ1FhbUoyRUFiWUgwVjNCc091cnp3d3pTYzhsSnRBZjFNa0lqbl9GQXVGdDF1NDQ2d3U1VHVSc2s3ajVINk5tNFlOSjdadEpJOXAxalhGWXFGS21MUm82di1aanVWUi1vTWU1VEdGRW12bDFTTHgyTjVtczM1RHJ4ZWtYMW13OUlhM3I0R1RXSEw1dEdVUzNqX3RsSkE4TUpRaXZ6WGVHc0RiWkNsSXhzeXpPS0ltTk81bllzTXVhRE5WSnVRR3YtTkZKcy1ERW1BU1RlbU9qZW41VQ?oc=5"
+    },
+    {
+      "title": "為什麼爆米花受熱會「砰」一聲開花，普通玉米卻只會烤焦？",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們準備了三個超好玩的新鮮話題要告訴大家！",
+      "en": "Hi everyone, I am Lee! Today Mia and I have three super fun topics for you.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....聖誕節還沒過完，我已經準備好聽更多酷故事喽！",
+      "en": "Wow! Christmas is not over, and I am ready for cool stories!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，那我們的第一站要飛到南韓首爾的漢江，那裡竟然發生了一件超神奇的動物大回歸！",
+      "en": "Haha! First, let us go to Seoul in South Korea for a cool animal surprise.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！難道是有人把寵物狗弄丟在河邊嗎？",
+      "en": "Huh? Did someone lose a pet dog by the river?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，才不是呢！是野生的小動物歐亞水獺，在離開漢江三十年之後，居然自己游回來了！",
+      "en": "No! Wild river otters came back to the river after thirty years.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!水獺也太會選時間了吧，居然挑在聖誕節前後搬新家噢！",
+      "en": "Wow! The otters picked a great time to move into a new home.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，沒錯，科學家發現河水變乾淨了，水獺覺得這裡很舒服，就開心定居下來喽！",
+      "en": "Yes, scientists found the river clean, so the otters decided to stay.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....那牠們每天是不是都在水裡抓魚吃大餐噢？",
+      "en": "Uh... do they catch fish for big meals every day?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，答對了，水獺可是頂級的河川獵人喔！讓我們用簡單英文說：Wild otters are back in the river.",
+      "en": "Wild otters are back in the river.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "接下來的第二個主題，我們要坐船到全世界最冷、企鵝比人還多的南極洲去看看！",
+      "en": "Next, let us travel far away to the cold continent of Antarctica.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇....那裡除了冰塊跟企鵝，難道還有聖誕老公公嗎？",
+      "en": "Wow! Are there only ice cubes and penguins and Santa Claus?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，沒有聖誕老公公，但是南極小島上的人類科學家居然自製了薑餅船屋，還要演戲給企鵝看！",
+      "en": "Scientists on a small island made a gingerbread boat and a play.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！企鵝看得懂聖誕節話劇嗎？牠們會不會只想吃魚？",
+      "en": "Huh? Can penguins understand the play? Do they just want fish?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，企鵝當然看不懂人類的話劇啦，牠們只是站在旁邊呆呆地看著人類裝扮成各種角色！",
+      "en": "Penguins just stand there and watch humans dress up in funny costumes.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...企鵝心裡一定覺得這群人類在寒風中真的好忙噢！",
+      "en": "Wow... penguins must think these humans are very busy in the cold.",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，這就是南極科學家的浪漫聖誕節！我們用簡單英文說：Scientists share Christmas with penguins.",
+      "en": "Scientists share Christmas with penguins.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "最後第三個主題，是大家在電影院最愛吃的零食，也就是國小自然課常提到的爆米花秘密！",
+      "en": "Finally, let us talk about a tasty school science snack, popcorn!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!我最喜歡看電影配甜甜的爆米花了好開心！",
+      "en": "Wow! I love eating sweet popcorn when watching movies!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "呵呵，你知道為什麼普通玉米只會烤焦，只有特製玉米會「砰」一聲變成爆米花嗎？",
+      "en": "Do you know why popcorn pops into a fluffy white cloud?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....因為牠們肚子裡藏了會爆炸的小炸彈喽？",
+      "en": "Uh... because they have tiny hidden bombs inside?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，差不多啦！因為爆米花裡有一點點水跟澱粉，加熱後變成高壓水蒸氣，把外殼撐破就開花喽！",
+      "en": "Water and steam pressure inside make the hard corn kernel pop open.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...每一顆爆米花原來都是一個小小的蒸氣壓力鍋噢！",
+      "en": "Wow... every popcorn is just a tiny pressure cooker!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，所以才會變得這麼蓬鬆好吃！我們用簡單英文說：Water and heat make popcorn pop.",
+      "en": "Water and heat make popcorn pop.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "A",
+      "zh": "今天的雙語知識秀是不是超好玩呢？我們下次見喽，拜拜！",
+      "en": "Did you enjoy today's bilingual show? See you next time, bye!",
+      "speaker_name": "李子 (Lee)"
+    }
+  ],
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天我們準備了三個超好玩的新鮮話題要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 9192.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Today Mia and I have three super fun topics for you.",
+      "start_ms": 9576.0,
+      "end_ms": 15504.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....聖誕節還沒過完，我已經準備好聽更多酷故事喽！",
+      "start_ms": 15984.0,
+      "end_ms": 21816.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Christmas is not over, and I am ready for cool stories!",
+      "start_ms": 22200.0,
+      "end_ms": 28008.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，那我們的第一站要飛到南韓首爾的漢江，那裡竟然發生了一件超神奇的動物大回歸！",
+      "start_ms": 28488.0,
+      "end_ms": 37248.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Haha! First, let us go to Seoul in South Korea for a cool animal surprise.",
+      "start_ms": 37632.0,
+      "end_ms": 43632.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！難道是有人把寵物狗弄丟在河邊嗎？",
+      "start_ms": 44112.0,
+      "end_ms": 49440.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Did someone lose a pet dog by the river?",
+      "start_ms": 49824.0,
+      "end_ms": 53496.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，才不是呢！是野生的小動物歐亞水獺，在離開漢江三十年之後，居然自己游回來了！",
+      "start_ms": 53976.0,
+      "end_ms": 63024.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "No! Wild river otters came back to the river after thirty years.",
+      "start_ms": 63408.0,
+      "end_ms": 68616.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!水獺也太會選時間了吧，居然挑在聖誕節前後搬新家噢！",
+      "start_ms": 69096.0,
+      "end_ms": 76224.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! The otters picked a great time to move into a new home.",
+      "start_ms": 76608.0,
+      "end_ms": 81288.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，沒錯，科學家發現河水變乾淨了，水獺覺得這裡很舒服，就開心定居下來喽！",
+      "start_ms": 81768.0,
+      "end_ms": 89592.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes, scientists found the river clean, so the otters decided to stay.",
+      "start_ms": 89976.0,
+      "end_ms": 94992.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....那牠們每天是不是都在水裡抓魚吃大餐噢？",
+      "start_ms": 95472.0,
+      "end_ms": 101328.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... do they catch fish for big meals every day?",
+      "start_ms": 101712.0,
+      "end_ms": 105048.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，答對了，水獺可是頂級的河川獵人喔！讓我們用簡單英文說：Wild otters are back in the river.",
+      "start_ms": 105528.0,
+      "end_ms": 114888.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Wild otters are back in the river.",
+      "start_ms": 115272.0,
+      "end_ms": 117720.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "接下來的第二個主題，我們要坐船到全世界最冷、企鵝比人還多的南極洲去看看！",
+      "start_ms": 118392.0,
+      "end_ms": 125784.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, let us travel far away to the cold continent of Antarctica.",
+      "start_ms": 126168.0,
+      "end_ms": 131592.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇....那裡除了冰塊跟企鵝，難道還有聖誕老公公嗎？",
+      "start_ms": 132072.0,
+      "end_ms": 137568.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Are there only ice cubes and penguins and Santa Claus?",
+      "start_ms": 137952.0,
+      "end_ms": 142920.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，沒有聖誕老公公，但是南極小島上的人類科學家居然自製了薑餅船屋，還要演戲給企鵝看！",
+      "start_ms": 143400.0,
+      "end_ms": 152280.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists on a small island made a gingerbread boat and a play.",
+      "start_ms": 152664.0,
+      "end_ms": 157416.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！企鵝看得懂聖誕節話劇嗎？牠們會不會只想吃魚？",
+      "start_ms": 157896.0,
+      "end_ms": 164304.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? Can penguins understand the play? Do they just want fish?",
+      "start_ms": 164688.0,
+      "end_ms": 169656.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，企鵝當然看不懂人類的話劇啦，牠們只是站在旁邊呆呆地看著人類裝扮成各種角色！",
+      "start_ms": 170136.0,
+      "end_ms": 177336.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Penguins just stand there and watch humans dress up in funny costumes.",
+      "start_ms": 177720.0,
+      "end_ms": 182376.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...企鵝心裡一定覺得這群人類在寒風中真的好忙噢！",
+      "start_ms": 182856.0,
+      "end_ms": 188544.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... penguins must think these humans are very busy in the cold.",
+      "start_ms": 188928.0,
+      "end_ms": 193728.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，這就是南極科學家的浪漫聖誕節！我們用簡單英文說：Scientists share Christmas with penguins.",
+      "start_ms": 194208.0,
+      "end_ms": 203424.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists share Christmas with penguins.",
+      "start_ms": 203808.0,
+      "end_ms": 206880.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "最後第三個主題，是大家在電影院最愛吃的零食，也就是國小自然課常提到的爆米花秘密！",
+      "start_ms": 207552.0,
+      "end_ms": 215952.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Finally, let us talk about a tasty school science snack, popcorn!",
+      "start_ms": 216336.0,
+      "end_ms": 221136.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!我最喜歡看電影配甜甜的爆米花了好開心！",
+      "start_ms": 221616.0,
+      "end_ms": 227160.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! I love eating sweet popcorn when watching movies!",
+      "start_ms": 227544.0,
+      "end_ms": 232128.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "呵呵，你知道為什麼普通玉米只會烤焦，只有特製玉米會「砰」一聲變成爆米花嗎？",
+      "start_ms": 232608.0,
+      "end_ms": 240096.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Do you know why popcorn pops into a fluffy white cloud?",
+      "start_ms": 240480.0,
+      "end_ms": 244344.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....因為牠們肚子裡藏了會爆炸的小炸彈喽？",
+      "start_ms": 244824.0,
+      "end_ms": 250344.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... because they have tiny hidden bombs inside?",
+      "start_ms": 250728.0,
+      "end_ms": 253728.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，差不多啦！因為爆米花裡有一點點水跟澱粉，加熱後變成高壓水蒸氣，把外殼撐破就開花喽！",
+      "start_ms": 254208.0,
+      "end_ms": 262896.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Water and steam pressure inside make the hard corn kernel pop open.",
+      "start_ms": 263280.0,
+      "end_ms": 268128.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...每一顆爆米花原來都是一個小小的蒸氣壓力鍋噢！",
+      "start_ms": 268608.0,
+      "end_ms": 273840.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow... every popcorn is just a tiny pressure cooker!",
+      "start_ms": 274224.0,
+      "end_ms": 278472.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，所以才會變得這麼蓬鬆好吃！我們用簡單英文說：Water and heat make popcorn pop.",
+      "start_ms": 278952.0,
+      "end_ms": 288192.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Water and heat make popcorn pop.",
+      "start_ms": 288576.0,
+      "end_ms": 291576.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "今天的雙語知識秀是不是超好玩呢？我們下次見喽，拜拜！",
+      "start_ms": 292248.0,
+      "end_ms": 297312.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Did you enjoy today's bilingual show? See you next time, bye!",
+      "start_ms": 297696.0,
+      "end_ms": 302040.0
+    }
+  ],
+  "mp3_filename": "2026-12-25.mp3",
+  "file_size": 1817328,
+  "duration_seconds": 303,
+  "pub_date_rfc2822": "Fri, 25 Dec 2026 02:58:22 +0000"
+}
