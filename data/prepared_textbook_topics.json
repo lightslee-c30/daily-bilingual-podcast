@@ -1008,27 +1008,6 @@
     "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
   },
   {
-    "topic_id": "textbook_subject_analyzer_aaf720e0",
-    "analyzer": "textbook_subject_analyzer",
-    "category": "台灣國小教科書重溫",
-    "subject": "社會科",
-    "grade": "國小高年級",
-    "title": "阿里山森林小火車的「之字形」爬坡與碰壁故事",
-    "summary": "百年前為了運送神木檜木興建的阿里山鐵路，面對超陡峭山坡，火車頭拉不動怎麼辦？工程師設計出著名的「Z 字形折返線」（火車前進、倒退再前進）與螺旋狀獨立山盤旋上山，名列世界高山鐵路奇蹟。",
-    "talking_points": [
-      "這就是成語般流傳的「阿里山火車碰壁」真正由來",
-      "阿里山神木多半是台灣紅檜與扁柏，能活上千年不怕蟲蛀"
-    ],
-    "english_keywords": [
-      "switchback railway",
-      "cypress",
-      "mountain railroad"
-    ],
-    "priority": 85,
-    "origin": "seed",
-    "created_at_utc": "2026-12-01T06:28:00.531676+00:00"
-  },
-  {
     "topic_id": "textbook_subject_analyzer_e139ee30",
     "analyzer": "textbook_subject_analyzer",
     "category": "台灣國小教科書重溫",

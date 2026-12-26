@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-26",
+  "episode_title": "今日雙語知識秀：聖誕島億萬紅蟹大遷徙、Wi-Fi訊號的秘密，以及阿里山火車之字形大爬坡！",
+  "episode_summary": "本集收錄：1. 英國科學家在聖誕島和一億隻紅蟹共度聖誕節的壯觀大遷徙；2. 透過簡單實驗探索日常生活中的 Wi-Fi 訊號被什麼東西擋住；3. 國小社會科重溫阿里山森林小火車為什麼要倒退開的「碰壁」爬坡奇蹟。",
+  "cover_prompt": "2D cartoon storybook illustration of a cute bright red crab walking happily on a tropical green beach, NO photorealism, NO text",
+  "cover_filename": "2026-12-26.jpg",
+  "transcript_vtt": "2026-12-26.vtt",
+  "used_topic_ids": [
+    "rss:BBC Science & Nature:1:I'm spending Christm",
+    "rss:Science News Explores:2:Experiment: Which ma",
+    "textbook_subject_analyzer_aaf720e0"
+  ],
+  "selected_links": [
+    {
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Experiment: Which materials block a Wi-Fi signal?",
+      "url": "https://www.snexplores.org/article/materials-block-wi-fi-signal"
+    },
+    {
+      "title": "阿里山森林小火車的之字形爬坡與碰壁故事",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "speaker": "A",
+      "zh": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天準備了三個超級好玩又酷炫的科學與地理秘密要告訴大家！",
+      "en": "Hi everyone, I am Lee! Today Mia and I have three super fun science and geography secrets for you.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...聽起來今天的故事一定超級精彩，我已經準備好耳朵喽！",
+      "en": "Wow! Today stories sound super exciting, and my ears are ready!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，那我們馬上來瞧瞧第一個超酷的故事。有一位科學家阿姨在聖誕島過聖誕節，但陪伴她的不是雪人和麋鹿，而是一億隻紅色的螃蟹！",
+      "en": "Let us check out our first cool story. A scientist spent Christmas with one hundred million red crabs!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇!!!!一億隻螃蟹？！那牠們是要一起開跨年派對嗎？",
+      "en": "Wow! One hundred million crabs? Are they having a big party?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，不是啦，牠們是在進行每年一次的大遷徙，密密麻麻的紅螃蟹從森林爬向海邊，把整條馬路都變成紅色的地毯了！",
+      "en": "No, they are making a big trip from the forest to the sea together.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....走在路上如果踩到，腳會不會被夾到痛死呀？",
+      "en": "Uh... will they pinch our feet if we step on them?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，當地人會小心保護牠們啦。這些紅蟹是為了去海裡生寶寶才大舉出動，場面真的非常壯觀！",
+      "en": "People protect them carefully. The crabs go to the ocean to lay eggs.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...螃蟹大軍聽起來比排隊買玩具還要熱鬧噢！",
+      "en": "Wow, the crab army sounds busier than buying toys!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "這就是大自然的奇妙之處。接下來我們要聊第二個主題，大家在家裡玩平板或看影片時，最怕遇到什麼事情？",
+      "en": "Next, what is the most annoying thing when you play with tablets at home?",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "我知道！一定是 Wi-Fi 網路突然變得很慢，轉圈圈轉半天都打不開遊戲！",
+      "en": "I know! It is a slow Wi-Fi network and a spinning circle!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，完全答對！科學家最近做了一個有趣的實驗，想要知道到底是什麼東西會把無形的 Wi-Fi 訊號擋住。大家猜猜看是金屬、木頭還是水？",
+      "en": "Scientists tested what kind of materials can block invisible Wi-Fi signals.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？！我覺得金屬看起來最厲害，一定能擋住網路！",
+      "en": "Huh? I think metal looks strong enough to block the internet!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，小蜜真聰明！實驗發現，金屬網還有裝滿水的水瓶，都會大大減弱 Wi-Fi 訊號，因為訊號波被反射或吸收了！",
+      "en": "Metal and water bottles can block Wi-Fi signals very well.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....難怪每次躲在冰箱旁邊網路就變得很差噢！",
+      "en": "Uh... no wonder the internet is bad near the big fridge!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，冰箱可是厚厚的金屬大箱子呢！所以想讓網路順暢，記得不要把路由器放在金屬櫃子裡面喔。",
+      "en": "So do not put your Wi-Fi box inside a metal box.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "咦？那我只要離路由器近一點，打遊戲就不會卡頓喽？",
+      "en": "Huh? So if I stand closer, my game will not lag?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "沒錯，保持距離越短，訊號就越穩！最後我們來重溫國小社會科課本裡面的台灣鐵路大奇蹟：阿里山森林小火車！",
+      "en": "That is right! Finally, let us check out the amazing Alishan mountain railroad.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇！我坐過阿里山火車，可是它為什麼開一開要一直倒退嚕呀？",
+      "en": "I rode the Alishan train before. Why does it have to go backward?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "哈哈，這就是非常有名的「之字形爬坡」！因為山坡實在太陡了，火車頭直接往上爬會拉不動，所以工程師設計了前進、倒退再前進的 Z 字形路線！",
+      "en": "The mountain is too steep, so the train uses a zigzag path to climb.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "呃....這不就是我們常聽到的阿里山火車碰壁嗎？",
+      "en": "Uh... is that why people call it the train hitting a wall?",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "咳咳，沒錯！這就是「阿里山火車碰壁」成語的真正由來，火車開到盡頭換方向，就像碰壁一樣有趣！",
+      "en": "Yes! The train reaches the end and switches direction like hitting a wall.",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "哇...聰明的工程師用倒退嚕征服了大山，真的太厲害喽！",
+      "en": "Smart engineers conquered the big mountain in a very cool way!",
+      "speaker_name": "小蜜 (Mia)"
+    },
+    {
+      "speaker": "A",
+      "zh": "對呀，科學與地理隨處都有好玩的秘密。今天的雙語知識秀就到這裡，大家明天記得準時收聽喔！",
+      "en": "Science and geography are everywhere. Thanks for listening today, and see you next time!",
+      "speaker_name": "李子 (Lee)"
+    },
+    {
+      "speaker": "B",
+      "zh": "拜拜喽！",
+      "en": "Bye bye!",
+      "speaker_name": "小蜜 (Mia)"
+    }
+  ],
+  "cues": [
+    {
+      "segment_index": 0,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "大家好，我是李子，歡迎回到我和小蜜的雙語知識秀，今天準備了三個超級好玩又酷炫的科學與地理秘密要告訴大家！",
+      "start_ms": 288.0,
+      "end_ms": 10680.0
+    },
+    {
+      "segment_index": 0,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Hi everyone, I am Lee! Today Mia and I have three super fun science and geography secrets for you.",
+      "start_ms": 11064.0,
+      "end_ms": 18600.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聽起來今天的故事一定超級精彩，我已經準備好耳朵喽！",
+      "start_ms": 19080.0,
+      "end_ms": 23928.0
+    },
+    {
+      "segment_index": 1,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! Today stories sound super exciting, and my ears are ready!",
+      "start_ms": 24312.0,
+      "end_ms": 29736.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，那我們馬上來瞧瞧第一個超酷的故事。有一位科學家阿姨在聖誕島過聖誕節，但陪伴她的不是雪人和麋鹿，而是一億隻紅色的螃蟹！",
+      "start_ms": 30216.0,
+      "end_ms": 43056.0
+    },
+    {
+      "segment_index": 2,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Let us check out our first cool story. A scientist spent Christmas with one hundred million red crabs!",
+      "start_ms": 43440.0,
+      "end_ms": 50616.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇!!!!一億隻螃蟹？！那牠們是要一起開跨年派對嗎？",
+      "start_ms": 51096.0,
+      "end_ms": 57288.0
+    },
+    {
+      "segment_index": 3,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow! One hundred million crabs? Are they having a big party?",
+      "start_ms": 57672.0,
+      "end_ms": 62688.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，不是啦，牠們是在進行每年一次的大遷徙，密密麻麻的紅螃蟹從森林爬向海邊，把整條馬路都變成紅色的地毯了！",
+      "start_ms": 63168.0,
+      "end_ms": 74136.0
+    },
+    {
+      "segment_index": 4,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "No, they are making a big trip from the forest to the sea together.",
+      "start_ms": 74520.0,
+      "end_ms": 78720.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....走在路上如果踩到，腳會不會被夾到痛死呀？",
+      "start_ms": 79200.0,
+      "end_ms": 83928.0
+    },
+    {
+      "segment_index": 5,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... will they pinch our feet if we step on them?",
+      "start_ms": 84312.0,
+      "end_ms": 88032.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，當地人會小心保護牠們啦。這些紅蟹是為了去海裡生寶寶才大舉出動，場面真的非常壯觀！",
+      "start_ms": 88512.0,
+      "end_ms": 96192.0
+    },
+    {
+      "segment_index": 6,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "People protect them carefully. The crabs go to the ocean to lay eggs.",
+      "start_ms": 96576.0,
+      "end_ms": 101736.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...螃蟹大軍聽起來比排隊買玩具還要熱鬧噢！",
+      "start_ms": 102216.0,
+      "end_ms": 106968.0
+    },
+    {
+      "segment_index": 7,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Wow, the crab army sounds busier than buying toys!",
+      "start_ms": 107352.0,
+      "end_ms": 111888.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "這就是大自然的奇妙之處。接下來我們要聊第二個主題，大家在家裡玩平板或看影片時，最怕遇到什麼事情？",
+      "start_ms": 112368.0,
+      "end_ms": 121488.0
+    },
+    {
+      "segment_index": 8,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Next, what is the most annoying thing when you play with tablets at home?",
+      "start_ms": 121872.0,
+      "end_ms": 126576.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "我知道！一定是 Wi-Fi 網路突然變得很慢，轉圈圈轉半天都打不開遊戲！",
+      "start_ms": 127056.0,
+      "end_ms": 133368.0
+    },
+    {
+      "segment_index": 9,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I know! It is a slow Wi-Fi network and a spinning circle!",
+      "start_ms": 133752.0,
+      "end_ms": 138528.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，完全答對！科學家最近做了一個有趣的實驗，想要知道到底是什麼東西會把無形的 Wi-Fi 訊號擋住。大家猜猜看是金屬、木頭還是水？",
+      "start_ms": 139008.0,
+      "end_ms": 151368.0
+    },
+    {
+      "segment_index": 10,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Scientists tested what kind of materials can block invisible Wi-Fi signals.",
+      "start_ms": 151752.0,
+      "end_ms": 157104.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？！我覺得金屬看起來最厲害，一定能擋住網路！",
+      "start_ms": 157584.0,
+      "end_ms": 162480.0
+    },
+    {
+      "segment_index": 11,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? I think metal looks strong enough to block the internet!",
+      "start_ms": 162864.0,
+      "end_ms": 167400.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，小蜜真聰明！實驗發現，金屬網還有裝滿水的水瓶，都會大大減弱 Wi-Fi 訊號，因為訊號波被反射或吸收了！",
+      "start_ms": 167880.0,
+      "end_ms": 178008.0
+    },
+    {
+      "segment_index": 12,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Metal and water bottles can block Wi-Fi signals very well.",
+      "start_ms": 178392.0,
+      "end_ms": 182952.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....難怪每次躲在冰箱旁邊網路就變得很差噢！",
+      "start_ms": 183432.0,
+      "end_ms": 187992.0
+    },
+    {
+      "segment_index": 13,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... no wonder the internet is bad near the big fridge!",
+      "start_ms": 188376.0,
+      "end_ms": 192600.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，冰箱可是厚厚的金屬大箱子呢！所以想讓網路順暢，記得不要把路由器放在金屬櫃子裡面喔。",
+      "start_ms": 193080.0,
+      "end_ms": 201240.0
+    },
+    {
+      "segment_index": 14,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "So do not put your Wi-Fi box inside a metal box.",
+      "start_ms": 201624.0,
+      "end_ms": 205800.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "咦？那我只要離路由器近一點，打遊戲就不會卡頓喽？",
+      "start_ms": 206280.0,
+      "end_ms": 210768.0
+    },
+    {
+      "segment_index": 15,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Huh? So if I stand closer, my game will not lag?",
+      "start_ms": 211152.0,
+      "end_ms": 215808.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "沒錯，保持距離越短，訊號就越穩！最後我們來重溫國小社會科課本裡面的台灣鐵路大奇蹟：阿里山森林小火車！",
+      "start_ms": 216288.0,
+      "end_ms": 226896.0
+    },
+    {
+      "segment_index": 16,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "That is right! Finally, let us check out the amazing Alishan mountain railroad.",
+      "start_ms": 227280.0,
+      "end_ms": 233544.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇！我坐過阿里山火車，可是它為什麼開一開要一直倒退嚕呀？",
+      "start_ms": 234024.0,
+      "end_ms": 239520.0
+    },
+    {
+      "segment_index": 17,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "I rode the Alishan train before. Why does it have to go backward?",
+      "start_ms": 239904.0,
+      "end_ms": 244512.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "哈哈，這就是非常有名的「之字形爬坡」！因為山坡實在太陡了，火車頭直接往上爬會拉不動，所以工程師設計了前進、倒退再前進的 Z 字形路線！",
+      "start_ms": 244992.0,
+      "end_ms": 257520.0
+    },
+    {
+      "segment_index": 18,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "The mountain is too steep, so the train uses a zigzag path to climb.",
+      "start_ms": 257904.0,
+      "end_ms": 263040.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "呃....這不就是我們常聽到的阿里山火車碰壁嗎？",
+      "start_ms": 263520.0,
+      "end_ms": 268416.0
+    },
+    {
+      "segment_index": 19,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Uh... is that why people call it the train hitting a wall?",
+      "start_ms": 268800.0,
+      "end_ms": 272256.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "咳咳，沒錯！這就是「阿里山火車碰壁」成語的真正由來，火車開到盡頭換方向，就像碰壁一樣有趣！",
+      "start_ms": 272736.0,
+      "end_ms": 281496.0
+    },
+    {
+      "segment_index": 20,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Yes! The train reaches the end and switches direction like hitting a wall.",
+      "start_ms": 281880.0,
+      "end_ms": 287520.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "哇...聰明的工程師用倒退嚕征服了大山，真的太厲害喽！",
+      "start_ms": 288000.0,
+      "end_ms": 293952.0
+    },
+    {
+      "segment_index": 21,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Smart engineers conquered the big mountain in a very cool way!",
+      "start_ms": 294336.0,
+      "end_ms": 299280.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "zh",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "對呀，科學與地理隨處都有好玩的秘密。今天的雙語知識秀就到這裡，大家明天記得準時收聽喔！",
+      "start_ms": 299760.0,
+      "end_ms": 307368.0
+    },
+    {
+      "segment_index": 22,
+      "lang": "en",
+      "speaker": "A",
+      "speaker_name": "李子 (Lee)",
+      "text": "Science and geography are everywhere. Thanks for listening today, and see you next time!",
+      "start_ms": 307752.0,
+      "end_ms": 314544.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "zh",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "拜拜喽！",
+      "start_ms": 315024.0,
+      "end_ms": 316128.0
+    },
+    {
+      "segment_index": 23,
+      "lang": "en",
+      "speaker": "B",
+      "speaker_name": "小蜜 (Mia)",
+      "text": "Bye bye!",
+      "start_ms": 316512.0,
+      "end_ms": 318384.0
+    }
+  ],
+  "mp3_filename": "2026-12-26.mp3",
+  "file_size": 1915392,
+  "duration_seconds": 319,
+  "pub_date_rfc2822": "Sat, 26 Dec 2026 02:51:38 +0000"
+}
